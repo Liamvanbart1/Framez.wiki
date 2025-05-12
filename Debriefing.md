@@ -17,7 +17,10 @@ Aangeven intentie van het uitwerken van de database met focus op accessibility, 
 
 ***
 # Iris
--vul hier even je leerdoelen in en je sterke/zwakke punten.
+-CSS Layout & Structure
+-Team Collaboration
+-Proffessional documentation
+-Accessibility
 
 ***
 # Quy
