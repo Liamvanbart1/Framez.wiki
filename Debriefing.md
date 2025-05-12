@@ -9,10 +9,9 @@
 
 * In het welke vorm wil je het product hebben?
 > * toevoeging op bestaande website of apart project?
-> > * als apart, hoever moet de uitwerking zijn zodat jullie ermee verder kunnen
+> > als apart, hoever moet de uitwerking zijn zodat jullie ermee verder kunnen
 > * Welke methode? wordpress/ code / etc...
 > * wat wil je bereiken met de site? (langer op de site, online museum, advertentie naar museum)
-
 * Wat voor data staat er in de database?
 > * hoe komen we erbij (toegang)
 > * tech hulp vanuit jullie
@@ -20,7 +19,7 @@
 > * Met welke intentie gaat de gebruiker naar deze website, wat moet hij kunnen vinden
 > * museumbezoekers, kunstenaars, tentoonstellingeigenaars?
 * Zijn er restricties in de styling?
-*accessibility in databases and visual products - manage expectations
+* accessibility in databases and visual products - manage expectations
 
 * contact
 > * hoe vaak
