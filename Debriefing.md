@@ -17,10 +17,10 @@ Aangeven intentie van het uitwerken van de database met focus op accessibility, 
 
 ***
 # Iris
--CSS Layout & Structure
--Team Collaboration
--Proffessional documentation
--Accessibility
+- CSS Layout & Structure
+- Team Collaboration
+- Proffessional documentation
+- Accessibility
 
 ***
 # Quy
