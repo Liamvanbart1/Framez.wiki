@@ -36,8 +36,10 @@
 
 ***
 # Matthijs
--vul hier even je leerdoelen in en je sterke/zwakke punten.
-
+- Ideeen verworden
+- Css art
+- javascript structuur
+- hulp vragen
 ***
 # Liam
 -vul hier even je leerdoelen in en je sterke/zwakke punten.
