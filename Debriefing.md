@@ -1,11 +1,17 @@
 # Vragen voor de opdrachtgever Framer Framed
 
-* In het welke vorm wil je het product hebben (website of iets anders)? (wordpress / code)
-*- toevoeging op de bestaande website of een eigen project?
+* In het welke vorm wil je het product hebben?
+> * toevoeging op bestaande website of apart project?
+> * Welke methode? wordpress/ code / etc...
+> > * addasdas
+
 * Wat voor data staat er in de database?
-*- hoe komen we erbij, tech hulp vanuit jullie, toegang
+> * hoe komen we erbij (toegang)
+> * tech hulp vanuit jullie
 * Doelgroep?
+* Zijn er restricties in de styling?
 * 
+
 
 
 
