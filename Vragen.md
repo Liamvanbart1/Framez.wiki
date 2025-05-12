@@ -12,11 +12,12 @@
 
 ***
 # Quy
-
+-vul hier even je leerdoelen in en je sterke/zwakke punten.
 
 ***
 # Matthijs
-
+-vul hier even je leerdoelen in en je sterke/zwakke punten.
 
 ***
 # Liam
+-vul hier even je leerdoelen in en je sterke/zwakke punten.
