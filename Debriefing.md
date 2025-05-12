@@ -20,6 +20,7 @@
 > * Met welke intentie gaat de gebruiker naar deze website, wat moet hij kunnen vinden
 > * museumbezoekers, kunstenaars, tentoonstellingeigenaars?
 * Zijn er restricties in de styling?
+*accessibility in databases and visual products - manage expectations
 
 * contact
 > * hoe vaak
