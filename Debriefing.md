@@ -32,7 +32,9 @@
 
 ***
 # Quy
--vul hier even je leerdoelen in en je sterke/zwakke punten.
+- Ik wil tijdens de Meesterproef actief experimenteren met moderne CSS-functionaliteiten die ik tijdens de minor heb gezien zoals anchor-positioning, :has() en container queries. Ik denk dat dit mij ook erg helpt bij al mijn projecten in de toekomst.
+Tijdens de meesterproef wil ik graag documenteren wat wel en niet heeft gewerkt om hopelijk zo mijn kennis in CSS te verbeteren.
+- Ik wil leren om meerdere concepten en visuele uitwerkingen te maken voor het project. Door een aantal verschillende ideeën visueel te schetsen en/of prototypen per uitdaging, wil ik mijn proces onderbouwen en het uiteindelijke ontwerp beter kunnen beargumenteren. Zo kom ik tot een doordachter eindproduct en leer ik beter omgaan met ontwerp-iteraties.
 
 ***
 # Matthijs
