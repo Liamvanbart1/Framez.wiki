@@ -26,8 +26,11 @@ Huidige sites:
 
 
 
-## Volgende week ma 19/5:
+## Todo Volgende week ma 19/5:
 - afgesproken met de developer en de opdrachtgever
+> - vragen geformuleerd
+> - ideeën voor opdracht uitgewerkt
 - opdracht verdeelt tussen teams, minstens 1 team opdracht 1
-- ideeën voor opdracht uitgewerkt
-- vragen geformuleerd
+> - concepten bedenken
+> - technische basis af
+
