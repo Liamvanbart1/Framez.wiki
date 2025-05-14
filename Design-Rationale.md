@@ -1,7 +1,7 @@
 Design Rationale voor de Meesterproef
 
 # Projectvoorstel
-We willen graag variant 2 maken namelijk:  
+### We willen graag variant 2 maken namelijk:  
 
 ## Ontsluiting van het digitale archief van Framer Framed voor een specifieke doelgroep met specifieke eisen op het gebied van toegankelijkheid. (WCAG)
 
