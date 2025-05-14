@@ -15,3 +15,14 @@ Deze opdracht is een kans om al die opgedane vaardigheden samen te brengen en to
 
 In overleg met de docent zijn wij tot de conclusie gekomen dat variant 2 de enige optie is waarbij we tot een goed resultaat kunnen komen.
 
+### Eisen voor eindproduct:
+
+* Moet zoveel mogelijk voldoen aan de 50 toetsingscriteria van WCAG
+* Toegankelijk voor gebruikers zonder muis 
+* Toegankelijk voor Mensen met een visuele beperking (slechtziend of blind)
+* Toeganelijk voor gebruikers van screenreaders of spraaknavigatie
+* Past in de huisstijl van Framer Framed
+
+
+
+
