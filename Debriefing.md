@@ -38,6 +38,22 @@ Huidige sites:
 * https://archive.framerframed.nl/
 * https://publish.framerframed.nl/
 
+## Antwoorden vragen opdrachtgever:
+* In het welke vorm wil je het product hebben?
+> is vrij
+* Wat voor data staat er in de database?
+> heel veel data en connecties. De opdrachtgever weet zelf niet precies hoe het is opgebouwd, maar brengt ons in contact met de developer.
+* Doelgroep
+> personen met een bepaalde beperking, door jullie gekozen
+* Zijn er restricties in de styling?
+> hou zo veel mogelijk de huisstijl aan
+* contact
+> via mail, afspraak per week gemaakt
+
+
+
+
+
 ## Volgende week ma 19/5:
 - afgesproken met de developer en de opdrachtgever
 - opdracht verdeelt tussen teams, minstens 1 team opdracht 1
