@@ -3,7 +3,7 @@
 Opdracht: Maak een site met uitgang van 1 disability met de content uit:
 1. De huidige website (Wordpress/ API)
 2. Database (API)
-Variant 1 heeft prioriteit
+> Variant 1 heeft prioriteit
 
 Huidige sites:
 * https://framerframed.nl/en
