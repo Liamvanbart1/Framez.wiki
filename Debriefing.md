@@ -26,7 +26,23 @@
 > * welke methode (teams, whatsapp, email)
 > * contact(gegevens) developer
 
+***
+# conclusies en revieuw debrief
 
+Opdracht: Maak een site met uitgang van 1 disability met de content uit:
+1. De huidige website (Wordpress/ API)
+2. Database (API)
+
+## Volgende week ma: 19/5
+- afgesproken met de developer en de opdrachtgever
+- opdracht verdeelt tussen teams, minstens 1 team opdracht 1
+- ideeën voor opdracht uitgewerkt
+- vragen geformuleerd
+
+Huidige sites:
+> * https://framerframed.nl/en
+> * https://archive.framerframed.nl/
+> * https://publish.framerframed.nl/
 
 
 ***
