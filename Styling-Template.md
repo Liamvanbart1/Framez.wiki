@@ -1,7 +1,7 @@
 ## Font
 https://abcdinamo.com/typefaces/favorit
 
-Ze gebruiken Favorit Regular for h1 en Favorit minium for small text.
+> Ze gebruiken Favorit Regular for h1 en Favorit minium for small text.
 
 ## Kleuren
 > Wij zijn teruggegaan naar de orginele huisstijl van framer framed, die ze momenteel niet aanhouden op hun eigen website. Dit pallet is gevarierd en volgt de contrastregelementen. De donkergrijs die word gebruikt kan op alle accentkleuren, met uitzondering van de groene kleur. 
