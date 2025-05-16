@@ -8,7 +8,7 @@
 > Ik merk dat ik vaak goede ideeën heb, maar deze door tijdgebrek uiteindelijk niet kan realiseren.
 
 ## Week 1
-debrief opdrachtgever
+Debrief opdrachtgever
 > Vooraf aan de debrief met de opdrachtgever hebben we een vragenlijstje opgesteld om duidelijkheid te krijgen over de opdracht en de eisen. Wij waren als tweede team, dus ik had al heel erg het idee dat het team voor ons dezelfde vragen had gesteld en de opdrachtgever voor het tweede gesprek voorbereid was. We hebben alle vragen beantwoord gekregen en hebben een beter beeld van de opdracht, waarin toegankelijkheid een grotere rol speelt dan ik eerst had verwacht. Ik had de voorkeur voor de tweede opdracht, waarin er meer vrijheid was en interessantere oplossingen te vinden waren. Het team was hiermee in eens en we hebben besloten om de focus te leggen op navigatie met toetsenbord. Dit staat ons toe om beide css layout te gebruiken en te focussen op toegankelijkheid. 
 - ideegeneratie (voor en na debrief?)
 - feedback cyd en vasilis (nodig in pb)
