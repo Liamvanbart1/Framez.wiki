@@ -20,6 +20,7 @@ Must haves:
 * Toegankelijk voor Mensen met een visuele beperking (slechtziend of blind)
 * Toegankelijk voor gebruikers van screenreaders of spraaknavigatie
 * Moet zoveel mogelijk voldoen aan de 50 toetsingscriteria van WCAG
+
 Nice to haves:
 * Toegankelijk voor gebruikers zonder muis
 
