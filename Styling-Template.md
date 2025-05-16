@@ -17,7 +17,7 @@ De gebruikte kleuren zijn:
 
 ### bronnen kleur:
 * https://davidmathlogic.com/colorblind/#%23000000-%23FFFFFF-%23FFC107-%23004D40-%23D5B3DE
-(kleurenblintheids tester)
+(kleurenblind kleur tester)
 * https://coolors.co/000000-ffffff-f0cf65-d7816a-bd4f6c
 (kleur randomiser)
 * https://webaim.org/resources/contrastchecker/
