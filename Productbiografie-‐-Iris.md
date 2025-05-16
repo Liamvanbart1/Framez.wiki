@@ -1,5 +1,5 @@
 # Productbiografie - Iris
-## Leerdoelen (overzetten naar NL)
+## Leerdoelen
 * CSS-layout en structuur
 > Aan het einde van het project schrijf ik consistente en schaalbare CSS met behulp van moderne lay-outtechnieken, waaronder CSS Grid, Subgrid, Container Queries en Grid Areas. Ik toon dit aan door responsieve componenten of pagina’s te ontwikkelen waarin deze technieken effectief worden toegepast.
 * samenwerking met het team
