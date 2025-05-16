@@ -16,3 +16,4 @@ debrief opdrachtgever
 - feedback cyd en vasilis (nodig in pb)
 - samenwerking de twee groepjes
 - werken aan leerdoelen
+> screenreader test framer framed site
