@@ -1,13 +1,13 @@
 # Productbiografie - Iris
 ## Leerdoelen (overzetten naar NL)
-* CSS Layout & Structure
-> By the end of the project, I can write consistent, scalable CSS using modern layout techniques, including CSS Grid, Subgrid, Container Queries, and Grid Areas. I will demonstrate this by developing responsive components or pages that apply these techniques effectively.
-* Team Collaboration
-> Throughout the project, I will actively contribute to team discussions, give and respond to feedback, and reflect on my own role and communication within the team through weekly updates and in my product biography.
-* Proffessional documentation
-> Throughout the project, I will maintain clear and structured documentation of my design and development process by updating my product biography weekly. This will include design iterations, technical decisions, team contributions, feedback received, and how it influenced the product, making the rationale behind the project traceable and reviewable.
-* Accessibility
-> I will apply accessibility best practices throughout the project, including semantic HTML, proper color contrast, keyboard navigability, and screen reader support. I will test these aspects and document how accessibility was addressed in both design and code.
+* CSS-layout en structuur
+> Aan het einde van het project schrijf ik consistente en schaalbare CSS met behulp van moderne lay-outtechnieken, waaronder CSS Grid, Subgrid, Container Queries en Grid Areas. Ik toon dit aan door responsieve componenten of pagina’s te ontwikkelen waarin deze technieken effectief worden toegepast.
+* samenwerking met het team
+> Gedurende het project lever ik actief een bijdrage aan teamdiscussies, geef en ontvang ik constructieve feedback, en reflecteer ik op mijn eigen rol en communicatie binnen het team. Dit documenteer ik via wekelijkse updates en in mijn productbiografie.
+* Professionele documentatie
+> Ik onderhoud duidelijke en gestructureerde documentatie van mijn ontwerp- en ontwikkelproces door mijn productbiografie wekelijks bij te werken. Dit omvat ontwerpiteraties, technische beslissingen, teambijdragen en ontvangen feedback, evenals hoe die feedback het product heeft beïnvloed — zodat de achterliggende keuzes inzichtelijk en herleidbaar zijn.
+* Toegankelijkheid
+> Ik pas toegankelijkheidsrichtlijnen toe gedurende het hele project, waaronder semantische HTML, voldoende kleurcontrast, toetsenbordnavigatie en ondersteuning voor schermlezers. Ik test deze aspecten en documenteer hoe toegankelijkheid is meegenomen in zowel het ontwerp als de code.
 
 ## Week 1
 debrief opdrachtgever
