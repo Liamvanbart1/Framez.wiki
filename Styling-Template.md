@@ -14,6 +14,8 @@ De gebruikte kleuren zijn:
 * #BEC4E8 (paars)
 * #EEDE52 (geel)
 * #C7C1AC (beige)
+* #FFFFFF (wit)
+* #231f20 (donkergrijs/ zwart)
 
 ### bronnen kleur:
 * https://davidmathlogic.com/colorblind/#%23000000-%23FFFFFF-%23FFC107-%23004D40-%23D5B3DE
