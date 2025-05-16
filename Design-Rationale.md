@@ -16,12 +16,13 @@ Deze opdracht is een kans om al die opgedane vaardigheden samen te brengen en to
 In overleg met onze docenten zijn wij tot de conclusie gekomen dat variant 2 de enige optie is waarbij we op een goed product en aan onze leerdoelen kunnen komen. Om toch variant 1 op weg te kunnen helpen kunnen wij de elementen waarbij onvoldoende op gescoord is op de WCAG test meenemen in het ontwerp voor variant 2, hiervoor kunnen we een aantal prototypes leveren per element dat onvoldoende heeft gescoord om de site accessible kan maken. Door er dus een creatief proces van te maken in plaats van een lijst af gaan van wat er opgelost moet worden hopen wij op betere accessibility te komen dan momenteel voorgesteld wordt door de WCAG. 
 
 ### Eisen voor eindproduct:
-
-* Moet zoveel mogelijk voldoen aan de 50 toetsingscriteria van WCAG
-* Toegankelijk voor gebruikers zonder muis 
+Must haves:
 * Toegankelijk voor Mensen met een visuele beperking (slechtziend of blind)
-* Toeganelijk voor gebruikers van screenreaders of spraaknavigatie
-* Past in de huisstijl van Framer Framed
+* Toegankelijk voor gebruikers van screenreaders of spraaknavigatie
+* Moet zoveel mogelijk voldoen aan de 50 toetsingscriteria van WCAG
+Nice to haves:
+* Toegankelijk voor gebruikers zonder muis
+
 
 
 
