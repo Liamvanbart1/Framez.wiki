@@ -24,6 +24,40 @@ Must haves:
 Nice to haves:
 * Toegankelijk voor gebruikers zonder muis
 
+ Toegankelijke applicatie voor mensen met een beperking
+
+We gaan een applicatie maken die bedoeld is voor mensen met een beperking, maar dat betekent niet dat we moeten inleveren op de styling. We ontwerpen een design dat aansluit bij de huisstijl van **Framer Framed**.
+
+### ✅ Toegankelijkheid in de praktijk
+
+We maken de applicatie toegankelijk door:
+
+- **Goede semantische HTML** te schrijven:
+  - Zo weinig mogelijk `<div>`-s.
+  - Gebruik maken van correcte elementen zoals `<nav>`, `<main>`, `<header>`, `<footer>`, `<article>`, en `<section>`.
+  - Een logische hiërarchie in koppen met `<h1>`, `<h2>`, etc.
+  - Gebruik van `<button>` voor knoppen en `<a>` voor links.
+
+- **Contrast en zichtbaarheid**:
+  - Voldoende kleurcontrast tussen tekst en achtergrond (minimaal **4.5:1** voor tekst).
+  - Zorg dat tekst tot **200% vergroot** kan worden zonder verlies van functionaliteit of layout.
+
+- **ARIA-labels**:
+  - Interactieve elementen moeten de correcte `aria-labels` hebben.
+
+- **Toetsenbordnavigatie**:
+  - Navigatie met het toetsenbord moet mogelijk zijn.
+  - Zorg dat de `:focus`-toestand visueel goed zichtbaar is.
+
+- **Formulieren goed labelen**:
+  - Elk formulierinvoerveld moet een gekoppeld `<label>` hebben.
+
+- **Gebruik van "Skip links"**:
+  - Voeg "skip links" toe om snel naar de hoofdinhoud te kunnen navigeren.
+
+
+
+
 
 
 
