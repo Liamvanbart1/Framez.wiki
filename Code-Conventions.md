@@ -11,7 +11,6 @@ Classnames and ID
 > * js -> CamelCase
 > * in het engels
 > * https://css-tricks.com/bem-101/ ( Naming conventions CSS )
-
 .block {}
 .block__element {}
 .block--modifier {}
@@ -49,13 +48,13 @@ Classnames and ID
 }
 
 
-
+``
 <div class="card card--highlighted">
   <h2 class="card__title">Titel</h2>
   <p class="card__description">Beschrijving van de kaart.</p>
   <button class="card__button card__button--primary">Klik hier</button>
 </div>
-
+``
 Liquid: alles in een aparte component
 
 
