@@ -23,15 +23,19 @@ Ik heb deze week ook het kleurenpallet van Framer Framed onder de loep gelegd. D
 
 Voor mijn leerdoel documentatie heb ik veel gedaan aan het bijhouden van de wiki, zoals de notities van de debrief verwerken en de structuur van de paginas bepalen. Ook heb ik mijn productbio bijgehouden, maar wel de laatste touches de maandag erna gemaakt. 
 
+### Ideegeneratie
+Deze week heb ik ideegeneratie gedaan met het team, bijgesloten zijn mijn ideeën. We waren eerst onder de indruk dat we de database gingen maken, zonder bewust te zijn van de toegankelijkheidseis. 
+
+<img src="https://github.com/user-attachments/assets/c4d37d05-0a13-4522-8b62-905b0e16727c" width="200"/>
+<img src="https://github.com/user-attachments/assets/636c932e-6f41-49b7-af36-28ea01d07643" width="200"/>
+<img src="https://github.com/user-attachments/assets/519f1555-b7a8-421e-bddf-db0078fcb460" width="200"/>
+
+Deze ideeën zijn gemaakt na de debriefing met de opdrachtgever, dus zijn al meer gericht op het eindproduct. 
+
+<img src="https://github.com/user-attachments/assets/ea92740e-cce9-4a3b-b770-14794ba6f02c" width="200"/>
+<img src="https://github.com/user-attachments/assets/a2a989b5-24cb-4daf-a06b-ee5b3ae142b9" width="200"/>
+
+
 ### andere dingen die ik miss nog moet toevoegen?
-- ideegeneratie (voor en na debrief?)
-![IMG20250516100421](https://github.com/user-attachments/assets/8ed44fd3-c67e-4ab0-b192-b4722a13575d | width=100)
-![IMG20250516100424](https://github.com/user-attachments/assets/a4221f1c-edc4-4656-9012-24990ba6bd8f =250x250)
-
-![framed ideas1](https://github.com/user-attachments/assets/bcaf9ccb-ab84-4b13-a29e-f8b07a6104a8)
-![framed ideas2](https://github.com/user-attachments/assets/4d043e48-4344-4ded-ae0e-f080df55e14c)
-![framed ideas3](https://github.com/user-attachments/assets/941c0c36-3129-46a2-8673-a5d37e609f73)
-
-
 - feedback cyd en vasilis (nodig in pb?)
 - samenwerking de twee groepjes
