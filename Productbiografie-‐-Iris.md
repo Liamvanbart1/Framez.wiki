@@ -25,5 +25,13 @@ Voor mijn leerdoel documentatie heb ik veel gedaan aan het bijhouden van de wiki
 
 ### andere dingen die ik miss nog moet toevoegen?
 - ideegeneratie (voor en na debrief?)
+![IMG20250516100421](https://github.com/user-attachments/assets/8ed44fd3-c67e-4ab0-b192-b4722a13575d | width=100)
+![IMG20250516100424](https://github.com/user-attachments/assets/a4221f1c-edc4-4656-9012-24990ba6bd8f =250x250)
+
+![framed ideas1](https://github.com/user-attachments/assets/bcaf9ccb-ab84-4b13-a29e-f8b07a6104a8)
+![framed ideas2](https://github.com/user-attachments/assets/4d043e48-4344-4ded-ae0e-f080df55e14c)
+![framed ideas3](https://github.com/user-attachments/assets/941c0c36-3129-46a2-8673-a5d37e609f73)
+
+
 - feedback cyd en vasilis (nodig in pb?)
 - samenwerking de twee groepjes
