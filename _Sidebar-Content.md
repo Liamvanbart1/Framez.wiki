@@ -13,21 +13,21 @@
 
 ## Week 1
 * [debrief voorbereiding]
-* [na debrief]
+* [debrief conclusies]
 
-[na debrief]: https://github.com/Liamvanbart1/Framez/wiki/Aantekening-eerste-gesprek-opdrachtgever
 [debrief voorbereiding]: https://github.com/Liamvanbart1/Framez/wiki/Debriefing
+[debrief conclusies]: https://github.com/Liamvanbart1/Framez/wiki/Aantekening-eerste-gesprek-opdrachtgever
 
 ## Week 2
-* [gesprek opdrachtgever 19/5]
+* [gesprek opdrachtgever 19-5]
 
-[gesprek opdrachtgever 19/5]: https://github.com/Liamvanbart1/Framez/wiki/gesprek-opdrachtgever-ma-19%E2%80%905
+[gesprek opdrachtgever 19-5]: https://github.com/Liamvanbart1/Framez/wiki/gesprek-opdrachtgever-ma-19%E2%80%905
 
-### productbiografie
+## Productbiografie
 * [Iris]
-* [Quy]
-* [Matthijs]
 * [Liam]
+* [Matthijs]
+* [Quy]
 
 [iris]: https://github.com/Liamvanbart1/Framez/wiki/Productbiografie-%E2%80%90-Iris 
 [Liam]: https://github.com/Liamvanbart1/Framez/wiki/Productbiografie-%E2%80%90-Liam
