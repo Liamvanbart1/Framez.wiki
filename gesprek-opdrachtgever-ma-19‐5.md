@@ -1,3 +1,4 @@
+# voorbereiding
 ## vragen en opmerkingen voor de developer en de opdrachtgever
 vragen developer:
 - hoe laad je alles in zo snel (server-sent-events?)
@@ -12,7 +13,11 @@ overleg cas:
 
 ## demos:
 * WCAG quick fixes
-> * (links naar shit)
+> * [focus]
+> * [alt text]
+
+[focus]: https://codepen.io/wqsuasrc-the-looper/pen/myyYdwo
+[alt text]: https://codepen.io/wqsuasrc-the-looper/pen/gbbJpyB
 
 ## Design en ideen
 
