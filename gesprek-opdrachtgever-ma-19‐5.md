@@ -18,6 +18,7 @@ overleg cas:
 
 [focus]: https://codepen.io/wqsuasrc-the-looper/pen/myyYdwo
 [alt text]: https://codepen.io/wqsuasrc-the-looper/pen/gbbJpyB
+[headers]: https://codepen.io/wqsuasrc-the-looper/pen/myyYVRV
 
 ## Design en ideen
 
