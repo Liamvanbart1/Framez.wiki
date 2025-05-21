@@ -25,6 +25,7 @@
 
 ## Week 3
 * [gesprek opdrachtgever 26-5]
+
 [gesprek opdrachtgever 26-5]: https://github.com/Liamvanbart1/Framez/wiki/gesprek-opdrachtgever-26-5
 
 ## Productbiografie
