@@ -23,6 +23,10 @@
 
 [gesprek opdrachtgever 19-5]: https://github.com/Liamvanbart1/Framez/wiki/gesprek-opdrachtgever-ma-19%E2%80%905
 
+## Week 3
+* [gesprek opdrachtgever 26-5]
+[gesprek opdrachtgever 26-5]: https://github.com/Liamvanbart1/Framez/wiki/gesprek-opdrachtgever-26-5
+
 ## Productbiografie
 * [Iris]
 * [Liam]
