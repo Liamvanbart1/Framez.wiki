@@ -62,7 +62,7 @@ We maken de applicatie toegankelijk door:
   - Voeg "skip links" toe om snel naar de hoofdinhoud te kunnen navigeren.
 
 
-
+https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-data#specifications
 
 
 
