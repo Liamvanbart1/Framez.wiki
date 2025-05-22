@@ -39,3 +39,8 @@ Deze ideeën zijn gemaakt na de debriefing met de opdrachtgever, dus zijn al mee
 ### andere dingen die ik miss nog moet toevoegen?
 - feedback cyd en vasilis (nodig in pb?)
 - samenwerking de twee groepjes
+
+## Week 2
+### feedback victor en vasilis
+- victor heeft geholpen met de opzet van het link-systeem
+- vasilis heeft tips gegeven voor de beschrijving van links, voeg toe en varier de content
