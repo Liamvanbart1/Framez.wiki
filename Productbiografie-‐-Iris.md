@@ -44,3 +44,11 @@ Deze ideeën zijn gemaakt na de debriefing met de opdrachtgever, dus zijn al mee
 ### feedback victor en vasilis
 - victor heeft geholpen met de opzet van het link-systeem
 - vasilis heeft tips gegeven voor de beschrijving van links, voeg toe en varier de content
+
+### code:
+- layout (styling) relation container (+ changes)
+- 
+
+### team collab
+- styling commits and how it worked and stuff
+
