@@ -47,8 +47,20 @@ Deze ideeën zijn gemaakt na de debriefing met de opdrachtgever, dus zijn al mee
 
 ### code:
 - layout (styling) relation container (+ changes)
-- 
+<img width="749" alt="Screenshot 2025-05-22 at 13 10 02" src="https://github.com/user-attachments/assets/47db7f29-31eb-4e2f-b5f2-1cf94b89c72b" />
+<img width="749" alt="Screenshot 2025-05-22 at 15 24 25" src="https://github.com/user-attachments/assets/9b031205-7647-4538-a96e-f3a38c50cdf4" />
+
 
 ### team collab
 - styling commits and how it worked and stuff
+
+
+## Week 3 
+### feedback cyd
+- hele card link?
+- 
+- teamwork goed
+
+
+- matthijs helpen met grid
 
