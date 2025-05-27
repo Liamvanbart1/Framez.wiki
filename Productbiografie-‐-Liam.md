@@ -27,3 +27,10 @@ Uiteindelijk hebben wij besloten om een nieuwe ontsluiting te maken van het digi
 * Toegankelijk voor gebruikers zonder muis
 
 Hierbij maken we het visueel wel aantrekkelijk maar proberen we het zo toegankelijk mogelijk te maken. We zitten helaas met wat beperkingen vanuit de database omdat hier bijvoorbeeld geen Alt teksten bij de afbeeldingen staan.
+
+Na het bepalen van de opdracht zijn we bezig gegaan met de het maken van lo-fi wireframes en een sitemap.
+![IMG_6873](https://github.com/user-attachments/assets/4c652b3d-4178-461b-8ec4-dce014bde690)
+
+<img width="686" alt="Scherm­afbeelding 2025-05-27 om 13 41 15" src="https://github.com/user-attachments/assets/0f6257d2-4657-43ad-b4f7-3dab678cf4a8" />
+<img width="686" alt="Scherm­afbeelding 2025-05-27 om 13 41 09" src="https://github.com/user-attachments/assets/79bcface-89a6-48d8-b6c6-ba56310e7405" />
+
