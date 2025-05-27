@@ -37,6 +37,6 @@ Na het bepalen van de opdracht zijn we bezig gegaan met de het maken van lo-fi w
 <img width="686" alt="Scherm­afbeelding 2025-05-27 om 13 42 45" src="https://github.com/user-attachments/assets/66d758b4-3d73-4a01-86a1-1e5c9fbafea8" />
 
 
-Uiteindelijk hebben wij gekozen voor de laatste
+### Uiteindelijk hebben wij gekozen voor het laatste wireframe. Daarnaast hebben we ook de codeconventies geformuleerd.
 
 
