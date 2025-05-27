@@ -61,9 +61,5 @@ Terwijl ik aan het werken was aan de styling liep ik tegen een probleem aan: de 
 ## Week 3 
 ### feedback cyd
 - hele card link?
-- 
-- teamwork goed
-
-
 - matthijs helpen met grid
 
