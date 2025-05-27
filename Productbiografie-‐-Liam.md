@@ -51,6 +51,34 @@ Na het overleg met de opdrachtgever ben ik begonnen met één van mijn leerdoele
 <img width="1167" alt="Scherm­afbeelding 2025-05-27 om 14 37 28" src="https://github.com/user-attachments/assets/56a35653-7127-4eea-9cbe-3e6edae2fb8e" />
 <img width="809" alt="Scherm­afbeelding 2025-05-27 om 14 37 58" src="https://github.com/user-attachments/assets/a08717c0-4f19-4494-a17b-ebc480366b94" />
 
+Ik heb de designs tijdens de feedbacksessie besproken met Sanne. Hij gaf aan dat we beter moesten nadenken over de doelgroep waarvoor we ontwerpen — namelijk mensen met een visuele beperking, zoals slechtzienden. Naar aanleiding daarvan heb ik ervoor gekozen om het design aan te passen, en om hier ook extra aandacht aan te besteden tijdens de technische uitwerking in code. Omdat ik niet te lang bezig wil zijn met designen in figma maar liever verder ga in code zelf heb ik besloten om niet verder te itereren op het design.
+
+
+## Week 3
+
+Aan het begin van deze week hebben we van de developer de nieuwe API gekregen en de bijbehorende Endpoints. Ik heb besloten om te gaan werken aan de zoekfunctie. Hieronder volgt het begin hiervan.
+
+Ten eerste heb ik besloten om alle endpoints in een .env-bestand te zetten, zodat deze niet openbaar op GitHub komen te staan. Ik merkte namelijk dat bij het opvragen van een gebruiker het gehashte wachtwoord zichtbaar is, wat natuurlijk niet de bedoeling is. Vervolgens heb ik een nieuwe route aangemaakt voor het search component. We willen de search over de hele app bruikbaar maken. Hiervoor moet het fetchen naar de search endpoint gebeuren in de client en niet in de server aangezien dit ervoor zou zorgen dat bij elke letter de pagina opnieuw zou laden.
+
+`const baseUrl = process.env.NIEUWE_BASE_URL;
+  const query = req.query.q;
+
+  try {
+    const apiUrl = new URL(`/search?s=${encodeURIComponent(query)}`, baseUrl);
+    const response = await fetch(apiUrl);
+    const data = await response.json();
+
+    res.json({ results: data });
+  } catch (err) {
+    console.error("Search failed:", err);
+    res.status(500).json({ error: "Search error" });
+  }
+});
+`
+De client side code om te fetchen ben ik nog mee bezig.
+
+
+
 
 
 
