@@ -64,7 +64,7 @@ Ten eerste heb ik besloten om alle endpoints in een .env-bestand te zetten, zoda
   const query = req.query.q;
 
   try {
-    const apiUrl = new URL(`/search?s=${encodeURIComponent(query)}`, baseUrl);
+    const apiUrl = new URL(/search?s=${encodeURIComponent(query)}, baseUrl);
     const response = await fetch(apiUrl);
     const data = await response.json();
 
