@@ -46,7 +46,10 @@ Deze ideeën zijn gemaakt na de debriefing met de opdrachtgever, dus zijn al mee
 - vasilis heeft tips gegeven voor de beschrijving van links, voeg toe en varier de content
 
 ### code:
-- layout (styling) relation container (+ changes)
+Ik heb deze week gewerkt aan de styling van de relation card, aan de hand van het figma design. Ik heb hiervoor grid gebruikt, en de voor mij nieuwe grid-template-areas en de shorthand grid-template. Ik heb het vergeleken met de andere mogelijkheden zoals flex en dit leek mij de beste vanwege de flexibiliteit. 
+<img width="490" alt="Screenshot 2025-05-27 at 09 47 43" src="https://github.com/user-attachments/assets/8d8fbc95-debc-44d0-959d-cb6c6369c6ac" />
+
+Terwijl ik aan het werken was aan de styling liep ik tegen een probleem aan: de relaties stonden over elkaar heen. Om dit op de lossen heb ik ze in een aparte container gezet. Doordat we de titel in de html bovenaan de card hebben willen staan kon hij niet samengevoegd worden met de andere relaties, dus ik heb besloten om hem een andere plek toe te wijzen. Zo staat de titel bovenaan te text en kunnen de relaties naast elkaar gestijld worden.
 <img width="749" alt="Screenshot 2025-05-22 at 13 10 02" src="https://github.com/user-attachments/assets/47db7f29-31eb-4e2f-b5f2-1cf94b89c72b" />
 <img width="749" alt="Screenshot 2025-05-22 at 15 24 25" src="https://github.com/user-attachments/assets/9b031205-7647-4538-a96e-f3a38c50cdf4" />
 
