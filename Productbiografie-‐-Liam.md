@@ -14,4 +14,8 @@ Aan het begin van deze week zijn wij met het team naar Framer Framed gegaan om m
 
 * Opdracht 2: Ontsluiting van het digitale archief van Framer Framed voor een specifieke doelgroep met specifieke eisen op het gebied van toegankelijkheid. Ontwerp en bouw een nieuwe interface voor het digitale archief van Framer Framed opgeslagen en georganiseerd in de database van Bibliograph.
 
-Ik wist eigenlijk al meteen dat opdracht 1 niet mogelijk zou zijn voor ons aangezien de meesterproef bedoeld was een afsluitende opdracht voor alles wat we deze periode hebben geleerd. Het probleem hierbij is dat we niks met Wordpress hebben gedaan en het uitvogelen van de Wordpress Api en de ingewikkelde achterkant van de website zou te veel tijd kosten. 
+Ik wist eigenlijk al meteen dat opdracht 1 niet mogelijk zou zijn voor ons aangezien de meesterproef bedoeld was een afsluitende opdracht voor alles wat we deze periode hebben geleerd. Het probleem hierbij is dat we niks met Wordpress hebben gedaan en het uitvogelen van de Wordpress Api en de ingewikkelde achterkant van de website zou te veel tijd kosten. Daarom was het eigenlijk al vrij snel duidelijk dat we ons moeten focussen op opdracht 2.
+
+Het probleem tijdens de debrief was echter dat ik niet de kans kreeg om aan de opdrachtgever uit te leggen waarom opdracht 1 niet haalbaar zou zijn. Omdat hij vond dat één van de twee teams opdracht 1 moest uitwerken, werd daar helaas geen ruimte voor gegeven. Hierdoor kwamen we een beetje vast te zitten en konden wij ook niet verder. 
+
+Na overleg met Declan op woensdag hadden we besloten toch voor opdracht 1 te gaan. Hij gaf aan dat we niet dwars moesten gaan liggen tegenover de opdrachtgever, maar dat we een duidelijk voorstel moesten schrijven waarin we uitlegden waarom opdracht 2 de betere optie zou zijn — en dit goed moesten uitwerken.
