@@ -33,4 +33,9 @@ Na het bepalen van de opdracht zijn we bezig gegaan met de het maken van lo-fi w
 
 <img width="686" alt="Scherm­afbeelding 2025-05-27 om 13 41 15" src="https://github.com/user-attachments/assets/0f6257d2-4657-43ad-b4f7-3dab678cf4a8" />
 <img width="686" alt="Scherm­afbeelding 2025-05-27 om 13 41 09" src="https://github.com/user-attachments/assets/79bcface-89a6-48d8-b6c6-ba56310e7405" />
+<img width="686" alt="Scherm­afbeelding 2025-05-27 om 13 42 45" src="https://github.com/user-attachments/assets/66d758b4-3d73-4a01-86a1-1e5c9fbafea8" />
+<img width="686" alt="Scherm­afbeelding 2025-05-27 om 13 42 25" src="https://github.com/user-attachments/assets/9d38ff72-79df-4cce-92cc-650ca6e014b7" />
+
+Uiteindelijk hebben wij gekozen voor de laatste
+
 
