@@ -19,3 +19,9 @@ Ik wist eigenlijk al meteen dat opdracht 1 niet mogelijk zou zijn voor ons aange
 Het probleem tijdens de debrief was echter dat ik niet de kans kreeg om aan de opdrachtgever uit te leggen waarom opdracht 1 niet haalbaar zou zijn. Omdat hij vond dat één van de twee teams opdracht 1 moest uitwerken, werd daar helaas geen ruimte voor gegeven. Hierdoor kwamen we een beetje vast te zitten en konden wij ook niet verder. 
 
 Na overleg met Declan op woensdag hadden we besloten toch voor opdracht 1 te gaan. Hij gaf aan dat we niet dwars moesten gaan liggen tegenover de opdrachtgever, maar dat we een duidelijk voorstel moesten schrijven waarin we uitlegden waarom opdracht 2 de betere optie zou zijn — en dit goed moesten uitwerken.
+
+Uiteindelijk hebben wij besloten om een nieuwe ontsluiting te maken van het digitale archief van Framer Framed waarbij wij de focus leggen op toegankelijkheid voor de volgende doelgroepen:
+
+* Toegankelijk voor Mensen met een visuele beperking (slechtziend of blind)
+* Toegankelijk voor gebruikers van screenreaders of spraaknavigatie
+* Toegankelijk voor gebruikers zonder muis
