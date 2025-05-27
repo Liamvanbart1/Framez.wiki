@@ -44,6 +44,8 @@ In week 2 ben ik begonnen met één van mijn leerdoelen namelijk meer designen i
 
 <img width="1167" alt="Scherm­afbeelding 2025-05-27 om 14 27 27" src="https://github.com/user-attachments/assets/b33622b6-29ed-4a83-92e9-51d88eb2de3d" />
 <img width="1408" alt="Scherm­afbeelding 2025-05-27 om 14 27 13" src="https://github.com/user-attachments/assets/f850069e-1769-41f0-9dbd-3f2c6c4466b0" />
+<img width="1167" alt="Scherm­afbeelding 2025-05-27 om 14 37 28" src="https://github.com/user-attachments/assets/56a35653-7127-4eea-9cbe-3e6edae2fb8e" />
+<img width="809" alt="Scherm­afbeelding 2025-05-27 om 14 37 58" src="https://github.com/user-attachments/assets/a08717c0-4f19-4494-a17b-ebc480366b94" />
 
 
 
