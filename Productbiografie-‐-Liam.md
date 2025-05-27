@@ -40,6 +40,11 @@ Uiteindelijk hebben wij gekozen voor het laatste wireframe. Daarnaast hebben we 
 
 ## Week 2
 
+In week 2 ben ik begonnen met één van mijn leerdoelen namelijk meer designen ik heb ervoor gekozen om het design voor onze app te maken in figma. Ik heb de huidige stijl van Biblio-graph genomen als inspiratie. 
+
+<img width="1167" alt="Scherm­afbeelding 2025-05-27 om 14 27 27" src="https://github.com/user-attachments/assets/b33622b6-29ed-4a83-92e9-51d88eb2de3d" />
+<img width="1408" alt="Scherm­afbeelding 2025-05-27 om 14 27 13" src="https://github.com/user-attachments/assets/f850069e-1769-41f0-9dbd-3f2c6c4466b0" />
+
 
 
 
