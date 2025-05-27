@@ -42,7 +42,7 @@ Deze ideeën zijn gemaakt na de debriefing met de opdrachtgever, dus zijn al mee
 
 ## Week 2
 ### feedback victor en vasilis
-- victor heeft geholpen met de opzet van het link-systeem
+- victor heeft geholpen met de opzet van het link-systeem tussen de verschillende pagina's.
 - vasilis heeft tips gegeven voor de beschrijving van links, voeg toe en varier de content
 
 ### code:
@@ -55,7 +55,7 @@ Terwijl ik aan het werken was aan de styling liep ik tegen een probleem aan: de 
 
 
 ### team collab
-- styling commits and how it worked and stuff
+Ik heb deze week ook de eerste paar keer styling commits en pulls gemaakt, en ervaren hoe github in een samenwerkingsomgeving werkt. Veel was nieuw, en ik heb veel aan mijn teamgenoten gevraagd om te dubbel-checken of mijn commands wel goed waren. Ik heb wel het idee dat ik vertrouwder ben geraakt met het werken in branches, maar omdat ik weet dat het goed fout kan gaan laat ik nog steeds veel van mijn pulls controleren. 
 
 
 ## Week 3 
