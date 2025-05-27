@@ -25,3 +25,5 @@ Uiteindelijk hebben wij besloten om een nieuwe ontsluiting te maken van het digi
 * Toegankelijk voor Mensen met een visuele beperking (slechtziend of blind)
 * Toegankelijk voor gebruikers van screenreaders of spraaknavigatie
 * Toegankelijk voor gebruikers zonder muis
+
+Hierbij maken we het visueel wel aantrekkelijk maar proberen we het zo toegankelijk mogelijk te maken. We zitten helaas met wat beperkingen vanuit de database omdat hier bijvoorbeeld geen Alt teksten bij de afbeeldingen staan.
