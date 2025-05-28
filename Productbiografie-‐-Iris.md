@@ -63,3 +63,5 @@ Ik heb deze week ook de eerste paar keer styling commits en pulls gemaakt, en er
 - hele card link?
 - matthijs helpen met grid
 
+
+- hulp met de accecibility van de relatie lijst van de relatie
