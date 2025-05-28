@@ -78,11 +78,27 @@ try {
 Op woensdag heb ik met victor samen naar een bug gekeken. Omdat ik new URL gebruikte (geleerd tijdens api van Declan) pakte hij alleen de baseURL uit het .env bestand dit zorgde ervoor dat de search parameters dus /api/ff/search niet werden mee gegeven. ik heb dit aangepast door het volgende aan te passen.
 
 ```js
- const apiUrl = new URL(
-      `/api/ff/search?s=${encodeURIComponent(query)}`,
-      baseUrl
-    );
+app.get("/search", async (req, res) => {
+  const baseUrl = process.env.NIEUWE_BASE_URL;
+  const query = req.query.q;
 
+  try {
+    const apiUrl = new URL("/api/ff/search", baseUrl);
+    apiUrl.searchParams.append("s", query); // Veilig en automatisch geëncodeerd
+
+    // new URL is minder foutgevoelig en zorgt ervoor dat de string correct wordt geparsed naar een geldige URL
+
+    const response = await fetch(apiUrl);
+    console.log(response, "response");
+    const data = await response.json();
+    console.log(data, "data");
+
+    res.json({ results: data });
+  } catch (err) {
+    console.error("Search failed:", err);
+    res.status(500).json({ error: "Search error" });
+  }
+});
 ```
 Het gebruik van new URL() zorgt voor automatische validatie, correcte samenvoeging van base-URL en pad, eenvoudige en veilige toevoeging van queryparameters, en maakt de URL makkelijker te beheren en debuggen dan het handmatig samenstellen van een string.
 
