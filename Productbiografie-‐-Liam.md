@@ -75,7 +75,17 @@ try {
   res.status(500).json({ error: "Search error" });
 }
 ```
-De client side code om te fetchen ben ik nog mee bezig.
+Op woensdag heb ik met victor samen naar een bug gekeken. Omdat ik new URL gebruikte (geleerd tijdens api van Declan) pakte hij alleen de baseURL uit het .env bestand dit zorgde ervoor dat de search parameters dus /api/ff/search niet werden mee gegeven. ik heb dit aangepast door het volgende aan te passen.
+
+```   
+ const apiUrl = new URL(
+      `/api/ff/search?s=${encodeURIComponent(query)}`,
+      baseUrl
+    );
+
+```
+Het gebruik van new URL() zorgt voor automatische validatie, correcte samenvoeging van base-URL en pad, eenvoudige en veilige toevoeging van queryparameters, en maakt de URL makkelijker te beheren en debuggen dan het handmatig samenstellen van een string.
+
 
 
 
