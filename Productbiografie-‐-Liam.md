@@ -77,7 +77,7 @@ try {
 ```
 Op woensdag heb ik met victor samen naar een bug gekeken. Omdat ik new URL gebruikte (geleerd tijdens api van Declan) pakte hij alleen de baseURL uit het .env bestand dit zorgde ervoor dat de search parameters dus /api/ff/search niet werden mee gegeven. ik heb dit aangepast door het volgende aan te passen.
 
-```   
+```js
  const apiUrl = new URL(
       `/api/ff/search?s=${encodeURIComponent(query)}`,
       baseUrl
