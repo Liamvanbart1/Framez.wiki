@@ -148,6 +148,9 @@ input.addEventListener("input", () => {
 });
 ```
 
+De setTimeout zorgt hier voor debouncing, omdat de functie anders erg vaak wordt aangeroepen. Zonder deze techniek zou bij elke toetsaanslag de fetch worden uitgevoerd. Wat er nu gebeurt, is dat de functie pas 300 ms na de laatste toetsaanslag wordt aangeroepen.
+
+Helaas zijn de resultaten uit de search heel erg verschillend op dit moment kan ik op geen manier identificeren wat voor object ik terug krijg. Wanneer je zoekt via de algemene zoekfunctie, bevatten de resultaten soms een ff_id, soms een aid, soms een uuid, enzovoort. Wij willen graag kunnen zien wat voor type object het resultaat is, zodat we deze kunnen categoriseren. Als het bijvoorbeeld een persoon is, linken we naar de detailpagina van die persoon; als het een evenement is, dan linken we naar de detailpagina van dat evenement. Omdat dit nu niet mogelijk is heb ik besloten verder te gaan aan het maken/stylen van de header.
 
 
 
