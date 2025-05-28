@@ -60,21 +60,21 @@ Aan het begin van deze week hebben we van de developer de nieuwe API gekregen en
 
 Ten eerste heb ik besloten om alle endpoints in een .env-bestand te zetten, zodat deze niet openbaar op GitHub komen te staan. Ik merkte namelijk dat bij het opvragen van een gebruiker het gehashte wachtwoord zichtbaar is, wat natuurlijk niet de bedoeling is. Vervolgens heb ik een nieuwe route aangemaakt voor het search component. We willen de search over de hele app bruikbaar maken. Hiervoor moet het fetchen naar de search endpoint gebeuren in de client en niet in de server aangezien dit ervoor zou zorgen dat bij elke letter de pagina opnieuw zou laden.
 
-`const baseUrl = process.env.NIEUWE_BASE_URL;
-  const query = req.query.q;
+```js
+const baseUrl = process.env.NIEUWE_BASE_URL;
+const query = req.query.q;
 
-  try {
-    const apiUrl = new URL(/search?s=${encodeURIComponent(query)}, baseUrl);
-    const response = await fetch(apiUrl);
-    const data = await response.json();
+try {
+  const apiUrl = new URL(`/search?s=${encodeURIComponent(query)}`, baseUrl);
+  const response = await fetch(apiUrl);
+  const data = await response.json();
 
-    res.json({ results: data });
-  } catch (err) {
-    console.error("Search failed:", err);
-    res.status(500).json({ error: "Search error" });
-  }
-});
-`
+  res.json({ results: data });
+} catch (err) {
+  console.error("Search failed:", err);
+  res.status(500).json({ error: "Search error" });
+}
+```
 De client side code om te fetchen ben ik nog mee bezig.
 
 
