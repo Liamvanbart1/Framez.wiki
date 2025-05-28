@@ -102,6 +102,51 @@ app.get("/search", async (req, res) => {
 ```
 Het gebruik van new URL() zorgt voor automatische validatie, correcte samenvoeging van base-URL en pad, eenvoudige en veilige toevoeging van queryparameters, en maakt de URL makkelijker te beheren en debuggen dan het handmatig samenstellen van een string.
 
+Het fetchen gebeurt zoals eerder gezegd dus in de front-end dat doe ik met de volgende code:
+
+
+```js
+const input = document.getElementById("search-input");
+const overlay = document.getElementById("search-overlay");
+const resultsContainer = document.getElementById("search-results");
+
+let timeout;
+input.addEventListener("input", () => {
+  const query = input.value.trim();
+
+  clearTimeout(timeout);
+
+  if (query.length < 2) {
+    overlay.classList.add("hidden");
+    resultsContainer.innerHTML = "";
+    return;
+  }
+
+  timeout = setTimeout(async () => {
+    try {
+      const res = await fetch(`/search?q=${encodeURIComponent(query)}`);
+      const data = await res.json();
+
+      if (data.results && data.results.length > 0) {
+        resultsContainer.innerHTML = data.results
+          .map(
+            (result) =>
+              `<div>${result.title || result.title_en || result.name}</div>`
+          )
+          .join("");
+        overlay.classList.remove("hidden");
+      } else {
+        resultsContainer.innerHTML = "<div>No results found</div>";
+        overlay.classList.remove("hidden");
+      }
+    } catch (err) {
+      resultsContainer.innerHTML = "<div>Error loading search</div>";
+      overlay.classList.remove("hidden");
+      console.error(err);
+    }
+  }, 300);
+});
+```
 
 
 
