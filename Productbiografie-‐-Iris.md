@@ -62,9 +62,14 @@ Ik heb deze week ook de eerste paar keer styling commits en pulls gemaakt, en er
 ### feedback cyd
 - hele card link?
 - matthijs helpen met grid
+De beste manier om te bewijzen dat je iets heb geleerd is het uitleggen aan iemand anders. Ik heb deze week aan Matthijs uitgelegd hoe  grid werkt, en samen met hem een voorstel voor het grid van de main component te maken. 
 
 
 - hulp met de accecibility van de relatie lijst van de relatie
 > details? button? :target? named anchors? :focus-withing? checkbox? Skiplink(wel of geen links?)
+Tijdens het coderen van de lijst met relaties van de relatie kwam ik voor een interessant vraagstuk. 
+
+<img width="402" alt="Screenshot 2025-05-28 at 10 45 57" src="https://github.com/user-attachments/assets/f4578244-6ef5-4179-8460-d5c7bd26e466" />
+
 
 ## Week 4
