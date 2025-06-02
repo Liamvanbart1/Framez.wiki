@@ -66,3 +66,5 @@ Ik heb deze week ook de eerste paar keer styling commits en pulls gemaakt, en er
 
 - hulp met de accecibility van de relatie lijst van de relatie
 > details? button? :target? named anchors? :focus-withing? checkbox? Skiplink(wel of geen links?)
+
+## Week 4
