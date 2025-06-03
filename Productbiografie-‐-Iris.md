@@ -59,19 +59,47 @@ Ik heb deze week ook de eerste paar keer styling commits en pulls gemaakt, en er
 
 
 ## Week 3 
-### feedback cyd
-- hele card link?
-- matthijs helpen met grid
+### Toegankelijkheid
+Ik heb deze week aan Cyd hulp gevraagd voor hulp met de toegankelijkheid van de relaties. De relaties horen links te zijn, maar het is onlogisch om van het hele vakje een link te maken omdat dat alles voorgelezen word door een screen reader. Cyd heeft me de tip gegeven op alleen de titel een link te maken, maar wel om de proberen om het hele vak klikbaar te maken voor muisnavigatie. Dit is gelukt, echter tijdelijk uitgezet door een ander interactief object wat werd overheerst. Aan het einde van deze week was er nog geen oplossing gevonden.
+
+### Matthijs helpen met grid
 De beste manier om te bewijzen dat je iets heb geleerd is het uitleggen aan iemand anders. Ik heb deze week aan Matthijs uitgelegd hoe  grid werkt, en samen met hem een voorstel voor het grid van de main component te maken. 
 
+### relatielijst en toegankelijkheid
+In de relatie-component staat er een lijstje met diens relaties. Doordat veel van deze relaties hele lange namen hebben en/of heel veel relaties hebben we besloten dat we de relaties willen kunnen verstoppen. Ik ben hier heel diep ingedoken om dit ook zo toegankelijk mogelijk te houden. 
 
-- hulp met de accecibility van de relatie lijst van de relatie
-> details? button? :target? named anchors? :focus-withing? checkbox? Skiplink(wel of geen links?)
-Tijdens het coderen van de lijst met relaties van de relatie kwam ik voor een interessant vraagstuk. 
+Een ding wat algemeen
+- relaties geen link maar tekst
+
+ 
+#### dropdown
+Als eerste heb ik een dropdown gemaakt. Ik wou mogelijk maken dat de eerste regel van de relaties zichtbaar was, en aangezien de hoeveelheid relaties op de eerste regel variabel is heb ik alles in een lijst in de summary gezet, en de hoogte van het blok aangepast met behulp van de :opened state. Dit is natuurlijk niet semantisch correct, dus ik ben naar de leraren gegaan voor andere oplossingen en heb een heleboel suggesties gekregen. Ik heb er veel van uitgewerkt en getest, en ik heb de meest opmerkelijke hieronder beschreven: 
 
 <img width="402" alt="Screenshot 2025-05-28 at 10 45 57" src="https://github.com/user-attachments/assets/f4578244-6ef5-4179-8460-d5c7bd26e466" />
+<img width="703" alt="Screenshot 2025-05-28 at 10 49 02" src="https://github.com/user-attachments/assets/cb12b93e-602a-4533-a363-7767918c1327" />
+
+#### checkbox in lijst
+Een andere oplossing die ik heb geprobeerd is om in de lijst een knop(checkbox) toe te voegen waarmee de rest van de lijst word uitgeklapt. Ik wou de knop alleen aan de rechterkant van de relaties hebben, wat lastig bleek te zijn aangezien de grootte en hoeveelheid van de relaties variabel is. 
+
+<img width="757" alt="Screenshot 2025-05-28 at 14 48 04" src="https://github.com/user-attachments/assets/8ce90f0c-c0d9-44c6-9de9-7511024e1e4d" />
+<img width="344" alt="Screenshot 2025-05-28 at 14 47 52" src="https://github.com/user-attachments/assets/5c780029-087e-4ef9-947e-b8e5c82e56f8" />
+<img width="344" alt="Screenshot 2025-05-28 at 14 47 45" src="https://github.com/user-attachments/assets/b120471f-d091-42e8-b828-670cabf79586" />
+
+#### checkbox onafhankelijk van lijst
+Weer een andere oplossing die ik heb geprobeerd is de checkbox onafhankelijk maken van de lijst. Hierbij waren er helaas ook problemen met de positioning van de knop, aangezien hij vast word gezet in verhouding op de card, en de positie zou moeten veranderen als er meer of minder text is , en de hoeveelheid relaties zodra de lijst zichtbaar is. Op het voorbeeld hieronder is de knop relatief aan de onderkant van de card, waardoor hij onder de relaties schuift op het moment dat ze toegevoegd worden aan de kaart.
+
+<img width="246" alt="Screenshot 2025-05-28 at 15 01 52" src="https://github.com/user-attachments/assets/977157f1-9b12-4591-a681-89683e10434c" />
+<img width="711" alt="Screenshot 2025-05-28 at 15 02 36" src="https://github.com/user-attachments/assets/6b0e488d-1390-4c76-b6e4-1701c49f9893" />
+
+#### Dropdown(nog een keer)
+Na veel dingen geprobeerd te hebben
+
+<img width="669" alt="Screenshot 2025-05-28 at 15 36 39" src="https://github.com/user-attachments/assets/2a24d54a-3e67-49c5-a215-e186a624ed67" />
+<img width="669" alt="Screenshot 2025-05-28 at 15 36 48" src="https://github.com/user-attachments/assets/19a1999e-c7e8-4025-84e4-bc9f28cea541" />
 
 
 ## Week 4
-### voortgang met cyd
+### Documentatie
+- gesprekken opdrachtgever documentatie
+- productbio up-to date
 
