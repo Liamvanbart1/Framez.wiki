@@ -68,8 +68,7 @@ De beste manier om te bewijzen dat je iets heb geleerd is het uitleggen aan iema
 ### relatielijst en toegankelijkheid
 In de relatie-component staat er een lijstje met diens relaties. Doordat veel van deze relaties hele lange namen hebben en/of heel veel relaties hebben we besloten dat we de relaties willen kunnen verstoppen. Ik ben hier heel diep ingedoken om dit ook zo toegankelijk mogelijk te houden. 
 
-Een ding wat algemeen
-- relaties geen link maar tekst
+Een ding wat algemeen is besloten is dat de relaties van de relaties geen links worden, maar alleen informatie. De relaties van de main subject van de pagina zijn wel links. Door de extra links weg te halen is de site veel minder chaotisch.
 
  
 #### dropdown
@@ -92,10 +91,11 @@ Weer een andere oplossing die ik heb geprobeerd is de checkbox onafhankelijk mak
 <img width="711" alt="Screenshot 2025-05-28 at 15 02 36" src="https://github.com/user-attachments/assets/6b0e488d-1390-4c76-b6e4-1701c49f9893" />
 
 #### Dropdown(nog een keer)
-Na veel dingen geprobeerd te hebben
+Na veel dingen geprobeerd te hebben en overlegd te hebben met mijn team hebben we besloten dat we geen preview hoeven hebben van de relaties, en dus alles in een dropdown kan. zucht. Deze oplossing werkt, een kleine preview van de hoeveelheid relaties maakt het af en werkbaar.
 
-<img width="669" alt="Screenshot 2025-05-28 at 15 36 39" src="https://github.com/user-attachments/assets/2a24d54a-3e67-49c5-a215-e186a624ed67" />
 <img width="669" alt="Screenshot 2025-05-28 at 15 36 48" src="https://github.com/user-attachments/assets/19a1999e-c7e8-4025-84e4-bc9f28cea541" />
+<img width="669" alt="Screenshot 2025-05-28 at 15 36 39" src="https://github.com/user-attachments/assets/2a24d54a-3e67-49c5-a215-e186a624ed67" />
+
 
 
 ## Week 4
