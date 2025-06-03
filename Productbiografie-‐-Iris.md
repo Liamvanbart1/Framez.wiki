@@ -103,3 +103,7 @@ Na veel dingen geprobeerd te hebben en overlegd te hebben met mijn team hebben w
 - gesprekken opdrachtgever documentatie
 - productbio up-to date
 
+### feedback sanne
+- meer testen
+- meer onderzoek (regelgrootte, lettergrootte) (light/dark, kleurenblindheidpallet)
+
