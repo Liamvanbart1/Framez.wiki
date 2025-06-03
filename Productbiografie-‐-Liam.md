@@ -152,6 +152,78 @@ De setTimeout zorgt hier voor debouncing, omdat de functie anders erg vaak wordt
 
 Helaas zijn de resultaten uit de search heel erg verschillend op dit moment kan ik op geen manier identificeren wat voor object ik terug krijg. Wanneer je zoekt via de algemene zoekfunctie, bevatten de resultaten soms een ff_id, soms een aid, soms een uuid, enzovoort. Wij willen graag kunnen zien wat voor type object het resultaat is, zodat we deze kunnen categoriseren. Als het bijvoorbeeld een persoon is, linken we naar de detailpagina van die persoon; als het een evenement is, dan linken we naar de detailpagina van dat evenement. Omdat dit nu niet mogelijk is heb ik besloten verder te gaan aan het maken/stylen van de header.
 
+## Week 4
+
+Deze week begon met een gesprek met de opdrachtgever. Tijdens het gesprek kwamen een aantal belangrijke punten naar voren, maar er was ook wat verwarring. Cas, onze opdrachtgever, leek niet helemaal duidelijk te hebben welke opdracht wij precies aan het uitvoeren zijn. Hij gaf namelijk aan dat de website iets nieuws moest bieden, in plaats van een simpele kloon van de huidige site zonder verbeteringen. Er was onduidelijkheid of wij opdracht 1 (de remake van de FF-site) of opdracht 2 (een database met focus op toegankelijkheid) aan het maken waren.
+
+Gedurende het gesprek noemde Cas verschillende features van de FF-site, zoals recente evenementen, die hij graag toegevoegd zou zien. Wij hebben geprobeerd duidelijk te maken dat dit niet ons primaire doel is. Nadat we onze plannen voor de homepagina presenteerden — waarbij ‘search the archive’ prominent aanwezig is — leek hij dit beter te begrijpen. Toch stelde hij later alsnog voor om bepaalde FF-features toe te voegen, waardoor de communicatie hierover niet helemaal soepel verliep.
+
+Cas benadrukte daarnaast het belang van herkenbaarheid: de site moet duidelijk als onderdeel van Framer Framed herkenbaar zijn. Bijvoorbeeld door elementen over te nemen zoals het logo linksboven en het menu met vaste pagina’s.
+
+Een ander belangrijk aandachtspunt voor Cas is de toegankelijkheid. Hij vindt dat de site iets moet bieden wat de huidige site niet heeft, zodat bezoekers in verschillende situaties effectief geholpen worden. Naast onze focus op mensen met visuele beperkingen, noemde hij ook gebruikers met langzaam internet en de mogelijkheid om webpagina’s te kunnen printen als voorbeelden.
+
+Tijdens het gesprek bespraken we mogelijke features zoals een ingebouwde screenreader, breadcrumbs en een link naar het menu van de FF-site.
+
+We hebben afgesproken dat we volgende week maandag alle pagina’s kunnen laten zien. De week daarna besteden we tijd aan de puntjes op de i. Ook is er een datum gepland voor het eindgesprek.
+
+Ik ben deze week verder gegaan met de search-functie en het linken van de pagina's hieraan.
+
+Na het probleem bij de developer neer te hebben gelegd, is hij met een oplossing gekomen, namelijk nodetypes: deze types definiëren wat een object is. Voor nu konden wij de volgende nodetypes vinden:
+
+```js
+const allowedTypes = [
+  "person",
+  "organisation",
+  "collective",
+  "event",
+  "launch",
+  "article",
+  "review",
+];
+```
+Vervolgens gebruik ik deze types om de goede route te kiezen.
+
+```js
+
+
+            el.addEventListener("click", (e) => {
+              e.preventDefault();
+              const uuid = el.dataset.uuid;
+              const type = el.dataset.type;
+
+              let href = "#";
+              switch (type) {
+                case "person":
+                  href = `/person/${uuid}`;
+                  break;
+                case "organisation":
+                  href = `/organisation/${uuid}`;
+                  break;
+                case "collective":
+                  href = `/collective/${uuid}`;
+                  break;
+                case "event":
+                  href = `/event/${uuid}`;
+                case "launch":
+                  href = `/event/${uuid}`;
+                  break;
+                case "article":
+                  href = `/event/${uuid}`;
+                  break;
+                case "review":
+                  href = `/event/${uuid}`;
+                  break;
+                default:
+                  return;
+              }
+```
+
+Nu ik op basis van het type door kan linken naar de juiste route om de data weer te geven kan ik gelukkig weer verder. We hebben op dit moment nog niet alle routes af, maar zijn hier mee bezig. Zodra de achterkant van het search-component werkt, ga ik verder met de styling en daarna begin ik met het maken van de homepagina. Het design van de homepagina viel goed in de smaak, wat fijn is om te horen.
+
+
+
+
+
 
 
 
