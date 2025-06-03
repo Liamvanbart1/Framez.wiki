@@ -73,3 +73,5 @@ Tijdens het coderen van de lijst met relaties van de relatie kwam ik voor een in
 
 
 ## Week 4
+### voortgang met cyd
+
