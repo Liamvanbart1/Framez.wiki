@@ -1,3 +1,4 @@
+# Gesprek opdrachtgever 2‐6
 we hebben gesproken met cas en onze progressie aan het project laten zien. 
 
 ## Verwarring opdracht 1 en opdracht 2
@@ -11,10 +12,11 @@ Cas wilt graag dat de site herkenbaarder is als een site van Framer framed. Dit 
 Wat Cas heel belangrijk vind is dat de site die wij maken iets heeft wat de huidige site niet heeft, iets wat ervoor zorgt dat bezoekers in verschillende situaties kunnen worden doorgestuurd. "Voor deze groep, die dit probleem heeft, is deze site de oplossing". Hij stelde een aantal dingen voor naast ons hoofddoel (blind en bijziend), zoals mensen met laag internet en de functie op de webpagina te kunnen printen.
 
 ## besproken features
+We hebben in het gesprek met cas een aantal mogelijke features besproken:
 - screenreader op pagina zelf
 - breadcrumbs
-- 
+- menu/ link naar menu op de FF pagina
 
 ## afspraken volgende week
-We hebben met cas afgesproken dat we volgende week maandag alle pagina's kunnen laten zien, en dat we de week erna kunnen spenderen aan de puntjes op de i zetten. Ook hebben we een datum gezet voor het eindgesprek.
+We hebben met cas afgesproken dat we volgende week maandag alle pagina's kunnen laten zien, en dat we de week erna kunnen spenderen aan de puntjes op de i zetten. Ook hebben we een datum voor het eindgesprek gezet.
 
