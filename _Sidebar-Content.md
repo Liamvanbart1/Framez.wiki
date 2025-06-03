@@ -31,7 +31,7 @@
 ## Week 4
 * [gesprek opdrachtgever 2-6]
 
-[gesprek opdrachtgever 2-6]:
+[gesprek opdrachtgever 2-6]: https://github.com/Liamvanbart1/Framez/wiki/Gesprek-opdrachtgever-2%E2%80%906
 
 ## Productbiografie
 * [Iris]
