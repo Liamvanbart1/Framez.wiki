@@ -26,3 +26,14 @@ De gebruikte kleuren zijn:
 (kleur randomiser)
 * https://webaim.org/resources/contrastchecker/
 (Contrast checker)
+
+## design
+Ons eerste design, gebruik makend van de kleuren van de bibliograph. 
+> home pagina
+![Homepage](https://github.com/user-attachments/assets/0ff2e31b-2578-4c46-9676-b0e9f28e4a74)
+> detail pagina
+![Detailpagina](https://github.com/user-attachments/assets/9ab156cb-ad10-4de9-b3c8-93a37f4b862f)
+
+
+
+
