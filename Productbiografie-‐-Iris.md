@@ -113,4 +113,10 @@ Na veel dingen geprobeerd te hebben en overlegd te hebben met mijn team hebben w
 
 ### toegankelijkheid
 -fixen van de kleuren
+- light/dark mode
+
+- screenreader test
+
+### samenwerking team
+- 
 
