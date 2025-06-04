@@ -1,7 +1,7 @@
 ## Font
 https://abcdinamo.com/typefaces/favorit
 
-> Ze gebruiken Favorit Regular for h1 en Favorit minium for small text.
+Framer Framed gebruikt Favorit Regular voor H1 elementen en Favorit minimum for kleine text, wij nemen dit over voor ons project.
 
 ## Kleuren
 We gebruiken de kleuren van de bibliograph als basis voor de site, door dat het zeer duidelijk is over verschillende kleuren die verschillende categorien zijn. Wij hebben deze kleuren aangepast naar een kleurenblind vriendelijke set, die ook rekening houdt met de contrastwaardes.
@@ -9,8 +9,6 @@ We gebruiken de kleuren van de bibliograph als basis voor de site, door dat het 
 Het gekozen kleurenpallet, ernaast 3 gefilterde palletten voor verschillende soorten kleurenblindheid:
 
 <img width="383" alt="Screenshot 2025-06-04 at 11 06 18" src="https://github.com/user-attachments/assets/89deba67-6776-4ab6-b4d7-da28b0fc11f7" />
-
-
 
 
 ### De gebruikte kleuren en variabelen zijn:
