@@ -110,3 +110,6 @@ Na veel dingen geprobeerd te hebben en overlegd te hebben met mijn team hebben w
 ### feedback declan
 - wat hij kan zien is er geen tijd voor details als toegankelijkheid, focus op een werkende site
 
+### toegankelijkheid
+-fixen van de kleuren
+
