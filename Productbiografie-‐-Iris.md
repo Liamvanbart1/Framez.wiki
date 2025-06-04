@@ -107,3 +107,6 @@ Na veel dingen geprobeerd te hebben en overlegd te hebben met mijn team hebben w
 - meer testen
 - meer onderzoek (regelgrootte, lettergrootte) (light/dark, kleurenblindheidpallet)
 
+### feedback declan
+- wat hij kan zien is er geen tijd voor details als toegankelijkheid, focus op een werkende site
+
