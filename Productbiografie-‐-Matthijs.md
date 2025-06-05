@@ -9,11 +9,23 @@
 * CSS art
 > Waarom: Ik vind dat ok ben met CSS maar ik wil graag een design namaken zo close mogelijk,
 
-> Hoe: Ik ga eerst de design bekijken 
+> Hoe: Ik ga eerst de design bekijken gemaakt door mij of andere. Vragen voor feedback en hoe ik dit zou doen. En dan het proberen te maken met een foto ernaast.
 
-* Hulp vrage
-> 
-* Javascript
-> 
+* Hulp vragen
+> Waarom: Vragen stelen is iets dat ik altijd moeite heb gehad als ik problemen heb. Ik voel dat ik het niet goed kan uitleggen en dat ik het zelf moet oplossen.
+
+> Hoe: Ik moet meer vragen stelen. Ik ga vragen wat mensen er van vinden wat ik doe. Dat ik begrijp wat ze bedoelen met hun uitleg en minder bang zijn voor zwakker gezien te worden.
 
 ## Week 1
+
+
+## Week 2
+
+
+## Week 3
+
+
+## Week 4
+
+
+## Week 5
