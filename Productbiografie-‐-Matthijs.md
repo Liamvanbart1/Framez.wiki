@@ -17,6 +17,7 @@
 > Hoe: Ik moet meer vragen stelen. Ik ga vragen wat mensen er van vinden wat ik doe. Dat ik begrijp wat ze bedoelen met hun uitleg en minder bang zijn voor zwakker gezien te worden.
 
 ## Week 1
+<img width="686" alt="Scherm­afbeelding 2025-05-27 om 13 41 15" url="https://media.discordapp.net/attachments/753143179875844101/1380282648810754120/image.png?ex=68434fe3&is=6841fe63&hm=7013ad2d1843e33009b065ed35c78959cf0d394015e7f6a1a28085371dc599f5&=&format=webp&quality=lossless&width=740&height=825" />
 
 
 ## Week 2
