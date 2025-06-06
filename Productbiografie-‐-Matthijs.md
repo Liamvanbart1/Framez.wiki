@@ -29,6 +29,7 @@ I workt on two different WCAG problems and trying to make examples of how to imp
 > They had a contrast issue (And still honestly) with their most used purple on black background. This issue I tried resolving with changing color with a little lighter purple. Changing the black with not change the contrast level at all.
 
 ## Week 2
+> started on a simple version of the detail page but later just making the left side of the detail page using flex box
 
 
 ## Week 3
