@@ -125,3 +125,9 @@ Na veel dingen geprobeerd te hebben en overlegd te hebben met mijn team hebben w
 ### samenwerking team
 - 
 
+***
+* Door (screenreader/tab) testen ontdekt dat er een dubbele knop staat
+* :hover :active en :focus state
+* margin styling (inspiratie uit de talk van nils)
+
+
