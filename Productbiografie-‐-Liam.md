@@ -220,9 +220,28 @@ Vervolgens gebruik ik deze types om de goede route te kiezen.
 
 Nu ik op basis van het type door kan linken naar de juiste route om de data weer te geven kan ik gelukkig weer verder. We hebben op dit moment nog niet alle routes af, maar zijn hier mee bezig. Zodra de achterkant van het search-component werkt, ga ik verder met de styling en daarna begin ik met het maken van de homepagina. Het design van de homepagina viel goed in de smaak, wat fijn is om te horen.
 
+## Week 4
+Deze week begon met een probleem namelijk dat wanneer ik op sommig search resultaten klikte ik geen pagina te zien kreeg maar ik de volgende error kreeg: 
 
+Fout bij ophalen event: TypeError: Cannot read properties of undefined (reading 'title_nl')
+    at file:///Users/liamvanbart/Documents/school/WebDesignAndDev/Framez/server/server.js:131:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///Users/liamvanbart/Documents/school/WebDesignAndDev/Framez/node_modules/@tinyhttp/app/dist/app.js:25:13
+    at async file:///Users/liamvanbart/Documents/school/WebDesignAndDev/Framez/node_modules/@tinyhttp/app/dist/app.js:255:13
+GET 500 Internal Server Error /event/undefined
 
+Dit bleek te komen doordat sommige search resultaten geen uuid hebben. Ik heb dit opgelost door een filter toe te voegen wat de resultaten zonder uuid niet laat zien. 
 
+```js
+const filtered = data.results.filter(result => {
+  return (
+    result.uuid && 
+    result.nodetype && 
+    allowedTypes.includes(result.nodetype.toLowerCase())
+  );
+});
+
+```
 
 
 
