@@ -116,18 +116,27 @@ Na veel dingen geprobeerd te hebben en overlegd te hebben met mijn team hebben w
 ### feedback declan
 - wat hij kan zien is er geen tijd voor details als toegankelijkheid, focus op een werkende site
 
-### toegankelijkheid
--fixen van de kleuren
-- light/dark mode
+### Toegankelijkheid
+#### Kleuren
+Na in de eerste week de kleuren van FF getest te hebben, hebben we het design gemaakt in de kleuren van de bibliograph. Ik heb deze week gespendeerd om deze kleuren een geupdate versie te geven, waarbij ook rekening word gehouden met kleurenblindheid. Als basis heb ik het Wong kleurenpallet gebruikt, gemaakt door Bang Wong. Daarna heb ik deze kleuren getest met een contrast checker, en een van de kleuren aangepast zodat het contrast klopt en de kleur verschilt van de anderen, zelfs voor mensen met kleurenblindheid. 
 
-- screenreader test
+<img width="400" alt="Screenshot 2025-06-04 at 10 45 28" src="https://github.com/user-attachments/assets/405cf2ae-8c5e-49ee-9699-10661fe9ab81" />
+<img width="400" alt="Screenshot 2025-06-04 at 11 06 08" src="https://github.com/user-attachments/assets/0082f53e-189b-4939-b1d8-e5156ea8fc6f" />
+<img width="200" alt="Screenshot 2025-06-04 at 11 06 18" src="https://github.com/user-attachments/assets/1c2517b2-bc2e-4be9-9f16-ef952cd27dd9" />
+
+Ik heb ook een light/dark mode gemaakt, ervoor zorgend dat de contrasten nog steeds kloppen.
+
+#### Screenreader
+Ik heb deze week ook veel getest met screenreader. Dit was heel interesant, want ik heb ondervonden dat het heel onwennig is om over de pagina te bewegen. Zodra je /tab/ indrukt, leest hij alleen de knop/element op waar je op staat, en bijvoorbeeld niet het uitgeklapte gedeelte. Ik heb hiermee ook ontdekt, dat de knop er dubbel stond (twee op elkaar).
+
+#### States
+* :hover :active en :focus state
 
 ### samenwerking team
-- 
+- Online werken
+- bezig met kleine fixes terwijl je aan het wachten bent op hele pagina's
 
-***
-* Door (screenreader/tab) testen ontdekt dat er een dubbele knop staat
-* :hover :active en :focus state
+### Styling
 * margin styling (inspiratie uit de talk van nils)
 
 
