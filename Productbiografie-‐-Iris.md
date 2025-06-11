@@ -141,6 +141,7 @@ Ik heb door gebruik te maken van media queries een mobile layout gemaakt voor on
 
 ## Week 5
 - gesprek opdrachtgever, design fixes
-- legenda maken, schetsen
+- legenda maken, schetsen, popover
 - kleuren en classes eventlist
+
 
