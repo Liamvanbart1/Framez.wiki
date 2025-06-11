@@ -29,17 +29,17 @@ vanuit het idee dat we opdracht 2 gaan uitvoeren heb ik samen met het team een a
 
 <details>
 <summary>mindmap</summary>
-![image](https://github.com/user-attachments/assets/dc09bc18-8245-4bb1-9807-be98543ad74c)
+<img src="https://github.com/user-attachments/assets/dc09bc18-8245-4bb1-9807-be98543ad74c" />
 </details>
 
 <details>
 <summary>flows</summary>
-![Afbeelding van WhatsApp op 2025-06-11 om 19 34 40_73a82d1b](https://github.com/user-attachments/assets/0929e9ad-e15b-4e70-9a3f-cb632d5e0e3a)
+<img src="https://github.com/user-attachments/assets/0929e9ad-e15b-4e70-9a3f-cb632d5e0e3a" />
 </details>
 
 <details>
 <summary>concept ideeën</summary>
-![image](https://github.com/user-attachments/assets/1b00bdcc-ac97-44ed-8a4c-7397e53c2931)
+<img src="https://github.com/user-attachments/assets/1b00bdcc-ac97-44ed-8a4c-7397e53c2931" />
 </details>
 
 ### database onderzoeken
