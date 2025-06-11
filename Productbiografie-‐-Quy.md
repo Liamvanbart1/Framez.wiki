@@ -25,16 +25,21 @@ Toen we terug kwamen van de debrief kwamen we er heel snel op uit om voor opdrac
 Ons idee voor opdracht 2 was om een ontsluiting te maken van de huidige Framer-framed database gericht op toegankelijheid voor blind/slechtzienden die een screenreader en gebruikers die genoodzaakt zijn om alleen toetsenbord navigatie te gebruiken.
 
 ### conceptualiseren
-vanuit het idee dat we opdracht 2 gaan uitvoeren heb ik samen met het team een aantal ideeën uitgeschetst. Ik heb zelf ook een aantal schetsen gemaakt van hoe de flows er uit zou kunnen zien.
+vanuit het idee dat we opdracht 2 gaan uitvoeren heb ik samen met het team een aantal ideeën geschetst en een mindmap gemaakt om een beeld te krijgen van de opdracht. Ik heb zelf ook een aantal schetsen gemaakt van hoe de flows er uit zou kunnen zien.
+
+<details>
+<summary>mindmap</summary>
+![image](https://github.com/user-attachments/assets/dc09bc18-8245-4bb1-9807-be98543ad74c)
+</details>
 
 <details>
 <summary>flows</summary>
-![image](https://github.com/user-attachments/assets/3090ee23-2195-41d2-8aed-c4601902bd09)
+![Afbeelding van WhatsApp op 2025-06-11 om 19 34 40_73a82d1b](https://github.com/user-attachments/assets/0929e9ad-e15b-4e70-9a3f-cb632d5e0e3a)
 </details>
 
 <details>
 <summary>concept ideeën</summary>
-![image](https://github.com/user-attachments/assets/3090ee23-2195-41d2-8aed-c4601902bd09)
+![image](https://github.com/user-attachments/assets/1b00bdcc-ac97-44ed-8a4c-7397e53c2931)
 </details>
 
 ### database onderzoeken
