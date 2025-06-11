@@ -634,7 +634,7 @@ app.get('/event/:event', async (req, res) => {
 ```
 </details>
 
-Omdat een persoon een naam heeft en geen titel zoals andere objecten, moet deze dus ook op deze manier worden doorgegeven naar de frontend. In liquid staat het zo dat als er geen naam is, dat er dan een titel komt te staan.
+Omdat een persoon een naam heeft en geen titel zoals andere objecten, moet deze dus ook op deze manier worden doorgegeven naar de frontend. In liquid staat het zo dat als er geen naam is, dat er dan een titel komt te staan. ik heb hetzelfde ook toegepast op andere componenten die de titel of naam weergeven van een object/persoon.
 
 <details>
 <summary>code weergeven subrelaties</summary>
