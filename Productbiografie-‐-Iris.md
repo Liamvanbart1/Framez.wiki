@@ -143,5 +143,6 @@ Ik heb door gebruik te maken van media queries een mobile layout gemaakt voor on
 - gesprek opdrachtgever, design fixes
 - legenda maken, schetsen, popover
 - kleuren en classes eventlist
+- footer icons, adding titles
 
 
