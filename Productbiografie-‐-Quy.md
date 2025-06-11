@@ -231,3 +231,124 @@ const renderTemplate = async (template, data = {}, res = null) => {
   </nav>
 ```
 </details>
+
+### Data ophalen voor detailpagina
+Deze week heb ik ook geprobeerd content op te halen voor de detailpagina voor evenementen van Framer Framed. Elk object in de bibliograph database heeft een uuid, met dit id kan ik alle benodigde content en relaties van het object ophalen. vervolgens laat ik deze content zien met behulp van een liquid template. 
+
+Om bij deze pagina te komen is er momenteel een lijst gemaakt die alle evenementen heeft van een bepaald jaar, deze linkt naar de juiste route voor elke uuid. 
+
+<details>
+<summary>code lijst van evenementen</summary>
+
+```html
+<ul>
+  {% for e in event %}
+    <li><a href="/event/{{ e.node.uuid }}">{{ e.node.title_nl }}</a></li>
+  {% endfor %}
+</ul>
+```
+</details>
+
+<details>
+<summary>code detailpagina content ophalen</summary>
+
+```js
+app.get('/event/:event', async (req, res) => {Add commentMore actions
+  const uuid = req.params.event;
+
+  try {
+    // Haal de node-informatie op via UUID
+    const url = `https://archive.framerframed.nl/api/node-by-id/${uuid}`;
+    const response = await fetch(url);
+    const json = await response.json();
+
+    // Render met opgehaalde node
+    return res.send(renderTemplate('server/views/detail.liquid', {
+      title: json.node.title_nl || json.node.title_en || 'Event detail',
+      event: json.node,
+      assets: json.assets || [],
+      relations: json.rels || []
+    }));
+  } catch (error) {
+    console.error("Fout bij ophalen event:", error);
+    return res.status(500).send('Fout bij ophalen eventgegevens.');
+  }
+});
+```
+</details>
+
+<details>
+<summary>code detailpagina liquid</summary>
+
+```html
+{% block content %}
+{% if event.title_nl %}
+  <h1>{{ event.title_nl }}</h1>
+{% elsif event.title_en %}
+  <h1>{{ event.title_en }}</h1>
+{% else %}
+  <h1>Event detail</h1>
+{% endif %}
+
+{% if event.content_nl %}
+  <div>{{ event.content_nl }}</div>
+{% else %}
+  <div>{{ event.content_en }}</div>
+{% endif %}Add commentMore actions
+
+<p><strong>Start:</strong> {{ event.date_start }}</p>
+<p><strong>Einde:</strong> {{ event.date_end }}</p>
+
+<h2>Gerelateerde personen / relaties:</h2>
+<ul>
+  {% for rel in relations %}
+    {% if rel.node.name %}
+      <li>{{ rel.node.name }}</li>
+    {% endif %}
+  {% endfor %}
+</ul>
+
+{% endblock %}
+```
+</details>
+
+
+Later deze week heb ik ervoor gezorgd dat de juist data in component werd gezet dat Mathijs heeft gemaakt. in `detail.liquid` wordt nu het component gerenderd:
+```
+{% render 'server/components/detailObject/detailObject.liquid', event: event, relations: relations %}
+```
+<details>
+<summary>code data in component</summary>
+
+```html
+<section class="object">
+        <div class="object-background">
+            <time datetime="17-05-2024" class="year">17-05-2024</time>
+        </div>
+        <div class="object-container">
+            {% if event.title_nl %}
+            <h1 class="event">{{ event.title_nl }}</h1>
+            {% elsif event.title_en %}
+            <h1 class="event">{{ event.title_en }}</h1>
+            {% else %}
+            <h1 class="event">Event detail</h1>
+            {% endif %}
+            <ul>
+                {% for rel in relations %}
+                {% if rel.node.name %}
+                <li>
+                    <p class="person">{{ rel.node.name }}</p>
+                </li>
+                {% endif %}
+                {% endfor %}
+            </ul>
+            {% if event.content_nl %}
+            <div class="object-content">{{ event.content_nl }}</div>
+            {% else %}
+            <div class="object-content">{{ event.content_en }}</div>
+            {% endif %}
+    </section>
+```
+</details>
+
+
