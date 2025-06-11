@@ -351,4 +351,312 @@ Later deze week heb ik ervoor gezorgd dat de juist data in component werd gezet 
 ```
 </details>
 
+## Week 3
+### Kleuren
+Ik ben er achter gekomen dat we als team veel verschillende kleuren gebruiken op de website die we op meerdere plekken gebruiken. momenteel is er geen plek waar deze gedefinieerd worden, daarom heb ik een bestand gemaakt waar alle custom variables voor kleuren in kunnen worden gezet.
 
+<details>
+<summary>colors.css</summary>
+
+```css
+body{
+/* standaardkleuren */
+  --color-text: #231f20;
+  --color-background: #050100;
+
+/* kleuren van de huisstijl, gebruik er 1 per keer */
+  --color-accent1: #51C0E9;
+  --color-accent2: #F7C3E5;
+  --color-accent3: #BEC4E8;
+  --color-accent4: #EEDE52;
+  --color-accent5: #C7C1AC;
+}
+```
+</details>
+
+### Data ophalen voor relatie cards
+Er is ook een component gemaakt dor Iris waarin een relaties word laten zien van hetgeen waarvan je op de detailpagina bent. Hiervoor heb ik ook de benodigde dat opgehaald wordt. Aangezien er verschillende soorten content in kan komen te zitten omdat een relatie veel verschillende soorten dingen kunnen zijn, heb ik ervoor gezorgd dat alle soorten content weergegeven kunnen worden. Naar de juiste pagina linken is nog niet gelukt.
+
+<details>
+<summary>code relatie component invullen</summary>
+
+```html
+<li>
+  <section class="relation">
+    {% if rel.node.guid and rel.node.name %}
+      <a href="{{ rel.node.guid }}" class="event" target="_blank">
+        {{ rel.node.name }}
+      </a>
+    {% else %}
+      <p class="event">{{ rel.node.name }}</p>
+    {% endif %}
+
+    {% assign type = rel.node.type | downcase %}
+
+    {% if rel.node.bio_nl %}
+      <p>{{ rel.node.bio_nl | strip_html | truncate: 300 }}</p>
+    {% endif %}
+    {% if rel.node.bio_en %}
+      <p>{{ rel.node.bio_en | strip_html | truncate: 300 }}</p>
+    {% endif %}
+    {% if rel.node.about_nl %}
+      <p>{{ rel.node.about_nl | strip_html | truncate: 300 }}</p>
+    {% endif %}
+    {% if rel.node.about_en %}
+      <p>{{ rel.node.about_en | strip_html | truncate: 300 }}</p>
+    {% endif %}
+    {% if rel.node.content_nl %}
+      <p>{{ rel.node.content_nl | strip_html | truncate: 300 }}</p>
+    {% endif %}
+    {% if rel.node.content_en %}
+      <p>{{ rel.node.content_en | strip_html | truncate: 300 }}</p>
+    {% endif %}
+
+    <ul class="relation-relation">
+        {% if rel.rels and rel.rels.size > 0 %}
+          {% for subrel in rel.rels %}
+            <li>
+              <p class="{{ subrel.type | downcase }} rel">{{ subrel.node.name }}</p>
+            </li>
+          {% endfor %}
+        {% endif %}
+    </ul>
+
+    {% if rel.node.year %}
+      <div class="hapje">
+        <time class="year rel" datetime="{{ rel.node.year }}-01-01">
+          {{ rel.node.year }}
+        </time>
+      </div>
+    {% endif %}
+  </section>
+</li>
+```
+</details>
+
+<details>
+<summary>code data relatie component ophalen</summary>
+
+```js
+app.get('/event/:event', async (req, res) => {
+  const uuid = req.params.event;
+
+  try {
+    // 1. Haal event data op
+    const url = `https://archive.framerframed.nl/api/node-by-id/${uuid}`;
+    const response = await fetch(url);
+    const json = await response.json();
+
+    const event = json.node;
+    const assets = json.assets || [];
+    const relations = json.rels || [];
+
+    // 2. Voor elke relatie haal je ook de relaties van die relatie op
+    const relationsWithSubs = await Promise.all(
+      relations.map(async (rel) => {
+        if (!rel.node?.uuid) return rel; // Geen uuid, gewoon terug
+
+        try {
+          const subUrl = `https://archive.framerframed.nl/api/node-by-id/${rel.node.uuid}`;
+          const subResponse = await fetch(subUrl);
+          const subJson = await subResponse.json();
+
+          // Voeg de sub-relaties toe aan de huidige relatie
+          return {
+            ...rel,
+            rels: subJson.rels || []
+          };
+        } catch (error) {
+          console.error(`Fout bij ophalen sub-relaties van ${rel.node.uuid}:`, error);
+          // fallback: return rel zonder subrels
+          return {
+            ...rel,
+            rels: []
+          };
+        }
+      })
+    );
+
+    // 3. Render de detailpagina met alles
+    return res.send(renderTemplate('server/views/detail.liquid', {
+      title: event.title_nl || event.title_en || 'Event detail',
+      event,
+      assets,
+      relations: relationsWithSubs // relaties met subrelaties
+    }));
+
+  } catch (error) {
+    console.error("Fout bij ophalen event:", error);
+    return res.status(500).send('Fout bij ophalen eventgegevens.');
+  }
+});
+```
+</details>
+
+### images in detailpagina
+Ik heb er deze week ook voor gezorgd dat de assets die in de database staan word ingeladen als afbeelding bij de tekst. Dit heb ik gedaan door de asset die ik eerder al in de backend heb opgehaald mee te geven bij het renderen van het component: 
+
+`{% render 'server/components/detailObject/detailObject.liquid', event: event, relations: relations, assets: assets %}`
+
+<details>
+<summary>code asset inladen in component</summary>
+
+```html
+<section class="object">
+    <div class="object-container">
+            {% if event.title_nl %}
+            <h1 class="event tag">{{ event.title_nl }}</h1>
+            {% elsif event.title_en %}
+	@@ -11,16 +11,19 @@
+                {% for rel in relations %}
+                {% if rel.node.name %}
+                <li>
+                    {% render 'server/components/Rel-tag/relTag.liquid', rel: rel.node.name, class_name: rel.type %}
+                </li>
+                {% endif %}
+                {% endfor %}
+            </ul>
+        {% if assets.size > 0 %}
+            <img src="{{ assets[0].origin }}" alt="" />
+        {% endif %}
+        {% if event.content_nl %}
+            <div class="object-content">{{ event.content_nl }}</div>
+        {% else %}
+            <div class="object-content">{{ event.content_en }}</div>
+        {% endif %}
+        <time datetime="17-05-2024" class="year tag">17-05-2024</time>
+        </div>
+</section>
+```
+</details>
+
+### relatie component content laden
+Momenteel wordt er met een lang if statement bepaald welke type data er op het relatie component wordt weergegeven. In mijn mening kan dit op een betere manier dan controleren of een bepaald type content beschikbaar is. Ik doe dit door het type op te halen dat de relatie is en op basis daarvan te bepalen welke content er geladen moet worden. Person hebben bijvoorbeeld een bio en evenement hebben content.
+
+<details>
+<summary>content inladen relatie component</summary>
+
+```html
+    {% assign type = rel.node.type | default: rel.node.type_en | default: rel.node.type_nl | downcase %}
+
+    {% case type %}
+      {% when "person" %}
+        {% assign text = rel.node.bio_en | default: rel.node.bio_nl %}
+
+      {% when "organisation" %}
+        {% assign text = rel.node.about_en | default: rel.node.about_nl %}
+
+      {% when "event" %}
+      {% when "launch" %}
+        {% assign text = rel.node.content_en | default: rel.node.content_nl %}
+    {% endcase %}
+
+    {% if text %}
+      <p>{{ text | strip_html | truncate: 300 }}</p>
+    {% endif %}
+```
+</details>
+
+### subrelaties laden voor verschillende type objecten
+We willen bij elke relatie ook relaties van de relatie laten zien. Aangezien de endpoint om relaties op te halen van personen anders is dan bij andere objecten heb ik een if statement gemaakt op basis van het type object van de primaire relatie. Als de relatie een persoon is gebruikt hij een andere endpoint om dat op te halen en geeft hij de juiste data terug en anders doet hij het met de gebruikelijke endpoint.
+
+<details>
+<summary>code subrelaties toevoegen</summary>
+
+```js
+app.get('/event/:event', async (req, res) => {
+  const uuid = req.params.event;
+  try {
+    // 1. Haal event data op
+    const url = `https://archive.framerframed.nl/api/node-by-id/${uuid}`;
+    const response = await fetch(url);
+    const json = await response.json();
+
+    const event = json.node;
+    const assets = json.assets || [];
+    const relations = (json.rels || []).filter(rel => rel.type !== 'asset'); // filter assets weg
+
+    // 2. Voor elke relatie haal subrelaties op (speciale route voor 'person')
+    const relationsWithSubs = await Promise.all(
+      relations.map(async (rel) => {
+        if (!rel.node?.uuid) return rel;
+
+        try {
+          let subRels = [];
+
+          if (rel.type == 'person') {
+            // Speciaal pad voor personen
+            const personUrl = `https://archive.framerframed.nl/api/rels-for/person/${rel.node.uuid}`;
+            const personRes = await fetch(personUrl);
+            const personJson = await personRes.json();
+
+            // Gebruik alleen niet-asset sub-relaties
+            subRels = (personJson.relations || []).filter(sub => sub.type !== 'asset');
+
+            // Person-data zelf zit in personJson.person
+            return {
+              ...rel,
+              node: personJson.person, // vervang met volledige person info
+              rels: subRels
+            };
+          } else {
+            // Standaard pad
+            const subUrl = `https://archive.framerframed.nl/api/node-by-id/${rel.node.uuid}`;
+            const subRes = await fetch(subUrl);
+            const subJson = await subRes.json();
+
+            subRels = (subJson.rels || []).filter(sub => sub.type !== 'asset');
+
+            return {
+              ...rel,
+              rels: subRels
+            };
+          }
+        } catch (error) {
+          console.error(`Fout bij ophalen sub-relaties van ${rel.node.uuid}:`, error);
+          return { ...rel, rels: [] };
+        }
+      })
+    );
+
+    // 3. Render de detailpagina
+    return res.send(renderTemplate('server/views/detail.liquid', {
+      title: event.title_nl || event.title_en || 'Event detail',
+      event,
+      assets,
+      relations: relationsWithSubs
+    }));
+  } catch (error) {
+    console.error("Fout bij ophalen event:", error);
+    return res.status(500).send('Fout bij ophalen eventgegevens.');
+  }
+});
+```
+</details>
+
+Omdat een persoon een naam heeft en geen titel zoals andere objecten, moet deze dus ook op deze manier worden doorgegeven naar de frontend. In liquid staat het zo dat als er geen naam is, dat er dan een titel komt te staan.
+
+<details>
+<summary>code weergeven subrelaties</summary>
+
+```html
+<ul class="relation-relation">
+  {% if rel.rels and rel.rels.size > 0 %}
+    {% for subrel in rel.rels %}
+      {% assign relNode = subrel.node | default: subrel.object %}
+      {% assign title = relNode.title_en | default: relNode.title_nl %}
+      {% if title == nil or title == "" %}
+        {% assign displayText = relNode.name %}
+      {% else %}
+        {% assign displayText = title %}
+      {% endif %}
+      {% if displayText %}
+        <li>
+          <p class="{{ subrel.type | downcase }} rel">{{ displayText }}</p>
+        </li>
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+</ul>
+```
+</details>
