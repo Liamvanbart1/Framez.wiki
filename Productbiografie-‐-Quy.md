@@ -660,3 +660,56 @@ Omdat een persoon een naam heeft en geen titel zoals andere objecten, moet deze 
 </ul>
 ```
 </details>
+
+## Week 4
+### code schoonmaken
+Het begin van deze week heb ik vooral besteed aan kleine aanpassingen om de code op te schonen. Dit bevat bijvoorbeeld het verwijderen van onnodige comments en teamgenoten helpen met hun componenten. ik heb bijvoorbeeld geholpen met de subrelaties in een `<details>` element stoppen, een titel toegevoegd aan de lijst met relaties:
+
+<details>
+<summary>code subrelaties in details</summary>
+
+```html
+    {% if rel.rels and rel.rels.size > 0 %}Add commentMore actions
+      <details class="skiplink rel">
+        <summary>Laat {{ rel.rels.size }} relaties zien</summary>
+        <ul class="relation-relation">
+          {% for subrel in rel.rels %}
+            {% assign relNode = subrel.node | default: subrel.object %}
+            {% assign title = relNode.title_en | default: relNode.title_nl %}
+            {% if title == nil or title == "" %}
+              {% assign displayText = relNode.name %}
+            {% else %}
+              {% assign displayText = title %}
+            {% endif %}
+            {% if displayText %}
+              <li>
+                <p class="{{ subrel.type | downcase }} rel">{{ displayText }}</p>
+              </li>
+            {% endif %}
+          {% endfor %}
+        </ul>
+      </details>
+    {% endif %}
+```
+</details>
+
+<details>
+<summary>code relatie lijst titel</summary>
+
+```html
+{% layout "server/layouts/base.liquid" %}
+{% block content %}
+<div class="detail-container">
+  {% render 'server/components/detail-object/detail-object.liquid', event: event, relations: relations, assets: assets %}
+  <div>
+    <h2>relaties:</h2>
+    <ul>
+    {% for rel in relations %}
+        {% render 'server/components/relation/relation.liquid', rel: rel %}
+    {% endfor %}
+    </ul>
+  </div>
+</div>
+{% endblock %}
+```
+</details>
