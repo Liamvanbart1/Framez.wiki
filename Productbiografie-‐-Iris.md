@@ -138,3 +138,9 @@ Deze week was een bijzondere week bor samenwerking in het team, omdat er veel va
 Ik heb inspiratie gehaald uit te talk van Nils deze week, en flexibele margins toegevoegd. Dit was nodig om de regelgrootte op een groot scherm niet extreem te maken. 
 
 Ik heb door gebruik te maken van media queries een mobile layout gemaakt voor onze site. Als het scherm kleiner dan een bepaalde breedte is, verander ik het grid zodat de detail en de relaties onder elkaar komen te staan. Om ervoor te zorgen dat dit goed werkt heb ik ook de grootte van de elementen en de manier van scrollen aangepast. 
+
+## Week 5
+- gesprek opdrachtgever, design fixes
+- legenda maken, schetsen
+- kleuren en classes eventlist
+
