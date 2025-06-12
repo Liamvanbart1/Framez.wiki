@@ -111,14 +111,10 @@ Elk aangemaakt component heeft zijn eigen css bestand. Om te zorgen dat alleen h
 <img width="513" alt="Screenshot 2025-05-22 at 11 07 51" src="https://github.com/user-attachments/assets/8dde0727-5597-4909-b89f-c7dae7d9dce7" />
 <img width="404" alt="Screenshot 2025-05-22 at 11 07 41" src="https://github.com/user-attachments/assets/d787f941-b90b-4613-a1d0-160ea2e39417" />
 
-### need to explain shit about the back-end?
+### Back- end
 (like routes or API's)
 (hoe we de database behandeld) waarom welke routes wel/niet
 
-### toegankelijkheid (hoe heeft het ons project beinvloed)
-- header?
-- textgrootte?
-- skiplink (footer?)
 
 ### Progressive enhancement
 We hebben ervoor gekozen om de sub relaties op de detailpagina's niet te tonen, omdat dat veel te veel informatie was. We hebben in plaats daarvan details en summary gebruikt om de gebruiker de optie te geven deze extra informatie te bestuderen. 
