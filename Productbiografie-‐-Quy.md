@@ -663,7 +663,13 @@ Omdat een persoon een naam heeft en geen titel zoals andere objecten, moet deze 
 
 ## Week 4
 ### code schoonmaken
-Het begin van deze week heb ik vooral besteed aan kleine aanpassingen om de code op te schonen. Dit bevat bijvoorbeeld het verwijderen van onnodige comments en teamgenoten helpen met hun componenten. ik heb bijvoorbeeld geholpen met de subrelaties in een `<details>` element stoppen, een titel toegevoegd aan de lijst met relaties:
+Het begin van deze week heb ik vooral besteed aan kleine aanpassingen om de code op te schonen. Dit bevat bijvoorbeeld het verwijderen van onnodige comments en teamgenoten helpen met hun componenten. Dit bevat:
+
+* Geholpen met de subrelaties in een `<details>` element stoppen.
+* Een titel toegevoegd aan de lijst met relaties.
+* Content anders inladen in relatie component, de juist soort content bij juiste soort object komt te staan.
+* Relatie component linken naar juiste route voor events.
+
 
 <details>
 <summary>code subrelaties in details</summary>
@@ -711,5 +717,40 @@ Het begin van deze week heb ik vooral besteed aan kleine aanpassingen om de code
   </div>
 </div>
 {% endblock %}
+```
+</details>
+
+<details>
+<summary>code content in relaties</summary>
+
+```html
+    {% assign type = rel.node.type | default: rel.node.type_en | default: rel.node.type_nl | downcase %}
+    {% assign text = "" %}
+
+    {% if type == "person" %}
+      {% assign text = rel.node.bio_en | default: rel.node.bio_nl %}
+    {% elsif type == "organisation" or type == "collective" %}
+      {% assign text = rel.node.about_en | default: rel.node.about_nl %}
+    {% else %}
+      {% assign text = rel.node.content_en | default: rel.node.content_nl %}
+    {% endif %}
+
+    {%- unless text -%}
+      {%- assign text = rel.node.content_en | default: rel.node.content_nl -%}
+    {%- endunless -%}
+```
+</details>
+
+<details>
+<summary>code relaties linken naar event</summary>
+
+```html
+    {% if rel.node.uuid and displayText %}
+      <a href="/event/{{ rel.node.uuid }}" class="event">
+        {{ displayText }}
+      </a>
+    {% else %}
+      <p class="event">{{ displayText }}</p>
+    {% endif %}
 ```
 </details>
