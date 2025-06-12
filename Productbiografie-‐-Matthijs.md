@@ -54,7 +54,7 @@ I workt on two different WCAG problems and trying to make examples of how to imp
 
 ## Week 3 - Learning the grid
 
-> 
+> After asking Iris how to grid works I decided to first test with the use of Codepen. I made simple exercise for grid to make boxes and give them different sizes. It gave me idea how to work with them how to improve mij original code.
 
 <img width="400px" alt="Scherm­afbeelding 2025-05-27 om 13 41 15" src="https://cdn.discordapp.com/attachments/753143179875844101/1382649193537208390/image.png?ex=684bebe8&is=684a9a68&hm=c51563f451775947487849663a5405df88bb444bbfef7361610289ba5566c394" />
 
