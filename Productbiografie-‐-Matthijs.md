@@ -79,7 +79,8 @@ I workt on two different WCAG problems and trying to make examples of how to imp
 
 <img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1382661091108196373/image.png?ex=684bf6fc&is=684aa57c&hm=29a52e95fdb9f47231c6757c9b0a40a4ff3d50443f96b8eb5990d649bc91258b&=&format=webp&quality=lossless&width=1065&height=703" />
 
-After changing the object component to grid. I was tasked making the relations tag components. 
+After changing the object component to grid. I was tasked making the relations tag components.
+<img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1382665290999136417/image.png?ex=684bfae6&is=684aa966&hm=f10f7a48289438907fa959236df78ae8c63dca281aca198267973320f4fb7db1&=&format=webp&quality=lossless&width=523&height=69" />
 
 ``` liquid
 {% for rel in relations %}
