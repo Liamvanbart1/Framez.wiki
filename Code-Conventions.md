@@ -1,4 +1,4 @@
-Push and pull
+### Push and pull
 > * feature-branch structuur(werken van een feature in een aparte branch)
 > * controle door ander teamlid(2) voor push naar main
 > * controle door ander teamlid voor push naar dev
@@ -6,7 +6,7 @@ Push and pull
 > * wanneer iemand zich niet aan de code conventions houd comments plaatsen en pull request afwijzen
 
 
-Classnames and ID
+### Classnames and ID
 > * html, css -> kebab-case
 > * js -> CamelCase
 > * in het engels
@@ -55,9 +55,9 @@ Classnames and ID
 </div>
 ```
 
-Liquid: alles in een aparte component
+### Liquid: alles in een aparte component
 
-CSS: component nesting
-> geef je hele component een classname, nest al de css voor deze component in deze class
+### CSS: component nesting
+Elk aangemaakt component heeft zijn eigen css bestand. Om te zorgen dat alleen het relevante component word aangesproken door de css, heeft de container van de component altijd een class. De CSS word in deze class genest. 
 <img width="404" alt="Screenshot 2025-05-22 at 11 07 41" src="https://github.com/user-attachments/assets/d787f941-b90b-4613-a1d0-160ea2e39417" />
 <img width="513" alt="Screenshot 2025-05-22 at 11 07 51" src="https://github.com/user-attachments/assets/8dde0727-5597-4909-b89f-c7dae7d9dce7" />
