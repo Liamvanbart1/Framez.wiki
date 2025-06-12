@@ -1,4 +1,4 @@
-``````# Algemeen
+# Algemeen
 * [Home]
 * [Design rationale]
 * [Code conventions]
