@@ -6,9 +6,7 @@ In de Design Rationale schrijf je de debriefing, de probleemdefinitie, toon je d
 
 source - DLO
 
-# Projectvoorstel
-### We willen graag variant 2 maken namelijk:  
-
+## Definitie opdracht
 _Ontsluiting van het digitale archief van Framer Framed voor een specifieke doelgroep met specifieke eisen op het gebied van toegankelijkheid. (WCAG)_
 
 
