@@ -65,8 +65,15 @@ We maken de applicatie toegankelijk door:
 https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-data#specifications
 
 
-## Code
-waarom we dit project op deze manier hebben opgezet
+## Het Product
+Het waarom en hoe
+
+### Overweging structuur site
+We hebben voor een paginastructuur gekozen met de huidige informatie aan de linkerkant van het scherm en diens relaties aan de rechterkant (op desktop). We hebben deze structuur gekozen omdat het heel overzichtelijk is, en in tegenstelling tot de huidige bibliograph map toegankelijk met toetsenbord. De structuur zorgt ervoor dat als je met een screenreader op de pagina gaat, eerst alle huidige informatie word opgelezen en daarna de informatie van de relaties. Dit zorgt ervoor dat je linear door kan klikken naar de verschillende pagina's. 
+
+We hebben overwogen om breadcrumbs toe te voegen voor de verschillende pagina's. Een argument tegen breadcrubs is dat site onoverzichtelijker zou voor screenreaders door de hoeveelheid links, die we tot nu toe tot een minimum hebben gehouden. Dit zou echter verholpen kunnen worden door een skiplink voor de header en breadcrumbs.
+We hebben deze plannen helaas niet kunnen uitvoeren doordat er niet genoeg tijd was.
+
 ### Structuur
 Dit project is opgebouwd in liquidJS.
 ```
@@ -89,27 +96,9 @@ De belangrijkste mappen hierin zijn:
 - package.json, Bevat scripts om te starten, bouwen en ontwikkelen.
 - vite.config.js, Regelt de build van client-bestanden naar de dist/ map.
 
-### Variabelen
-Voor dit project gebruiken we een set variabelen, om te zorgen dat kleuren gelijk zijn aan elkaar. Hierbij gebruiken wij een set basisvariablen:
- * --color-text
- * --color-background
- * --color-background-secondair
- * --color-title
+### Kleuren
+Wij hebben ons kleurgebruik geinspireerd op de kleuren van de bibliograph, met kleuren voor elk type element. Voor de kleuren zelf hebben we een kleurenblindvriendelijk kleurenpallet gebruikt, waarbij elke kleur voldoende contrast heeft met een zwarte tekstkleur. Op de site hebben wij een legenda gemaakt om dit ook naar de gebruiker te kunnen communiceren. 
 
-Hiernaast gebruiken we variabelen voor de accentkleuren. Deze zijn gebaseerd op een kleurenblindvriendelijk kleurenpallet. De namen zijn aangepast voor de verschillende types element in de site. 
- * --color-publication
- * --color-person
- * --color-collective
- * --color-organisation
- * --color-event
- * --color-serie
- * --color-year
-
-### Component nesting
-Elk aangemaakt component heeft zijn eigen css bestand. Om te zorgen dat alleen het relevante component word aangesproken door de css, heeft de container van de component altijd een class. De CSS word in deze class genest. 
-
-<img width="513" alt="Screenshot 2025-05-22 at 11 07 51" src="https://github.com/user-attachments/assets/8dde0727-5597-4909-b89f-c7dae7d9dce7" />
-<img width="404" alt="Screenshot 2025-05-22 at 11 07 41" src="https://github.com/user-attachments/assets/d787f941-b90b-4613-a1d0-160ea2e39417" />
 
 ### Back- end
 (like routes or API's)
@@ -118,12 +107,6 @@ Elk aangemaakt component heeft zijn eigen css bestand. Om te zorgen dat alleen h
 
 ### Progressive enhancement
 We hebben ervoor gekozen om de sub relaties op de detailpagina's niet te tonen, omdat dat veel te veel informatie was. We hebben in plaats daarvan details en summary gebruikt om de gebruiker de optie te geven deze extra informatie te bestuderen. 
-
-### Overweging structuur site
-We hebben voor een paginastructuur gekozen met de huidige informatie aan de linkerkant van het scherm en diens relaties aan de rechterkant (op desktop). We hebben deze structuur gekozen omdat het heel overzichtelijk is, en in tegenstelling tot de huidige bibliograph map toegankelijk met toetsenbord. De structuur zorgt ervoor dat als je met een screenreader op de pagina gaat, eerst alle huidige informatie word opgelezen en daarna de informatie van de relaties. Dit zorgt ervoor dat je linear door kan klikken naar de verschillende pagina's. 
-
-We hebben overwogen om breadcrumbs toe te voegen voor de verschillende pagina's. Een argument tegen breadcrubs is dat site onoverzichtelijker zou voor screenreaders door de hoeveelheid links, die we tot nu toe tot een minimum hebben gehouden. Dit zou echter verholpen kunnen worden door een skiplink voor de header en breadcrumbs.
-We hebben deze plannen helaas niet kunnen uitvoeren doordat er niet genoeg tijd was.
 
 
 ### Toggle images
