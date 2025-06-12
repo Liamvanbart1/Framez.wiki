@@ -111,10 +111,6 @@ Elk aangemaakt component heeft zijn eigen css bestand. Om te zorgen dat alleen h
 <img width="513" alt="Screenshot 2025-05-22 at 11 07 51" src="https://github.com/user-attachments/assets/8dde0727-5597-4909-b89f-c7dae7d9dce7" />
 <img width="404" alt="Screenshot 2025-05-22 at 11 07 41" src="https://github.com/user-attachments/assets/d787f941-b90b-4613-a1d0-160ea2e39417" />
 
-
-# waarom / waarop zijn de keuzes gebaseerd
-- voor en nadelen van keuzes
-
 ### need to explain shit about the back-end?
 (like routes or API's)
 (hoe we de database behandeld) waarom welke routes wel/niet
@@ -124,15 +120,15 @@ Elk aangemaakt component heeft zijn eigen css bestand. Om te zorgen dat alleen h
 - textgrootte?
 - skiplink (footer?)
 
-### progressive enhancement
+### Progressive enhancement
 We hebben ervoor gekozen om de sub relaties op de detailpagina's niet te tonen, omdat dat veel te veel informatie was. We hebben in plaats daarvan details en summary gebruikt om de gebruiker de optie te geven deze extra informatie te bestuderen. 
 
-### overweging site structuur
+### Overweging structuur site
 We hebben voor een paginastructuur gekozen met de huidige informatie aan de linkerkant van het scherm en diens relaties aan de rechterkant (op desktop). We hebben deze structuur gekozen omdat het heel overzichtelijk is, en in tegenstelling tot de huidige bibliograph map toegankelijk met toetsenbord. De structuur zorgt ervoor dat als je met een screenreader op de pagina gaat, eerst alle huidige informatie word opgelezen en daarna de informatie van de relaties. Dit zorgt ervoor dat je linear door kan klikken naar de verschillende pagina's. 
 
 We hebben overwogen om breadcrumbs toe te voegen voor de verschillende pagina's. Een argument tegen breadcrubs is dat site onoverzichtelijker zou voor screenreaders door de hoeveelheid links, die we tot nu toe tot een minimum hebben gehouden. Dit zou echter verholpen kunnen worden door een skiplink voor de header en breadcrumbs.
 We hebben deze plannen helaas niet kunnen uitvoeren doordat er niet genoeg tijd was.
 
 
-### disable images
+### Toggle images
 De feature om images aan en uit te kunnen zetten hebben we gemaakt op aanvraag van de opdrachtgever. Hierdoor reduceren we laadtijd en de hoeveelheid internet nodig om de site te bezoeken. Hierdoor kunnen mensen in andere landen (waar internet veel duurder is) ook gebruik maken van de site.
