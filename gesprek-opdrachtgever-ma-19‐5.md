@@ -1,6 +1,8 @@
 # voorbereiding
 ## Gekozen opdracht
+We willen graag variant 2 maken namelijk:
 
+Ontsluiting van het digitale archief van Framer Framed voor een specifieke doelgroep met specifieke eisen op het gebied van toegankelijkheid. (WCAG)
 ### Onderbouwing:
 
 We hebben vijf weken de tijd gekregen voor deze opdracht, die fungeert als afsluiting van deze periode. 
