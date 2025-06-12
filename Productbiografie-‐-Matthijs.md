@@ -6,17 +6,23 @@
 
 > Hoe: Ik ga schrijven wat ik wil zeggen voor een belangrijk gesprek. En notities schrijven over wat ik beter kon uitleggen.
 
+> Gedaan:
+
 * CSS art
 > Waarom: Ik vind dat ok ben met CSS maar ik wil graag een design namaken zo close mogelijk,
 
 > Hoe: Ik ga eerst de design bekijken gemaakt door mij of andere. Vragen voor feedback en hoe ik dit zou doen. En dan het proberen te maken met een foto ernaast.
+
+> Gedaan:
 
 * Hulp vragen
 > Waarom: Vragen stelen is iets dat ik altijd moeite heb gehad als ik problemen heb. Ik voel dat ik het niet goed kan uitleggen en dat ik het zelf moet oplossen.
 
 > Hoe: Ik moet meer vragen stelen. Ik ga vragen wat mensen er van vinden wat ik doe. Dat ik begrijp wat ze bedoelen met hun uitleg en minder bang zijn voor zwakker gezien te worden.
 
-## Week 1
+> Gedaan:
+
+## Week 1 - Start of project
 
 I workt on two different WCAG problems and trying to make examples of how to improve on the mistakes they had in the older version of their website.
 
@@ -28,11 +34,29 @@ I workt on two different WCAG problems and trying to make examples of how to imp
 
 > They had a contrast issue (And still honestly) with their most used purple on black background. This issue I tried resolving with changing color with a little lighter purple. Changing the black with not change the contrast level at all.
 
-## Week 2
-> started on a simple version of the detail page but later just making the left side of the detail page using flex box
+## Week 2 - Making a page???
 
+<img width="400px" alt="Scherm­afbeelding 2025-05-27 om 13 41 15" src="https://cdn.discordapp.com/attachments/753143179875844101/1382639655438127166/image.png?ex=684be306&is=684a9186&hm=f2ba76c838949866a54361df7c41592d546e778a35605582518b03964c0e28c9" />
 
-## Week 3
+> After our meeting with the client I started working on a design for static pages used for contact information and exacta. But After that I was asked to do something else.
+
+<img width="400px" alt="Scherm­afbeelding 2025-05-27 om 13 41 15" src="https://media.discordapp.net/attachments/753143179875844101/1382641699162951700/image.png?ex=684be4ed&is=684a936d&hm=58bb8e550cc16113bdf804ea618eedf9d9a9780e83b7916d70e9350b56b466b9&=&format=webp&quality=lossless&width=1134&height=900" />
+
+> The something else making the detail page. I tried to start making a simplified version of the original design but it was not that good. So after showing it to Victor de tech support of the week. I was asked if could maybe first do the technical part of showing the relations of the API. So tried with Dummy version that Victor recommended and showed this the next day. After showing this Quy decided that he needs to help me to show how components work. After showing that I was asked to work on the left side of the detail page with the content.
+
+<img width="400px" alt="Scherm­afbeelding 2025-05-27 om 13 41 15" src="https://media.discordapp.net/attachments/753143179875844101/1382644263816265788/image.png?ex=684be750&is=684a95d0&hm=48dbd7b6fb4e44d89cb39132d83fb1cc441b449ee50be780af95a7ab00e865ec&=&format=webp&quality=lossless&width=928&height=930" />
+
+> I had trouble at the start of this because I didn't know how I should organize the html. But after Elton showed up told that he could help me I accepted the help. He sat with me the entire time and gave me a great way to do this.
+
+<img width="400px" alt="Scherm­afbeelding 2025-05-27 om 13 41 15" src="https://media.discordapp.net/attachments/753143179875844101/1382646706461478942/IMG_20250612_110122.jpg?ex=684be997&is=684a9817&hm=49c19f4c85920edb280af66fdd22a888cb8588de3c0a5032c3239ad88291b394&=&format=webp&width=700&height=930" />
+
+> After the week was done I was told that the code was good but Maybe grid would be better. So decided to learn Grid at the start of next Week.
+
+## Week 3 - Learning the grid
+
+> 
+
+<img width="400px" alt="Scherm­afbeelding 2025-05-27 om 13 41 15" src="https://cdn.discordapp.com/attachments/753143179875844101/1382649193537208390/image.png?ex=684bebe8&is=684a9a68&hm=c51563f451775947487849663a5405df88bb444bbfef7361610289ba5566c394" />
 
 
 ## Week 4
