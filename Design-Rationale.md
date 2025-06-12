@@ -65,7 +65,7 @@ We maken de applicatie toegankelijk door:
 https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-data#specifications
 
 
-## uitleg code
+## Code
 waarom we dit project op deze manier hebben opgezet
 ### Structuur
 Dit project is opgebouwd in liquidJS.
@@ -89,7 +89,40 @@ De belangrijkste mappen hierin zijn:
 - package.json, Bevat scripts om te starten, bouwen en ontwikkelen.
 - vite.config.js, Regelt de build van client-bestanden naar de dist/ map.
 
-### variabelen?
+### Variabelen
+Voor dit project gebruiken we een set variablen, om te zorgen dat kleuren gelijk zijn aan elkaar. Hierbij gebruiken wij een set basisvariablen:
+ * --color-text
+ * --color-background
+ * --color-background-secondair
+ * --color-title
+
+Hiernaast gebruiken we variabelen voor de accentkleuren. Deze zijn gebaseerd op een kleurenblindvriendelijk kleurenpallet. De namen zijn aangepast voor de verschillende types element in de site. 
+ * --color-publication
+ * --color-person
+ * --color-collective
+ * --color-organisation
+ * --color-event
+ * --color-serie
+ * --color-year
+
+### Component nesting
+Elk aangemaakt component heeft zijn eigen css bestand. Om te zorgen dat alleen het relevante component word aangesproken door de css, heeft de container van de component altijd een class. De CSS word in deze class genest. 
+
+<img width="513" alt="Screenshot 2025-05-22 at 11 07 51" src="https://github.com/user-attachments/assets/8dde0727-5597-4909-b89f-c7dae7d9dce7" />
+<img width="404" alt="Screenshot 2025-05-22 at 11 07 41" src="https://github.com/user-attachments/assets/d787f941-b90b-4613-a1d0-160ea2e39417" />
+
 ### stijl keuzes?
+
+### foto's eindproduct?
+
+### terugkijken naar de eisen of het is gelukt en hoe?
+- hover
+- skiplink
+- keyboard-navigatable
+
+### any testing we did?
+
+
+
 
 
