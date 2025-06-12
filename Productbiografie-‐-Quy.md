@@ -1194,4 +1194,87 @@ app.get("/organisation/:uuid", async (req, res) => {
 ```
 </details>
 
+Ik ben er hier ok achter gekomen dat organisaties ook een apparte endpoint hebben om de subrelaties op te kunnen halen. Ik heb dit opgelost door in de backend ook te kijken naar wat voor type een relatie is, ik had dit al gedaan voor in het geval dat een relatie een persoon was dus de code was grotendeels hetzelfde:
+
+<details>
+<summary>code organisation subrelaties</summary>
+
+```js
+app.get("/event/:event", async (req, res) => {
+  const uuid = req.params.event;
+
+  try {
+    const url = `https://archive.framerframed.nl/api/node-by-id/${uuid}`;
+    const response = await fetch(url);
+    const json = await response.json();
+
+    const event = json.node;
+    const assets = json.assets || [];
+    const relations = (json.rels || []).filter((rel) => rel.type !== "asset");
+
+    const relationsWithSubs = await Promise.all(
+      relations.map(async (rel) => {
+        if (!rel.node?.uuid) return rel;
+
+        try {
+          let subRels = [];
+
+          if (rel.type === "person") {
+            const personUrl = `https://archive.framerframed.nl/api/rels-for/person/${rel.node.uuid}`;
+            const personRes = await fetch(personUrl);
+            const personJson = await personRes.json();
+
+            subRels = (personJson.relations || []).filter((sub) => sub.type !== "asset");
+
+            return {
+              ...rel,
+              node: personJson.person,
+              rels: subRels,
+            };
+          } else if (rel.type === "organisation") {
+            const orgUrl = `https://archive.framerframed.nl/api/rels-for/organisation/${rel.node.uuid}`;
+            const orgRes = await fetch(orgUrl);
+            const orgJson = await orgRes.json();
+
+            subRels = (orgJson.relations || []).filter((sub) => sub.type !== "asset");
+
+            return {
+              ...rel,
+              node: orgJson.person, // Let op: key is 'person' ook bij organisatie API
+              rels: subRels,
+            };
+          } else {
+            const subUrl = `https://archive.framerframed.nl/api/node-by-id/${rel.node.uuid}`;
+            const subRes = await fetch(subUrl);
+            const subJson = await subRes.json();
+
+            subRels = (subJson.rels || []).filter((sub) => sub.type !== "asset");
+
+            return {
+              ...rel,
+              rels: subRels,
+            };
+          }
+        } catch (error) {
+          console.error(`Fout bij ophalen sub-relaties van ${rel.node.uuid}:`, error);
+          return { ...rel, rels: [] };
+        }
+      })
+    );
+
+    return res.send(
+      renderTemplate("server/views/detail.liquid", {
+        title: event.title_nl || event.title_en || "Event detail",
+        event,
+        assets,
+        relations: relationsWithSubs,
+      })
+    );
+  } catch (error) {
+    console.error("Fout bij ophalen event:", error);
+    return res.status(500).send("Fout bij ophalen eventgegevens.");
+  }
+});
+```
+</details>
 
