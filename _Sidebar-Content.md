@@ -39,7 +39,7 @@
 * [gesprek opdrachtgever 9-6]
 * [eindgesprek opdrachtgever 12-6]
 
-[gesprek opdrachtgever 9-6]:
+[gesprek opdrachtgever 9-6]: https://github.com/Liamvanbart1/Framez/wiki/Gesprek-opdrachtgever-9%E2%80%906
 [eindgesprek opdrachtgever 12-6]:
 
 
