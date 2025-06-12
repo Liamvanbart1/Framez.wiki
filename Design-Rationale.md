@@ -75,8 +75,15 @@ Wij hebben ons kleurgebruik geinspireerd op de kleuren van de bibliograph, met k
 
 
 ### Back- end
-(like routes or API's)
-(hoe we de database behandeld) waarom welke routes wel/niet
+De routes in de back-end voor de detailpagina’s van personen, organisaties en evenementen zijn /person/:uuid, /organisation/:uuid en /event/:event. Deze routes laten niet alleen informatie zien over één specifiek item, maar ook over alles wat daarmee in verbinding staat — zoals andere personen, organisaties of events. Dat maakt het mogelijk om de onderlinge netwerken en samenwerkingen binnen het archief te tonen.
+
+Wanneer iemand bijvoorbeeld naar een persoonspagina gaat via /person/:uuid, haalt de server de gegevens van die persoon op uit de Framer Framed API. Daarbij worden ook de relaties van die persoon opgehaald, zoals bij welke evenementen hij of zij betrokken was of met welke organisaties ze in samenwerking waren. Wat wij hebben toegevoegd aan het originele archief, is dat we niet stoppen bij deze eerste laag van relaties. We halen ook de relaties van die relaties op namelijk de subrelaties. Dit betekent dat als een persoon gekoppeld is aan een event, we ook kijken welke andere personen of organisaties er weer aan datzelfde event gekoppeld zijn. Zo krijg je als gebruiker een veel vollediger beeld van hoe alles met elkaar samenhangt.
+
+Hetzelfde gebeurt op de pagina’s voor organisaties bij /organisation/:uuid. Dit ziet er in de code misschien onlogisch uit omdat de API niet een logische structuur gebruikt (soms heet een organisatie bijvoorbeeld ineens person in de data). Toch zorgen we er in de code voor dat dit goed word opgevangen zodat alle informatie op de juiste plek terechtkomt.
+
+Voor evenementen via /event/:event geldt precies hetzelfde. Alleen ‘assets’ zoals afbeeldingen worden uitgesloten (deze staan in de API ok als relatie), omdat deze elementen geen relevante content bevatten en dus geen detailpagina krijgen. Assets inladen zorgt er ook voor dat de laadsnelheid van de pagina erg traag wordt omdat er veel meer afbeeldinge. geladen moeten worden.
+
+Door deze manier van werken waarbij we relaties en subrelaties ophalen, kunnen gebruikers het archief op een natuurlijke manier verkennen. Ze zien niet alleen losse gegevens maar ook hoe mensen, organisaties en events met elkaar verbonden zijn. Dit wordt allemaal server-side gedaan en in overzichtelijke liquid templates gepresenteerd, zodat de pagina's dynamisch worden gevuld en goed werkt met screenreaders waardoor voldoet aan de toegankelijkheidseisen van het project.
 
 
 ### Progressive enhancement
