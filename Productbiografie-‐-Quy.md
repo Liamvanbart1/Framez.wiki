@@ -769,3 +769,429 @@ Het begin van deze week heb ik vooral besteed aan kleine aanpassingen om de code
         <h1 class="event tag">{{ EventTitle }}</h1>
 ```
 </details>
+
+### Person & organisation detailpagina
+Momenteel hebben we alleen detailpagina's voor evenementen. Deze week heb ik de routes gemaakt om naar detailpagina's van personen en organisaties te gaan. Ik heb ook de liquid bestanden gemaakt om deze data te kunnen laten zien. Deze liquid bestanden zijn deel van het bestaande component dat al voor de events bestaat, dit component word in de views gezet die ik heb gemaakt voor elke type object. De views halen allemaal andere data op afhankelijk van welk type object de detailpagina van is.
+
+<details>
+<summary>code organisatie route</summary>
+
+```js
+app.get("/organisation/:uuid", async (req, res) => {
+  const uuid = req.params.uuid;
+  const url = `https://archive.framerframed.nl/api/rels-for/organisation/${uuid}`;
+
+  try {
+    const response = await fetch(url);
+    const data = await response.json();
+    const organisation = data.person; 
+    const relations = (data.relations || []).filter(rel => rel.type !== "asset");
+
+    return res.send(
+      renderTemplate("server/views/organisation-detail.liquid", {
+        title: organisation.name || "Organisation",
+        organisation,
+        relations,
+      })
+    );
+  } catch (error) {
+    console.error("Fout bij ophalen organisatie:", error);
+    return res.status(500).send("Fout bij ophalen organisatiedata.");
+  }
+});
+```
+</details>
+
+<details>
+<summary>code organisatie view</summary>
+
+```html
+{% layout "server/layouts/base.liquid" %}
+
+{% block content %}
+<div class="detail-container">
+  {% render 'server/components/detail-object/organisation-object.liquid', organisation: organisation, relations: relations %}
+  <div>
+    <h2>relaties:</h2>
+    <ul>
+      {% for rel in relations %}
+        {% render 'server/components/relation/relation.liquid', rel: rel %}
+      {% endfor %}
+    </ul>
+  </div>
+</div>
+{% endblock %}
+```
+</details>
+
+<details>
+<summary>code organisatie liquid</summary>
+
+```html
+<section class="object">
+  <div class="object-container">
+    <h1 class="event tag">{{ organisation.name }}</h1>
+    {% if organisation.about_nl != "" %}
+      <div class="object-content">{{ organisation.about_nl }}</div>
+    {% elsif organisation.about_en %}
+      <div class="object-content">{{ organisation.about_en }}</div>
+    {% endif %}
+    {% if organisation.created %}
+      <div class="time-content hapje">
+        <time class="year tag">{{ organisation.created | date: "%d-%m-%Y" }}</time>
+      </div>
+    {% endif %}
+  </div>
+</section>
+```
+</details>
+
+<details>
+<summary>code persoon route</summary>
+
+```js
+app.get("/person/:uuid", async (req, res) => {
+  const uuid = req.params.uuid;
+  const url = `https://archive.framerframed.nl/api/rels-for/person/${uuid}`;
+
+  try {
+    const response = await fetch(url);
+    const data = await response.json();
+    const person = data.person;
+    const relations = (data.relations || []).filter(rel => rel.type !== "asset");
+
+    return res.send(
+      renderTemplate("server/views/person-detail.liquid", {
+        title: person.name || "Person",
+        person,
+        relations,
+      })
+    );
+  } catch (error) {
+    console.error("Fout bij ophalen persoon:", error);
+    return res.status(500).send("Fout bij ophalen persoonsgegevens.");
+  }
+});
+```
+</details>
+
+<details>
+<summary>code persoon view</summary>
+
+```html
+{% layout "server/layouts/base.liquid" %}
+
+{% block content %}
+<div class="detail-container">
+  {% render 'server/components/detail-object/person-object.liquid', person: person, relations: relations %}
+  <div>
+    <h2>relaties:</h2>
+    <ul>
+      {% for rel in relations %}
+        {% render 'server/components/relation/relation.liquid', rel: rel %}
+      {% endfor %}
+    </ul>
+  </div>
+</div>
+{% endblock %}
+```
+</details>
+
+<details>
+<summary>code persoon liquid</summary>
+
+```html
+<section class="object">
+  <div class="object-container">
+    <h1 class="event tag">{{ person.name }}</h1>
+    {% if person.bio_nl != "" %}
+      <div class="object-content">{{ person.bio_nl }}</div>
+    {% elsif person.bio_en %}
+      <div class="object-content">{{ person.bio_en }}</div>
+    {% endif %}
+  </div>
+</section>
+```
+</details>
+
+### subrelaties op de nieuwe views voor personen en organisaties
+Wat ik heb toegepast op de detaipagina voor events heb ik nu ook toegepast op de detailpagina van personen en organisaties om de relaties van relaties op te halen. Ik heb hierbij ook het relatie component aangepast zodat alle routes kloppen, je kan nu als gebruiker naar elke relatie gaan vanaf een detailpagina.
+
+<details>
+<summary>code relatie component met juiste routes</summary>
+
+```html
+<li>
+  <section class="relation">
+    {% assign title = rel.node.title_en | default: rel.node.title_nl %}
+    {% if title == nil or title == "" %}
+      {% assign displayText = rel.node.name %}
+    {% else %}
+      {% assign displayText = title %}
+    {% endif %}
+
+    {% assign rel_type = rel.type | downcase %}
+    {% assign uuid = rel.node.uuid %}
+
+    {% if displayText and uuid %}
+      {% if rel_type == "person" %}
+        <a href="/person/{{ uuid }}" class="event">{{ displayText }}</a>
+      {% elsif rel_type == "organisation" %}
+        <a href="/organisation/{{ uuid }}" class="event">{{ displayText }}</a>
+      {% elsif rel_type == "event" %}
+        <a href="/event/{{ uuid }}" class="event">{{ displayText }}</a>
+      {% else %}
+        <a href="/event/{{ uuid }}" class="organisation">{{ displayText }}</a>
+      {% endif %}
+    {% else %}
+      <p class="event">{{ displayText }}</p>
+    {% endif %}
+    {% assign type = rel.node.type | default: rel.node.type_en | default: rel.node.type_nl | downcase %}
+    {% assign text = "" %}
+    {% if type == "person" %}
+      {% assign text = rel.node.bio_en | default: rel.node.bio_nl %}
+    {% elsif type == "organisation" or type == "collective" %}
+      {% assign text = rel.node.about_en | default: rel.node.about_nl %}
+    {% else %}
+      {% assign text = rel.node.content_en | default: rel.node.content_nl %}
+    {% endif %}
+    {%- unless text -%}
+      {%- assign text = rel.node.content_en | default: rel.node.content_nl -%}
+    {%- endunless -%}
+    {% if text %}
+      <p>{{ text | strip_html | truncate: 300 }}</p>
+    {% endif %}
+    {% if rel.rels and rel.rels.size > 0 %}
+      <details class="skiplink rel">
+        <summary>Laat {{ rel.rels.size }} relaties zien</summary>
+        <ul class="relation-relation">
+          {% for subrel in rel.rels %}
+            {% assign relNode = subrel.node | default: subrel.object %}
+            {% assign title = relNode.title_en | default: relNode.title_nl %}
+            {% if title == nil or title == "" %}
+              {% assign displayText = relNode.name %}
+            {% else %}
+              {% assign displayText = title %}
+            {% endif %}
+            {% if displayText %}
+              <li>
+                <p class="{{ subrel.type | downcase }} rel">{{ displayText }}</p>
+              </li>
+            {% endif %}
+          {% endfor %}
+        </ul>
+      </details>
+```
+</details>
+
+<details>
+<summary>code person route met subrelaties</summary>
+
+```js
+app.get("/person/:uuid", async (req, res) => {
+  const uuid = req.params.uuid;
+
+  try {
+    // 1. Haal de persoon-relaties op (speciale API)
+    const url = `https://archive.framerframed.nl/api/rels-for/person/${uuid}`;
+    const response = await fetch(url);
+    const json = await response.json();
+
+    const person = json.person;
+    const relations = (json.relations || []).filter((rel) => rel.type !== "asset");
+
+    // 2. Haal sub-relaties op per relatie
+    const relationsWithSubs = await Promise.all(
+      relations.map(async (rel) => {
+        const relNode = rel.node || rel.object;
+        if (!relNode?.uuid) return rel;
+
+        try {
+          let subRels = [];
+
+          if (rel.type === "person") {
+            const personUrl = `https://archive.framerframed.nl/api/rels-for/person/${relNode.uuid}`;
+            const personRes = await fetch(personUrl);
+            const personJson = await personRes.json();
+
+            subRels = (personJson.relations || []).filter((sub) => sub.type !== "asset");
+
+            return {
+              ...rel,
+              node: personJson.person,
+              rels: subRels,
+            };
+          } else {
+            const subUrl = `https://archive.framerframed.nl/api/node-by-id/${relNode.uuid}`;
+            const subRes = await fetch(subUrl);
+            const subJson = await subRes.json();
+
+            subRels = (subJson.rels || []).filter((sub) => sub.type !== "asset");
+
+            return {
+              ...rel,
+              node: subJson.node,
+              rels: subRels,
+            };
+          }
+        } catch (error) {
+          console.error(`Fout bij ophalen sub-relaties van ${relNode.uuid}:`, error);
+          return { ...rel, rels: [] };
+        }
+      })
+    );
+
+    // 3. Render pagina
+    return res.send(
+      renderTemplate("server/views/person-detail.liquid", {
+        title: person.name || "Persoon",
+        person,
+        relations: relationsWithSubs,
+      })
+    );
+  } catch (error) {
+    console.error("Fout bij ophalen persoon:", error);
+    return res.status(500).send("Fout bij ophalen persoongegevens.");
+  }
+});
+```
+</details>
+
+<details>
+<summary>code person object component</summary>
+
+```html
+<section class="object">
+  <div class="object-container">
+    <h1 class="event tag">{{ person.name }}</h1>
+      <ul>
+        {% for rel in relations %}
+          {% if rel.node.name %}
+            <li>
+              {% if rel.node.title_en != null and rel.node.title_en != ""  or if rel.node.title_nl != null and rel.node.title_nl != ""%}
+                {% assign text = rel.node.title_en | default: rel.node.title_nl %}
+              {% else %}
+                {% assign text = rel.node.name %}
+              {% endif %}
+                {% render 'server/components/rel-tag/rel-tag.liquid', rel: text, class_name: rel.type %}
+            </li>
+          {% endif %}
+        {% endfor %}
+      </ul>
+    {% if person.bio_nl != "" %}
+      <div class="object-content">{{ person.bio_nl }}</div>
+    {% elsif person.bio_en %}
+      <div class="object-content">{{ person.bio_en }}</div>
+    {% endif %}
+  </div>
+</section>
+```
+</details>
+
+<details>
+<summary>code organisation route met subrelaties</summary>
+
+```js
+app.get("/organisation/:uuid", async (req, res) => {
+  const uuid = req.params.uuid;
+
+  try {
+    const url = `https://archive.framerframed.nl/api/rels-for/organisation/${uuid}`;
+    const response = await fetch(url);
+    const json = await response.json();
+
+    const organisation = json.person || {}; // fallback
+    const relations = (json.relations || []).filter((rel) => rel.type !== "asset");
+
+    const relationsWithSubs = await Promise.all(
+      relations.map(async (rel) => {
+        const relNode = rel.node || rel.object;
+        if (!relNode?.uuid) return rel;
+
+        try {
+          let subRels = [];
+
+          if (rel.type === "person") {
+            const personUrl = `https://archive.framerframed.nl/api/rels-for/person/${relNode.uuid}`;
+            const personRes = await fetch(personUrl);
+            const personJson = await personRes.json();
+
+            subRels = (personJson.relations || []).filter((sub) => sub.type !== "asset");
+
+            return {
+              ...rel,
+              node: personJson.person,
+              rels: subRels,
+            };
+          } else {
+            const subUrl = `https://archive.framerframed.nl/api/node-by-id/${relNode.uuid}`;
+            const subRes = await fetch(subUrl);
+            const subJson = await subRes.json();
+
+            subRels = (subJson.rels || []).filter((sub) => sub.type !== "asset");
+
+            return {
+              ...rel,
+              node: subJson.node,
+              rels: subRels,
+            };
+          }
+        } catch (error) {
+          console.error(`Fout bij ophalen sub-relaties van ${relNode.uuid}:`, error);
+          return { ...rel, rels: [] };
+        }
+      })
+    );
+
+    return res.send(
+      renderTemplate("server/views/organisation-detail.liquid", {
+        title: organisation.name || "Organisatie",
+        organisation,
+        relations: relationsWithSubs,
+      })
+    );
+  } catch (error) {
+    console.error("Fout bij ophalen organisatie:", error);
+    return res.status(500).send("Fout bij ophalen organisatiegegevens.");
+  }
+});
+```
+</details>
+
+<details>
+<summary>code organisation object component</summary>
+
+```html
+<section class="object">
+  <div class="object-container">
+    <h1 class="event tag">{{ organisation.name }}</h1>
+      <ul>
+        {% for rel in relations %}
+          {% if rel.node.name %}
+            <li>
+              {% if rel.node.title_en != null and rel.node.title_en != ""  or if rel.node.title_nl != null and rel.node.title_nl != ""%}
+                {% assign text = rel.node.title_en | default: rel.node.title_nl %}
+              {% else %}
+                {% assign text = rel.node.name %}
+              {% endif %}
+                {% render 'server/components/rel-tag/rel-tag.liquid', rel: text, class_name: rel.type %}
+            </li>
+          {% endif %}
+        {% endfor %}
+      </ul>
+    {% if organisation.about_nl != "" %}
+      <div class="object-content">{{ organisation.about_nl }}</div>
+    {% elsif organisation.about_en %}
+      <div class="object-content">{{ organisation.about_en }}</div>
+    {% endif %}
+    {% if organisation.created %}
+      <div class="time-content hapje">
+        <time class="year tag">{{ organisation.created | date: "%d-%m-%Y" }}</time>
+      </div>
+    {% endif %}
+  </div>
+</section>
+```
+</details>
+
+
