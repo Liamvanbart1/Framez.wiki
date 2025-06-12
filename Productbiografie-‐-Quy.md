@@ -669,6 +669,7 @@ Het begin van deze week heb ik vooral besteed aan kleine aanpassingen om de code
 * Een titel toegevoegd aan de lijst met relaties.
 * Content anders inladen in relatie component, de juist soort content bij juiste soort object komt te staan.
 * Relatie component linken naar juiste route voor events.
+* Titel van events weergeven in liquid.
 
 
 <details>
@@ -752,5 +753,19 @@ Het begin van deze week heb ik vooral besteed aan kleine aanpassingen om de code
     {% else %}
       <p class="event">{{ displayText }}</p>
     {% endif %}
+```
+</details>
+
+<details>
+<summary>code event titel weergeven</summary>
+
+```html
+        {% assign title = event.title_en | default: event.title_nl %}
+        {% if title == nil or title == "" %}
+          {% assign EventTitle = event.name %}
+        {% else %}
+          {% assign EventTitle = title %}
+        {% endif %}
+        <h1 class="event tag">{{ EventTitle }}</h1>
 ```
 </details>
