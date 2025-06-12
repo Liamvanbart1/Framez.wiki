@@ -97,6 +97,20 @@ After that I tried to change the names of relations depending on some factor bec
 
 <img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1382667592627392583/image.png?ex=684bfd0a&is=684aab8a&hm=708372435640cf4f728487489759295a00f137b3685c7f5cb51e7297af4f4cc7&=&format=webp&quality=lossless&width=529&height=73" />
 
+``` liquid
+{% for rel in relations %}
+ {% if rel.node.name %}
+  <li>
+   {% if rel.node.title_en != null and rel.node.title_en != "" or if rel.node.title_nl != null and rel.node.title_nl != ""%}
+   {% assign text = rel.node.title_en | default: rel.node.title_nl %}
+   {% else %}
+   {% assign text = rel.node.name %}
+   {% endif %}
+   {% render 'server/components/rel-tag/rel-tag.liquid', rel: text, class_name: rel.type %}
+  </li>
+ {% endif %}
+{% endfor %}
+```
 
 ## Week 4
 
