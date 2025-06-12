@@ -81,6 +81,17 @@ I workt on two different WCAG problems and trying to make examples of how to imp
 
 After changing the object component to grid. I was tasked making the relations tag components. 
 
+``` liquid
+{% for rel in relations %}
+ {% if rel.node.name %}
+  <li>
+   {% comment %} <p class="person tag">{{ rel.node.name }}</p> {% endcomment %}
+   {% render 'server/components/Rel-tag/relTag.liquid', rel: rel.node.name %}
+  </li>
+ {% endif %}
+{% endfor %}
+```
+
 
 ## Week 4
 
