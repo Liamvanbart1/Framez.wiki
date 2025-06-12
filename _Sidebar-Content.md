@@ -11,27 +11,38 @@
 [Style template]:https://github.com/Liamvanbart1/Framez/wiki/Styling-Template
 [Technische details]: https://github.com/Liamvanbart1/Framez/wiki/Technische-details
 
-## Week 1
+
+## opdrachtgever
+### Week 1
 * [debrief voorbereiding]
 * [debrief conclusies]
 
 [debrief voorbereiding]: https://github.com/Liamvanbart1/Framez/wiki/Debriefing
 [debrief conclusies]: https://github.com/Liamvanbart1/Framez/wiki/Aantekening-eerste-gesprek-opdrachtgever
 
-## Week 2
+### Week 2
 * [gesprek opdrachtgever 19-5]
 
 [gesprek opdrachtgever 19-5]: https://github.com/Liamvanbart1/Framez/wiki/gesprek-opdrachtgever-ma-19%E2%80%905
 
-## Week 3
+### Week 3
 * [gesprek opdrachtgever 26-5]
 
 [gesprek opdrachtgever 26-5]: https://github.com/Liamvanbart1/Framez/wiki/gesprek-opdrachtgever-26-5
 
-## Week 4
+### Week 4
 * [gesprek opdrachtgever 2-6]
 
 [gesprek opdrachtgever 2-6]: https://github.com/Liamvanbart1/Framez/wiki/Gesprek-opdrachtgever-2%E2%80%906
+
+### Week 5
+* [gesprek opdrachtgever 9-6]
+* [eindgesprek opdrachtgever 12-6]
+
+[gesprek opdrachtgever 9-6]:
+[eindgesprek opdrachtgever 12-6]:
+
+
 
 ## Productbiografie
 * [Iris]
