@@ -90,7 +90,7 @@ De belangrijkste mappen hierin zijn:
 - vite.config.js, Regelt de build van client-bestanden naar de dist/ map.
 
 ### Variabelen
-Voor dit project gebruiken we een set variablen, om te zorgen dat kleuren gelijk zijn aan elkaar. Hierbij gebruiken wij een set basisvariablen:
+Voor dit project gebruiken we een set variabelen, om te zorgen dat kleuren gelijk zijn aan elkaar. Hierbij gebruiken wij een set basisvariablen:
  * --color-text
  * --color-background
  * --color-background-secondair
@@ -111,18 +111,28 @@ Elk aangemaakt component heeft zijn eigen css bestand. Om te zorgen dat alleen h
 <img width="513" alt="Screenshot 2025-05-22 at 11 07 51" src="https://github.com/user-attachments/assets/8dde0727-5597-4909-b89f-c7dae7d9dce7" />
 <img width="404" alt="Screenshot 2025-05-22 at 11 07 41" src="https://github.com/user-attachments/assets/d787f941-b90b-4613-a1d0-160ea2e39417" />
 
+
+# waarom / waarop zijn de keuzes gebaseerd
+- voor en nadelen van keuzes
+
 ### stijl keuzes?
 
-### foto's eindproduct?
+### need to explain shit about the back-end?
+(like routes or API's)
+(hoe we de database behandeld) waarom welke routes wel/niet
 
-### terugkijken naar de eisen of het is gelukt en hoe?
-- hover
-- skiplink
-- keyboard-navigatable
+### toegankelijkheid (hoe heeft het ons project beinvloed)
+- header?
+- textgrootte?
+- skiplink (footer?)
 
-### any testing we did?
+### (progressive enhancement)
+- uitklapbare relaties
 
+### overweging site structuur
+- origineel is spinnenweb, is niet toegankelijk voor keyboard
+- georganiseerd en linear doorklikken
+- breadcrumbs zorgen voor extra (onnodige) links voor screen reader
 
-
-
-
+### disable images
+- verlangen opdrachtgever
