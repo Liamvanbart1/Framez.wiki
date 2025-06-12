@@ -1278,3 +1278,39 @@ app.get("/event/:event", async (req, res) => {
 ```
 </details>
 
+### Detailpagina layout
+Om er voor te zorgen dat alle components goed op de detailpagina kwamen te staan heb ik de CSS geschreven voor de layout van de detailpagina.
+
+<details>
+<summary>code detailpage layout</summary>
+
+```css
+.detail-container {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+.detail-container {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 2rem;
+}
+
+.relaties-container{
+
+  h2 {
+  color: white;
+  font-size: 3rem;
+  }
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    height: 85.7vh;
+    overflow-y: scroll;
+
+    scrollbar-width: thin;
+    scrollbar-color: #F9F6EE black;
+  }
+}
+```
+</details>
