@@ -65,6 +65,31 @@ We maken de applicatie toegankelijk door:
 https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-data#specifications
 
 
+## uitleg code
+waarom we dit project op deze manier hebben opgezet
+### Structuur
+Dit project is opgebouwd in liquidJS.
+```
+.
+├── client/                 # Frontend assets (JS, CSS)
+├── public/                 # Publieke assets (zoals afbeeldingen)
+│   └── fonts/              # Fonts (in gitignore zetten)
+├── server/                 # Servercode, views, componenten en layouts
+│   ├── components/         # Herbruikbare Liquid componenten
+│   ├── layouts/            # Layout templates (zoals base.liquid)
+│   └── views/              # Pagina-templates
+├── package.json            # Projectconfiguratie en scripts
+├── vite.config.js          # Vite build-configuratie
+└── ...
+```
+De belangrijkste mappen hierin zijn:
+- client/, Bevat alle frontend-bestanden.
+- server/, Bevat de server, views en componenten.
+- public/, voor fonts en statische assets
+- package.json, Bevat scripts om te starten, bouwen en ontwikkelen.
+- vite.config.js, Regelt de build van client-bestanden naar de dist/ map.
 
+### variabelen?
+### stijl keuzes?
 
 
