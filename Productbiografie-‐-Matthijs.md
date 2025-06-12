@@ -95,7 +95,7 @@ After changing the object component to grid. I was tasked making the relations t
 
 After that I tried to change the names of relations depending on some factor because or else they just get the name Exhibition and also to change the color of the background relations tag.
 
-https://media.discordapp.net/attachments/753143179875844101/1382667592627392583/image.png?ex=684bfd0a&is=684aab8a&hm=708372435640cf4f728487489759295a00f137b3685c7f5cb51e7297af4f4cc7&=&format=webp&quality=lossless&width=529&height=73
+<img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1382667592627392583/image.png?ex=684bfd0a&is=684aab8a&hm=708372435640cf4f728487489759295a00f137b3685c7f5cb51e7297af4f4cc7&=&format=webp&quality=lossless&width=529&height=73" />
 
 
 ## Week 4
