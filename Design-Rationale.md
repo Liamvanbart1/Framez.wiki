@@ -74,27 +74,8 @@ We hebben voor een paginastructuur gekozen met de huidige informatie aan de link
 We hebben overwogen om breadcrumbs toe te voegen voor de verschillende pagina's. Een argument tegen breadcrubs is dat site onoverzichtelijker zou voor screenreaders door de hoeveelheid links, die we tot nu toe tot een minimum hebben gehouden. Dit zou echter verholpen kunnen worden door een skiplink voor de header en breadcrumbs.
 We hebben deze plannen helaas niet kunnen uitvoeren doordat er niet genoeg tijd was.
 
-### Structuur
-Dit project is opgebouwd in liquidJS.
-```
-.
-├── client/                 # Frontend assets (JS, CSS)
-├── public/                 # Publieke assets (zoals afbeeldingen)
-│   └── fonts/              # Fonts (in gitignore zetten)
-├── server/                 # Servercode, views, componenten en layouts
-│   ├── components/         # Herbruikbare Liquid componenten
-│   ├── layouts/            # Layout templates (zoals base.liquid)
-│   └── views/              # Pagina-templates
-├── package.json            # Projectconfiguratie en scripts
-├── vite.config.js          # Vite build-configuratie
-└── ...
-```
-De belangrijkste mappen hierin zijn:
-- client/, Bevat alle frontend-bestanden.
-- server/, Bevat de server, views en componenten.
-- public/, voor fonts en statische assets
-- package.json, Bevat scripts om te starten, bouwen en ontwikkelen.
-- vite.config.js, Regelt de build van client-bestanden naar de dist/ map.
+### Code Structuur
+Dit project is opgebouwd in liquidJS. Doordat deze taal met components werkt, worden er geen aparte pagina's gemaakt voor elk onderdeel. Dit zorgt ervoor dat de site veel lichter is gebouwd en dus makkelijker geladen kan worden met laag internet, wat een van de wensen van de klant is.
 
 ### Kleuren
 Wij hebben ons kleurgebruik geinspireerd op de kleuren van de bibliograph, met kleuren voor elk type element. Voor de kleuren zelf hebben we een kleurenblindvriendelijk kleurenpallet gebruikt, waarbij elke kleur voldoende contrast heeft met een zwarte tekstkleur. Op de site hebben wij een legenda gemaakt om dit ook naar de gebruiker te kunnen communiceren. 
@@ -111,3 +92,6 @@ We hebben ervoor gekozen om de sub relaties op de detailpagina's niet te tonen, 
 
 ### Toggle images
 De feature om images aan en uit te kunnen zetten hebben we gemaakt op aanvraag van de opdrachtgever. Hierdoor reduceren we laadtijd en de hoeveelheid internet nodig om de site te bezoeken. Hierdoor kunnen mensen in andere landen (waar internet veel duurder is) ook gebruik maken van de site.
+
+## Feedback
+aanpassingen naar mate van feedback van de opdrachtgever
