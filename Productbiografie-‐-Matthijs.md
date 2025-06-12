@@ -26,25 +26,25 @@
 
 I workt on two different WCAG problems and trying to make examples of how to improve on the mistakes they had in the older version of their website.
 
-<img width="200px" alt="Scherm­afbeelding 2025-05-27 om 13 41 15" src="https://media.discordapp.net/attachments/753143179875844101/1380282995000348713/image.png?ex=68435036&is=6841feb6&hm=9987995da485176cf5be33916f4019593ce15cf47a090cedd921c3b524b03613&=&format=webp&quality=lossless&width=101&height=110" />
+<img width="200px" src="https://media.discordapp.net/attachments/753143179875844101/1380282995000348713/image.png?ex=68435036&is=6841feb6&hm=9987995da485176cf5be33916f4019593ce15cf47a090cedd921c3b524b03613&=&format=webp&quality=lossless&width=101&height=110" />
 
 > So they had an issue with the standard icon to tell their parking place location. So made a blue arrow with a giant P on it instead of a Red circle that blends with the background more.
 
-<img width="400px" alt="Scherm­afbeelding 2025-05-27 om 13 41 15" src="https://media.discordapp.net/attachments/753143179875844101/1380282648810754120/image.png?ex=68434fe3&is=6841fe63&hm=7013ad2d1843e33009b065ed35c78959cf0d394015e7f6a1a28085371dc599f5&=&format=webp&quality=lossless&width=740&height=825" />
+<img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1380282648810754120/image.png?ex=68434fe3&is=6841fe63&hm=7013ad2d1843e33009b065ed35c78959cf0d394015e7f6a1a28085371dc599f5&=&format=webp&quality=lossless&width=740&height=825" />
 
 > They had a contrast issue (And still honestly) with their most used purple on black background. This issue I tried resolving with changing color with a little lighter purple. Changing the black with not change the contrast level at all.
 
 ## Week 2 - Making a page???
 
-<img width="400px" alt="Scherm­afbeelding 2025-05-27 om 13 41 15" src="https://cdn.discordapp.com/attachments/753143179875844101/1382639655438127166/image.png?ex=684be306&is=684a9186&hm=f2ba76c838949866a54361df7c41592d546e778a35605582518b03964c0e28c9" />
+<img width="400px" src="https://cdn.discordapp.com/attachments/753143179875844101/1382639655438127166/image.png?ex=684be306&is=684a9186&hm=f2ba76c838949866a54361df7c41592d546e778a35605582518b03964c0e28c9" />
 
 > After our meeting with the client I started working on a design for static pages used for contact information and exacta. But After that I was asked to do something else.
 
-<img width="400px" alt="Scherm­afbeelding 2025-05-27 om 13 41 15" src="https://media.discordapp.net/attachments/753143179875844101/1382641699162951700/image.png?ex=684be4ed&is=684a936d&hm=58bb8e550cc16113bdf804ea618eedf9d9a9780e83b7916d70e9350b56b466b9&=&format=webp&quality=lossless&width=1134&height=900" />
+<img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1382641699162951700/image.png?ex=684be4ed&is=684a936d&hm=58bb8e550cc16113bdf804ea618eedf9d9a9780e83b7916d70e9350b56b466b9&=&format=webp&quality=lossless&width=1134&height=900" />
 
 > The something else making the detail page. I tried to start making a simplified version of the original design but it was not that good. So after showing it to Victor de tech support of the week. I was asked if could maybe first do the technical part of showing the relations of the API. So tried with Dummy version that Victor recommended and showed this the next day. After showing this Quy decided that he needs to help me to show how components work. After showing that I was asked to work on the left side of the detail page with the content.
 
-<img width="400px" alt="Scherm­afbeelding 2025-05-27 om 13 41 15" src="https://media.discordapp.net/attachments/753143179875844101/1382644263816265788/image.png?ex=684be750&is=684a95d0&hm=48dbd7b6fb4e44d89cb39132d83fb1cc441b449ee50be780af95a7ab00e865ec&=&format=webp&quality=lossless&width=928&height=930" />
+<img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1382644263816265788/image.png?ex=684be750&is=684a95d0&hm=48dbd7b6fb4e44d89cb39132d83fb1cc441b449ee50be780af95a7ab00e865ec&=&format=webp&quality=lossless&width=928&height=930" />
 
 > I had trouble at the start of this because I didn't know how I should organize the html. But after Elton showed up told that he could help me I accepted the help. He sat with me the entire time and gave me a great way to do this.
 
@@ -57,6 +57,29 @@ I workt on two different WCAG problems and trying to make examples of how to imp
 > After asking Iris how to grid works I decided to first test with the use of Codepen. I made simple exercise for grid to make boxes and give them different sizes. It gave me idea how to work with them how to improve mij original code.
 
 <img width="400px" alt="Scherm­afbeelding 2025-05-27 om 13 41 15" src="https://cdn.discordapp.com/attachments/753143179875844101/1382649193537208390/image.png?ex=684bebe8&is=684a9a68&hm=c51563f451775947487849663a5405df88bb444bbfef7361610289ba5566c394" />
+
+> So trying to change the code from flexbox to grid. Also doing my best to keep design similar to how it was before.
+
+```css
+.object-container {
+        background-color: rebeccapurple;
+        border-radius: 5px;
+
+        display: grid;
+        gap: 1rem;
+        grid-template-columns: 1fr 3fr;
+        grid-template-rows: 1fr 1fr auto auto;
+        grid-template-areas:
+            "empty title"
+            "rels rels"
+            "img text"
+            "date date";
+}
+```
+
+<img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1382661091108196373/image.png?ex=684bf6fc&is=684aa57c&hm=29a52e95fdb9f47231c6757c9b0a40a4ff3d50443f96b8eb5990d649bc91258b&=&format=webp&quality=lossless&width=1065&height=703" />
+
+After changing the object component to grid. I was tasked making the relations tag components. 
 
 
 ## Week 4
