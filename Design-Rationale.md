@@ -63,7 +63,11 @@ We maken de applicatie toegankelijk door:
 
 
 https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-data#specifications
-
+### Wensen en eisen opdrachtgever
+- Duidelijk communiceren het doel van de site naar de gebruiker
+- Duidelijk hebben waarom keuzes zijn gemaakt, en waarom deze goede impact hebben op de doelgroep
+- Site herkenbaar als een Site van Framer Frames
+- Site moet aanvullende functies hebben aan de huidige site van FF
 
 ## Het Product
 Het waarom en hoe
@@ -92,6 +96,3 @@ We hebben ervoor gekozen om de sub relaties op de detailpagina's niet te tonen, 
 
 ### Toggle images
 De feature om images aan en uit te kunnen zetten hebben we gemaakt op aanvraag van de opdrachtgever. Hierdoor reduceren we laadtijd en de hoeveelheid internet nodig om de site te bezoeken. Hierdoor kunnen mensen in andere landen (waar internet veel duurder is) ook gebruik maken van de site.
-
-## Feedback
-aanpassingen naar mate van feedback van de opdrachtgever
