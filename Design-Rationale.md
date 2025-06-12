@@ -130,9 +130,10 @@ Elk aangemaakt component heeft zijn eigen css bestand. Om te zorgen dat alleen h
 - uitklapbare relaties
 
 ### overweging site structuur
+We hebben voor een paginastructuur gekozen met de huidige informatie aan de linkerkant van het scherm en diens relaties aan de rechterkant (op desktop). We hebben deze structuur gekozen omdat het heel overzichtelijk is, en in tegenstelling tot de huidige bibliograph map toegankelijk met toetsenbord. De structuur zorgt ervoor dat als je met een screenreader op de pagina gaat, eerst alle huidige informatie word opgelezen
 - origineel is spinnenweb, is niet toegankelijk voor keyboard
 - georganiseerd en linear doorklikken
 - breadcrumbs zorgen voor extra (onnodige) links voor screen reader
 
 ### disable images
-- verlangen opdrachtgever
+De feature om images aan en uit te kunnen zetten hebben we gemaakt op aanvraag van de opdrachtgever. Hierdoor reduceren we laadtijd en de hoeveelheid internet nodig om de site te bezoeken. Hierdoor kunnen mensen in andere landen (waar internet veel duurder is) ook gebruik maken van de site.
