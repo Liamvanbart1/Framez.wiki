@@ -53,10 +53,9 @@ We maken de applicatie toegankelijk door:
 
 https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-data#specifications
 ### Wensen en eisen opdrachtgever
-- Duidelijk communiceren het doel van de site naar de gebruiker
-- Duidelijk hebben waarom keuzes zijn gemaakt, en waarom deze goede impact hebben op de doelgroep
-- Site herkenbaar als een Site van Framer Frames
+- Site herkenbaar als een Site van Framer Framed
 - Site moet aanvullende functies hebben aan de huidige site van FF
+- Het doel van de site duidelijk communiceren
 
 ## Het Product
 Het waarom en hoe
