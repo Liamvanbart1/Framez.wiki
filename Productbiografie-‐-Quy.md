@@ -1329,7 +1329,7 @@ De HTML structuur ziet er als volgt uit:
                 </div>
             </section>
 ```
-`Scroll-root` zorgt ervoor dat er een container om de scrollbar en de content zit en er dus padding tussen de scrollbar en de container gezet kant worden. Dit element word ook gebruikt om als anchor te gebruiken voor de knoppen die de scrollbar bedienen. `scroll-viewport` zit om de content en de daadwerkelijke scrollbar heen, de scrollbar valt buiten `scroll-content`.
+`Scroll-root` zorgt ervoor dat er een container om de scrollbar en de content zit en er dus padding tussen de scrollbar en de container gezet kant worden. Dit element word ook gebruikt om als anchor te gebruiken voor de knoppen die de scrollbar bedienen. `scroll-viewport` zit om de content en de daadwerkelijke scrollbar heen, de scrollbar valt buiten `scroll-content`. `scroll-viewport` is ook een container mochten elemanten die daar in zitten het nodig hebben.
 
 In deze scroller zijn heel wat kleine affordances om feedback te geven op de interactie die de gebruiker heeft. Dit bevat verschillen in klein en scale op verschillende states en laten zien wanneer een knop niet beschikbaar is omdat je niet verder kan scrollen. hiervoor heb ik ook standaard styling van de scroller weggehaald omdat in sommige browsers, de scrollbar een outline krijgt als hij focus krijgt. In mijn geval zijn er genoeg andere affordances die het duidelijk maken dat de scrollbar gefocust is dus is deze outline weggehaald.
 
@@ -1342,6 +1342,8 @@ Een klein trucje dat ik heb geleerd tijdens CSS dat is dat je met `#0000` een tr
 Aangezien Firefox geen `-webkit` ondersteund voor de scrollbar, moet er voor firefox andere code geschreven worden met onder andere `scrollbar-color` onder `@supports (-moz-appearance: none)`. Het is helaas niet mogelijk om dit met @ supports te doen aangezien Chrome allebei ondersteund.
 
 De scroller is ook goed te zien met forced color mode aan omdat alle elementen een border hebben. Hiervoor is ook appart een border aangemaakt in de thumb van de scrollbar zodat deze extra styling heeft in deze modus.
+
+De `::scroll-button` heeft verschillende styling voor verschillende states om weer een laag affordance aan te bieden. Dit zorgt ook voor een leuke animatie wanneer er op de knop wordt gedrukt door `scale`. De buttons worden geplaats door midden van anchor positioning. De bovenste knop is geanchored aan de `scroll-root` maar is zelf ook een anchor om de ander knop aan te anchoren. Op deze manier blijft de onderste knop altijd op dezelfde locatie ten opzichte van de bovenste knop.
 
 <details>
 <summary>code scroller</summary>
