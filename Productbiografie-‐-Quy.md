@@ -1317,6 +1317,8 @@ Om er voor te zorgen dat alle components goed op de detailpagina kwamen te staan
 ### Content scroller
 Aangezien ik tijdens dit project nog weinig CSS heb geschreven terwijl ik dat wel wou doen heb ik er deze week voor gekozen om geen nieuwe features meer toe te voegen aan de backend. Toen ik vorige week bij CSS day was heb ik heel veel dingen gezien die ik wil uitproberen, dit bevat ook de content scroller die Adam argyle liet zien. Ik heb deze content scroller geprobeerd toe te passen op ons project.
 
+<img src="https://github.com/user-attachments/assets/05303cc3-7b6c-4364-80ba-17319d68b090" />
+
 De HTML structuur ziet er als volgt uit:
 ```HTML
             <section class="object-content scroll-root">
@@ -1327,3 +1329,148 @@ De HTML structuur ziet er als volgt uit:
                 </div>
             </section>
 ```
+`Scroll-root` zorgt ervoor dat er een container om de scrollbar en de content zit en er dus padding tussen de scrollbar en de container gezet kant worden. Dit element word ook gebruikt om als anchor te gebruiken voor de knoppen die de scrollbar bedienen. `scroll-viewport` zit om de content en de daadwerkelijke scrollbar heen, de scrollbar valt buiten `scroll-content`.
+
+<details>
+<summary>code scroller</summary>
+
+```css
+.scroll-root {
+      --space: 1lh;
+      --_theme: light-dark(hsl(none none 40%), hsl(none none 80%));
+      anchor-name: --scroll-root;
+      border-radius: 10px;
+      border: 1px solid var(--_theme);
+      padding-inline-end: var(--space);
+
+      > .scroll-viewport {
+        container: --scrollport / size scroll-state;
+        anchor-name: --scroll-viewport;
+        height: 100%;
+        overflow: hidden auto;
+        overscroll-behavior-y: contain;
+
+        @media (prefers-reduced-motion: no-preference) {
+          scroll-behavior: smooth;
+        }
+
+        &:is(:focus-visible, :focus-within) {
+          outline-offset: -2px;
+          outline: none;
+        }
+
+        &::-webkit-scrollbar {
+          width: 10px;
+        }
+
+        &::-webkit-scrollbar-track {
+          background: color-mix(in srgb, var(--_theme), #0000 80%);
+          border-radius: 1e3px;
+          background-clip: padding-box;
+          margin-block: 1lh;
+        }
+
+        &::-webkit-scrollbar-thumb {
+          background: color-mix(in srgb, var(--_theme), #0000 25%);
+          border-radius: 1e3px;
+        }
+
+        &:is(:focus-visible, :focus-within)::-webkit-scrollbar-thumb {
+          background: var(--_theme);
+        }
+
+        @media (forced-colors: active) {
+          &::-webkit-scrollbar-thumb {
+            border: 2px solid currentcolor;
+          }
+        }
+
+        @media (hover) {
+          &::-webkit-scrollbar {
+            opacity: 0.5;
+          }
+
+          &::-webkit-scrollbar:hover {
+            opacity: 1;
+          }
+
+          &:hover::-webkit-scrollbar-thumb {
+            background: color-mix(in srgb, var(--_theme), #0000 10%);
+          }
+
+          &::-webkit-scrollbar-thumb:hover {
+            background: var(--_theme);
+          }
+        }
+
+        @supports (-moz-appearance: none) {
+          scrollbar-width: thin;
+          scrollbar-color: var(--_theme) #0000;
+          transition: scrollbar-color 0.3s ease;
+
+          &:is(:focus-visible, :focus-within) {
+            scrollbar-color: LinkText #0000;
+          }
+
+          @media (hover) {
+            scrollbar-color: light-dark(#eee, #333) #0000;
+
+            &:hover {
+              scrollbar-color: var(--_theme) #0000;
+            }
+          }
+        }
+
+        > .scroll-content {
+          padding: var(--space);
+        }
+
+        /* todo: buttons needs not be present if on mobile */
+        @supports selector(::scroll-button(*)) {
+          &::scroll-button(*) {
+            position: fixed;
+            appearance: none;
+            background: none;
+            -webkit-tap-highlight-color: transparent;
+            border: 1px solid var(--_theme);
+            border-radius: 50%;
+            aspect-ratio: 1;
+            inline-size: 36px;
+
+            transition: opacity 0.5s, scale 0.8s, background-color 0.2s;
+          }
+
+          &::scroll-button(*):not(:disabled):is(:hover, :focus-visible) {
+            background: color-mix(in srgb, var(--_theme), #0000 90%);
+          }
+
+          &::scroll-button(*):not(:disabled):active {
+            scale: 80%;
+          }
+
+          &::scroll-button(*):disabled {
+            opacity: 25%;
+          }
+
+          &::scroll-button(up) {
+            content: "▲" / "Scroll up";
+
+            position-area: inline-start span-block-start;
+            position-anchor: --scroll-root;
+            anchor-name: --scroll-buttondown;
+            margin-inline-end: var(--space);
+            margin-block-end: calc(3 * var(--space));
+          }
+
+          &::scroll-button(down) {
+            content: "▼" / "Scroll down";
+
+            position-anchor: --scroll-buttondown;
+            position-area: block-end;
+            margin-block-start: calc(var(--space) / 2);
+          }
+        }
+      }
+    }
+```
+</details>
