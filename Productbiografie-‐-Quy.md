@@ -1425,7 +1425,6 @@ De HTML structuur ziet er als volgt uit:
           padding: var(--space);
         }
 
-        /* todo: buttons needs not be present if on mobile */
         @supports selector(::scroll-button(*)) {
           &::scroll-button(*) {
             position: fixed;
