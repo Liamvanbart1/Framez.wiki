@@ -1487,3 +1487,13 @@ De `::scroll-button` heeft verschillende styling voor verschillende states om we
     }
 ```
 </details>
+
+Ik heb deze scrollbar later ook gebruikt voor de rechter kant van het scherm bij de detailpagina om te scrollen door de relaties heen. Hier heb ik geen knoppen toegevoegd en de container heeft bij deze scroller ook geen border omdat het meer een soort caroussel is.
+
+### Kleine laatste fixes
+de rest van deze week heb ik vooral kleine dingen gefixt die het nog niet helemaal goed deden. Dit bevat:
+* Main hoogte bepalen op basis van de hoogte van de header zodat er geen scroll is op de detailpagina.
+* Grid leesbaarder maken voor het relatie component.
+* Tags beter leesbaar maken door `font-size` op 1rem te zetten en iets meer padding om de letters beter te kunnen zien.
+* Overal waar ik data in laadt, Engelse data de voorrang geven tot Nederlands aangezien er meer Engelse data beschikbaar is dn Nederlands.
+* Layout en typografie responsive maken op de homepagina.
