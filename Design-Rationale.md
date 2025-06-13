@@ -84,6 +84,8 @@ Voor evenementen via /event/:event geldt precies hetzelfde. Alleen ‘assets’ 
 
 Door deze manier van werken waarbij we relaties en subrelaties ophalen, kunnen gebruikers het archief op een natuurlijke manier verkennen. Ze zien niet alleen losse gegevens maar ook hoe mensen, organisaties en events met elkaar verbonden zijn. Dit wordt allemaal server-side gedaan en in overzichtelijke liquid templates gepresenteerd, zodat de pagina's dynamisch worden gevuld en goed werkt met screenreaders waardoor voldoet aan de toegankelijkheidseisen van het project.
 
+### De search
+De search is te bereiken via app.get("/search"). Dit component maakt het mogelijk om het hele archief te doorzoeken op basis van vrije tekstinvoer. We hebben ervoor gekozen om op de home pagina een grote zoekbalk neer te zetten zodat de gebruiker meteen kan zoeken naar dingen ook staat hij op de andere pagina's in de header dus de gebruiker kan altijd zoeken. Wat deze zoekfunctie bijzonder maakt, is dat het resultaten uit verschillende categorieën — zoals personen, organisaties en evenementen — in één overzicht toont. Wel moesten we filteren op uuid en namen aangezien sommige resultaten dit niet hebben waardoor het kapot ging. Na het filteren werkt het goed.
 
 ### Progressive enhancement
 We hebben ervoor gekozen om de sub relaties op de detailpagina's niet te tonen, omdat dat veel te veel informatie was. We hebben in plaats daarvan details en summary gebruikt om de gebruiker de optie te geven deze extra informatie te bestuderen. 
