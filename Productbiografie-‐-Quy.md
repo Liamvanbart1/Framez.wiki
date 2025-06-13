@@ -670,6 +670,7 @@ Het begin van deze week heb ik vooral besteed aan kleine aanpassingen om de code
 * Content anders inladen in relatie component, de juist soort content bij juiste soort object komt te staan.
 * Relatie component linken naar juiste route voor events.
 * Titel van events weergeven in liquid.
+* juiste classes toevoegen aan elementen.
 
 
 <details>
@@ -1288,9 +1289,6 @@ Om er voor te zorgen dat alle components goed op de detailpagina kwamen te staan
 .detail-container {
   display: grid;
   grid-template-columns: 1.6fr 1fr;
-.detail-container {
-  display: grid;
-  grid-template-columns: 1.6fr 1fr;
   gap: 2rem;
 }
 
@@ -1314,3 +1312,18 @@ Om er voor te zorgen dat alle components goed op de detailpagina kwamen te staan
 }
 ```
 </details>
+
+## Week 5
+### Content scroller
+Aangezien ik tijdens dit project nog weinig CSS heb geschreven terwijl ik dat wel wou doen heb ik er deze week voor gekozen om geen nieuwe features meer toe te voegen aan de backend. Toen ik vorige week bij CSS day was heb ik heel veel dingen gezien die ik wil uitproberen, dit bevat ook de content scroller die Adam argyle liet zien. Ik heb deze content scroller geprobeerd toe te passen op ons project.
+
+De HTML structuur ziet er als volgt uit:
+```HTML
+            <section class="object-content scroll-root">
+                <div class="scroll-viewport">
+                    <div class="scroll-content">
+                        {{ event.content_en }}
+                    </div>
+                </div>
+            </section>
+```
