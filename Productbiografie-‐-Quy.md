@@ -1331,13 +1331,14 @@ De HTML structuur ziet er als volgt uit:
 ```
 `Scroll-root` zorgt ervoor dat er een container om de scrollbar en de content zit en er dus padding tussen de scrollbar en de container gezet kant worden. Dit element word ook gebruikt om als anchor te gebruiken voor de knoppen die de scrollbar bedienen. `scroll-viewport` zit om de content en de daadwerkelijke scrollbar heen, de scrollbar valt buiten `scroll-content`.
 
+om 
 <details>
 <summary>code scroller</summary>
 
 ```css
 .scroll-root {
       --space: 1lh;
-      --_theme: light-dark(hsl(none none 40%), hsl(none none 80%));
+      --theme: light-dark(hsl(none none 40%), hsl(none none 80%));
       anchor-name: --scroll-root;
       border-radius: 10px;
       border: 1px solid var(--_theme);
@@ -1364,19 +1365,19 @@ De HTML structuur ziet er als volgt uit:
         }
 
         &::-webkit-scrollbar-track {
-          background: color-mix(in srgb, var(--_theme), #0000 80%);
+          background: color-mix(in srgb, var(--theme), #0000 80%);
           border-radius: 1e3px;
           background-clip: padding-box;
           margin-block: 1lh;
         }
 
         &::-webkit-scrollbar-thumb {
-          background: color-mix(in srgb, var(--_theme), #0000 25%);
+          background: color-mix(in srgb, var(--theme), #0000 25%);
           border-radius: 1e3px;
         }
 
         &:is(:focus-visible, :focus-within)::-webkit-scrollbar-thumb {
-          background: var(--_theme);
+          background: var(--theme);
         }
 
         @media (forced-colors: active) {
@@ -1395,17 +1396,17 @@ De HTML structuur ziet er als volgt uit:
           }
 
           &:hover::-webkit-scrollbar-thumb {
-            background: color-mix(in srgb, var(--_theme), #0000 10%);
+            background: color-mix(in srgb, var(--theme), #0000 10%);
           }
 
           &::-webkit-scrollbar-thumb:hover {
-            background: var(--_theme);
+            background: var(--theme);
           }
         }
 
         @supports (-moz-appearance: none) {
           scrollbar-width: thin;
-          scrollbar-color: var(--_theme) #0000;
+          scrollbar-color: var(--theme) #0000;
           transition: scrollbar-color 0.3s ease;
 
           &:is(:focus-visible, :focus-within) {
@@ -1416,7 +1417,7 @@ De HTML structuur ziet er als volgt uit:
             scrollbar-color: light-dark(#eee, #333) #0000;
 
             &:hover {
-              scrollbar-color: var(--_theme) #0000;
+              scrollbar-color: var(--theme) #0000;
             }
           }
         }
@@ -1431,7 +1432,7 @@ De HTML structuur ziet er als volgt uit:
             appearance: none;
             background: none;
             -webkit-tap-highlight-color: transparent;
-            border: 1px solid var(--_theme);
+            border: 1px solid var(--theme);
             border-radius: 50%;
             aspect-ratio: 1;
             inline-size: 36px;
@@ -1440,7 +1441,7 @@ De HTML structuur ziet er als volgt uit:
           }
 
           &::scroll-button(*):not(:disabled):is(:hover, :focus-visible) {
-            background: color-mix(in srgb, var(--_theme), #0000 90%);
+            background: color-mix(in srgb, var(--theme), #0000 90%);
           }
 
           &::scroll-button(*):not(:disabled):active {
