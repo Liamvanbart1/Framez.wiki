@@ -1331,7 +1331,18 @@ De HTML structuur ziet er als volgt uit:
 ```
 `Scroll-root` zorgt ervoor dat er een container om de scrollbar en de content zit en er dus padding tussen de scrollbar en de container gezet kant worden. Dit element word ook gebruikt om als anchor te gebruiken voor de knoppen die de scrollbar bedienen. `scroll-viewport` zit om de content en de daadwerkelijke scrollbar heen, de scrollbar valt buiten `scroll-content`.
 
-om 
+In deze scroller zijn heel wat kleine affordances om feedback te geven op de interactie die de gebruiker heeft. Dit bevat verschillen in klein en scale op verschillende states en laten zien wanneer een knop niet beschikbaar is omdat je niet verder kan scrollen. hiervoor heb ik ook standaard styling van de scroller weggehaald omdat in sommige browsers, de scrollbar een outline krijgt als hij focus krijgt. In mijn geval zijn er genoeg andere affordances die het duidelijk maken dat de scrollbar gefocust is dus is deze outline weggehaald.
+
+Om de scroller een light en darkmode te geven waarmee ik ook de kleuren van verschillende states kan veranderen heb ik `light-dark` gebruikt in een custom variable (`--theme`). Ik kan deze waarde dan bijvoorbeeld bij de hover state gebruiken in `color-mix` om op basis van de theme een ander kleure te krijgen voor de hover state. Een andere custom variable die ik heb aangemaakt is de `--space`. deze gebruik ikvoor margins en om de scrollbuttons te plaatsen.
+
+Met gedachte dat er gebruikers zijn die niet veel tegen bewegend beeld kunnen, is er alleen `scroll-behavior: smooth;` als prefers-reduced-motion geen preference heeft.
+
+Een klein trucje dat ik heb geleerd tijdens CSS dat is dat je met `#0000` een transparante kleur krijgt. In de code zie je ook `border-radius: 1e3px;` dit zorgt ervoor dat de border radius precies rond is en niet vreemde vormen krijgt als soms bij 50% gebeurd. Wat hier eigenlijk staat is 1000px(1 met 3 nullen).
+
+Aangezien Firefox geen `-webkit` ondersteund voor de scrollbar, moet er voor firefox andere code geschreven worden met onder andere `scrollbar-color` onder `@supports (-moz-appearance: none)`. Het is helaas niet mogelijk om dit met @ supports te doen aangezien Chrome allebei ondersteund.
+
+De scroller is ook goed te zien met forced color mode aan omdat alle elementen een border hebben. Hiervoor is ook appart een border aangemaakt in de thumb van de scrollbar zodat deze extra styling heeft in deze modus.
+
 <details>
 <summary>code scroller</summary>
 
