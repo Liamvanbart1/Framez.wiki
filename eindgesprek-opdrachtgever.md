@@ -1,2 +1,32 @@
-under construction - you get the raw notes in the meantime bc i am tired as F***
-![gesprek 2](https://github.com/user-attachments/assets/9d22a777-b2d1-4b15-b202-93a15023170f)
+# Gesprek opdrachtgever 12/6
+## feedback
+Actieve staat disable button
+* intuitief
+* Goed, voet laag icoon, junior net
+
+Mobile
+* Afbeelding verwijderd / naar het midden geplaatst
+
+Afbeelding voor personen
+* Database probleem moet nog worden opgelost
+
+## Algemene feedback
+Mooi en goed gedaan
+eruit gehaald wat erin zat
+
+## Performance
+* geen grote pagina
+    * laadt snel en niet zwaar op de server
+
+
+## Verwerkte feedback
+* Integratie internet / lage resolutie afbeeldingen
+* Mobile optimalisatie
+* Light mode toegevoegd
+* Toetsenbord toegankelijkheid verbeterd
+* Legenda toegevoegd
+
+## Overige opmerkingen
+URL: Search.FramerFramed.nl
+
+Zelfde kleuren gebruiken als het andere team
