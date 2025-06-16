@@ -140,4 +140,28 @@ Met liquid kan je ook slugify met alleen dit
 {{ String | slugify }}
 ```
 
+Daarna heb ik gewerkt om de text in de midde te krijgen als er geen img er is voor de detail page.
+
+``` liquid
+{% if assets.size > 0 %}
+<img src="{{ assets[0].origin }}" alt="" />
+{% endif %}
+{% if event.content_nl != "" %}
+<div class="object-content">{{ event.content_nl }}</div>
+{% elsif event.content_en %}
+<div class="object-content">{{ event.content_en }}</div>
+{% endif %}
+<div class="time-content hapje">
+<time class="year tag">17-05-2024</time>
+</div>
+```
+
+Dan in de CSS word de grid aangepast om daar reking mee te houden om text beter te maken.
 ## Week 5
+Na onze gesprek met Cas waren er een paar dingen dat ik kon doen om de website te verbeteren. Maar het was ook heel simpel.
+
+Titel naar links.
+
+Tijd rechts onder.
+
+Verwijder tijd element als er geen is. bij voorbeeld artist.
