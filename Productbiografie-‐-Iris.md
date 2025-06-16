@@ -140,12 +140,13 @@ Ik heb inspiratie gehaald uit te talk van Nils deze week, en flexibele margins t
 Ik heb door gebruik te maken van media queries een mobile layout gemaakt voor onze site. Als het scherm kleiner dan een bepaalde breedte is, verander ik het grid zodat de detail en de relaties onder elkaar komen te staan. Om ervoor te zorgen dat dit goed werkt heb ik ook de grootte van de elementen en de manier van scrollen aangepast. 
 
 ## Week 5
-- gesprek opdrachtgever, design fixes
-Maandag hadden we het voorlaatste gesprek met de opdrachtgever, waarin we voornamelijk het design hebben doorgesproken en wat laatste aanpassingen hebben aangestipt. 
-- legenda maken, schetsen, popover
-- kleuren en classes eventlist
-- footer icons, adding titles
+Maandag hadden we het voorlaatste gesprek met de opdrachtgever, waarin we voornamelijk het design hebben doorgesproken en wat laatste aanpassingen hebben aangestipt. De dag erna hebben we een lijstje gemaakt met alle taken- die die opdrachtgever had aangestipt en de taken die wij nog moesten doen. Deze hebben we verdeeld en aan het einde alles samengesteld voor de eindoplevering samen met het andere team. 
 
-- eindgesprek opdrachtgever
+
+Een van de grotere items die ik deze week heb gemaakt is een legenda voor de kleuren. Ik heb deze in een apart component gezet zodat hij op elke nodige pagina geladen kan worden. Ik heb hiervoor het popover element en de bijgaande backdrop kunnen gebruiken.Ik kreeg hierop feedback dat het niet handig was om de legenda als laatste op de pagina te hebben. Echter, door de structuur van de Liquid files was de keuze of als laatste of als eerste, en ik wou het menu niet verder belasten. 
+
+<img width="617" alt="Screenshot 2025-06-12 at 11 06 49" src="https://github.com/user-attachments/assets/33904ac1-5e43-4c27-a211-2a58f3a30771" />
+
+Ik heb de footer gemaakt :). Ik heb de footer op de huidige FF site nagemaakt, met uitzondering van het stukje nieuwsbrief informatie. In plaats daarvan heb ik statische links naar de Framer Framed website toegevoegd (een wens van de klant). Ik heb ook de icons die ze hadden gebruikt voor hun social media een titel gegeven zodat ze kunnen worden opgelezen door een screenreader. 
 
 
