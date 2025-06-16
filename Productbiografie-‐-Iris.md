@@ -149,4 +149,5 @@ Een van de grotere items die ik deze week heb gemaakt is een legenda voor de kle
 
 Ik heb de footer gemaakt :). Ik heb de footer op de huidige FF site nagemaakt, met uitzondering van het stukje nieuwsbrief informatie. In plaats daarvan heb ik statische links naar de Framer Framed website toegevoegd (een wens van de klant). Ik heb ook de icons die ze hadden gebruikt voor hun social media een titel gegeven zodat ze kunnen worden opgelezen door een screenreader. 
 
+![Screenshot 2025-06-16 at 21 01 53](https://github.com/user-attachments/assets/84f1edeb-3380-4862-993c-4cb10aca968c)
 
