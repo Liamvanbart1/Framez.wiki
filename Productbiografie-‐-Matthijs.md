@@ -157,11 +157,15 @@ Daarna heb ik gewerkt om de text in de midde te krijgen als er geen img er is vo
 ```
 
 Dan in de CSS word de grid aangepast om daar reking mee te houden om text beter te maken.
+
 ## Week 5
+
 Na onze gesprek met Cas waren er een paar dingen dat ik kon doen om de website te verbeteren. Maar het was ook heel simpel.
 
-Titel naar links.
+Titel naar links, de tijd rechts onder en de relaties die niet gezien worden laten zien (het was een vreemde bug dat dat was zonder een goede reden).
+<img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1384194585374490624/image.png?ex=68518b2a&is=685039aa&hm=1ca7944c7430c52be5de1e1fc7955b05b5a649a470e2c6b89527d006f477ce32&=&format=webp&quality=lossless&width=1251&height=800" />
 
-Tijd rechts onder.
 
 Verwijder tijd element als er geen is. bij voorbeeld artist.
+
+<img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1384195131367882792/image.png?ex=68518bac&is=68503a2c&hm=b686d5d204159cb02ccfaf43d79ef2ac09616ee30cc09980ae543fcb99eaa41b&=&format=webp&quality=lossless&width=841&height=351" />
