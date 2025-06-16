@@ -1,26 +1,31 @@
 # Productbiografie - Matthijs
 ## Leerdoelen
+* Javascript
+> Waarom: Ik wil beter worden in Javascript
+> Hoe: Ik ga kijken wat ik kan doen met Javascript
+> Gedaan: Ik heb niet veel kunnen met Javascript maar heb liquid.js gebruikt met if statements en for loops. Ik denk niet dat ik beter ben geworden maar wel een nieuwe code geleerd.</p>
+
 
 * Ideeen Verworden
 > Waarom: Ik heb moeite met gedachte uitleggen aan andere mensen. Waardoor mijn ideeen moeilijk te begrijpen zijn ik meer nerveus wordt.
 
 > Hoe: Ik ga schrijven wat ik wil zeggen voor een belangrijk gesprek. En notities schrijven over wat ik beter kon uitleggen.
 
-> Gedaan:
+> Gedaan: Na mijn eerste gesprek met Sanne heb ik een idee gekregen. Schrijf wat je wilt typen voor belangrijke gespreken. Dus ik heb dat gedaan voor een gesprekken en ik was duidelijk begrijpen. Ik wou ook een paar keer zonder probern maar langzaam praten na dat ik nagedacht over mijn worden. Dat ging ook goed en ik veel geleerd over comuniceren
 
 * CSS art
 > Waarom: Ik vind dat ok ben met CSS maar ik wil graag een design namaken zo close mogelijk,
 
 > Hoe: Ik ga eerst de design bekijken gemaakt door mij of andere. Vragen voor feedback en hoe ik dit zou doen. En dan het proberen te maken met een foto ernaast.
 
-> Gedaan:
+> Gedaan: Ik heb mijn best gedaan met het nadoen van de design dat ik heb gekregen. Er was een irritant stuck waar ik moeite heb gehad waardoor ik het uiteindelijk niet heb gedaan. Heb ook constant gevraagd voor hulp en heb van Iris grid geleerd en ik hou van grid.
 
 * Hulp vragen
 > Waarom: Vragen stelen is iets dat ik altijd moeite heb gehad als ik problemen heb. Ik voel dat ik het niet goed kan uitleggen en dat ik het zelf moet oplossen.
 
 > Hoe: Ik moet meer vragen stelen. Ik ga vragen wat mensen er van vinden wat ik doe. Dat ik begrijp wat ze bedoelen met hun uitleg en minder bang zijn voor zwakker gezien te worden.
 
-> Gedaan:
+> Gedaan: Ik heb elke vragen gestelt als ik iets niet wist en dit hielp heel veel te maken met CSS en hierdoor heb ik contrast levels geleerd en Grid. Maar ook over hoe over mijn andere leerdoelen.
 
 ## Week 1 - Start of project
 
