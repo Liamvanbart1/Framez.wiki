@@ -33,11 +33,11 @@
 
 I workt on two different WCAG problems and trying to make examples of how to improve on the mistakes they had in the older version of their website.
 
-<img width="200px" src="https://cdn.discordapp.com/attachments/753143179875844101/1380282648810754120/image.png?ex=685127a3&is=684fd623&hm=5581e6660723a4c20e9a92af53018653702aacf75b10157119ddb38aa9579628" />
+<img width="200px" src="https://media.discordapp.net/attachments/753143179875844101/1380282995000348713/image.png?ex=685127f6&is=684fd676&hm=7207220df4febeb2408418a1b27ae454b5d1f727d8fc17b1da8fe4075ae89e99&=&format=webp&quality=lossless&width=101&height=110" />
 
 > So they had an issue with the standard icon to tell their parking place location. So made a blue arrow with a giant P on it instead of a Red circle that blends with the background more.
 
-<img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1380282995000348713/image.png?ex=685127f6&is=684fd676&hm=7207220df4febeb2408418a1b27ae454b5d1f727d8fc17b1da8fe4075ae89e99&=&format=webp&quality=lossless&width=101&height=110" />
+<img width="400px" src="https://cdn.discordapp.com/attachments/753143179875844101/1380282648810754120/image.png?ex=685127a3&is=684fd623&hm=5581e6660723a4c20e9a92af53018653702aacf75b10157119ddb38aa9579628" />
 
 > They had a contrast issue (And still honestly) with their most used purple on black background. This issue I tried resolving with changing color with a little lighter purple. Changing the black with not change the contrast level at all.
 
