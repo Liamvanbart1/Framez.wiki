@@ -2,7 +2,9 @@
 ## Leerdoelen
 * Javascript
 > Waarom: Ik wil beter worden in Javascript
+
 > Hoe: Ik ga kijken wat ik kan doen met Javascript
+
 > Gedaan: Ik heb niet veel kunnen met Javascript maar heb liquid.js gebruikt met if statements en for loops. Ik denk niet dat ik beter ben geworden maar wel een nieuwe code geleerd.</p>
 
 
