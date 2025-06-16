@@ -163,9 +163,12 @@ Dan in de CSS word de grid aangepast om daar reking mee te houden om text beter 
 Na onze gesprek met Cas waren er een paar dingen dat ik kon doen om de website te verbeteren. Maar het was ook heel simpel.
 
 Titel naar links, de tijd rechts onder en de relaties die niet gezien worden laten zien (het was een vreemde bug dat dat was zonder een goede reden).
+
 <img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1384194585374490624/image.png?ex=68518b2a&is=685039aa&hm=1ca7944c7430c52be5de1e1fc7955b05b5a649a470e2c6b89527d006f477ce32&=&format=webp&quality=lossless&width=1251&height=800" />
 
 
 Verwijder tijd element als er geen is. bij voorbeeld artist.
 
 <img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1384195131367882792/image.png?ex=68518bac&is=68503a2c&hm=b686d5d204159cb02ccfaf43d79ef2ac09616ee30cc09980ae543fcb99eaa41b&=&format=webp&quality=lossless&width=841&height=351" />
+
+Daarnaast heb ik een bug die ik perongelijk heb gemaakt fixed na een half uur. En na een half uur denk over wat we kunnen doen met de content als een voorbeeld alle html strippen. Heb ik alleen de line height aangepast
