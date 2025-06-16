@@ -141,8 +141,11 @@ Ik heb door gebruik te maken van media queries een mobile layout gemaakt voor on
 
 ## Week 5
 - gesprek opdrachtgever, design fixes
+Maandag hadden we het voorlaatste gesprek met de opdrachtgever, waarin we voornamelijk het design hebben doorgesproken en wat laatste aanpassingen hebben aangestipt. 
 - legenda maken, schetsen, popover
 - kleuren en classes eventlist
 - footer icons, adding titles
+
+- eindgesprek opdrachtgever
 
 
