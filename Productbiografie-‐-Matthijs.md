@@ -113,6 +113,31 @@ After that I tried to change the names of relations depending on some factor bec
 ```
 
 ## Week 4
+Deze week heb ik de logo toegevoegd van de Framer Framed in een SVG. Dit van kleur kan veranderen met Fill. Maar onze eerste gesprek met Cas deze week heb ik dat verwijdert want Cas wilt links boven hebben. Dus ik hier in deze gewerkt aan een paar problemen dat ik had dat ik wou afronden. 
 
+Eerste was de slugify voor de rel zodat je die connecties konden maken maar dat was uiteindelijk besloten om niet meer te doen en ik heb ook ontdekt wat leuk is met Liquid.
+
+Dit is hoe je sluggify doet met javascript. En ik wou inspiratie nemen maar aanpassen. Maar na 1.5 dagen er nakijken naast mijn andere werk heb ik dit ondekt met liquid.
+
+``` Javascript
+function slugify(str) {
+  str = str.replace(/^\s+|\s+$/g, ''); // trim leading/trailing white space
+  str = str.toLowerCase(); // convert string to lowercase
+  str = str.replace(/[^a-z0-9 -]/g, '') // remove any non-alphanumeric characters
+           .replace(/\s+/g, '-') // replace spaces with hyphens
+           .replace(/-+/g, '-'); // remove consecutive hyphens
+  return str;
+}
+
+const title = "The Quick Brown Fox Jumps Over The Lazy Dog!";
+const slug = slugify(title);
+console.log(slug); // "the-quick-brown-fox-jumps-over-the-lazy-dog"
+```
+
+Met liquid kan je ook slugify met alleen dit
+
+``` liquid
+{{ String | slugify }}
+```
 
 ## Week 5
