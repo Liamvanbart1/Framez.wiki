@@ -1,11 +1,11 @@
 # Productbiografie - Matthijs
 ## Leerdoelen
 * Javascript
-> Waarom: Ik wil beter worden in Javascript
+> Waarom: Ik wil beter worden in Javascript.
 
-> Hoe: Ik ga kijken wat ik kan doen met Javascript
+> Hoe: Ik ga kijken wat onze groep nodig heeft in het project te maken met javascript en dat proberen te implementeren.
 
-> Gedaan: Ik heb niet veel kunnen met Javascript maar heb liquid.js gebruikt met if statements en for loops. Ik denk niet dat ik beter ben geworden maar wel een nieuwe code geleerd.</p>
+> Gedaan: Ik heb niet veel kunnen doen met Javascript, maar ik heb liquid.js gebruikt met if-statements en for-loops. Ik denk niet dat ik beter ben geworden, maar ik heb wel een nieuwe code geleerd.
 
 
 * Ideeen Verworden
@@ -25,11 +25,11 @@
 > Gedaan: Ik heb mijn best gedaan om het design dat ik had gekregen zo goed mogelijk na te maken. Er was één irritant onderdeel waar ik veel moeite mee had, dus dat heb ik uiteindelijk niet gedaan. Ik heb ook constant om hulp gevraagd, en van Iris heb ik geleerd hoe grid werkt — en ik hou van grid!
 
 * Hulp vragen
-> Waarom: Vragen stelen is iets dat ik altijd moeite heb gehad als ik problemen heb. Ik voel dat ik het niet goed kan uitleggen en dat ik het zelf moet oplossen.
+> Waarom: Vragen stellen is iets waar ik altijd moeite mee heb gehad wanneer ik ergens tegenaan loop. Ik heb vaak het gevoel dat ik het niet goed kan uitleggen, en dat ik het zelf moet oplossen.
 
-> Hoe: Ik moet meer vragen stelen. Ik ga vragen wat mensen er van vinden wat ik doe. Dat ik begrijp wat ze bedoelen met hun uitleg en minder bang zijn voor zwakker gezien te worden.
+> Hoe: Ik moet meer vragen durven stellen. Ik ga vragen wat mensen vinden van wat ik doe, of ik hun uitleg goed begrijp, en proberen minder bang te zijn om zwak over te komen.
 
-> Gedaan: Ik heb elke vragen gestelt als ik iets niet wist en dit hielp heel veel te maken met CSS en hierdoor heb ik contrast levels geleerd en Grid. Maar ook over hoe over mijn andere leerdoelen.
+> Gedaan: Ik heb elke keer vragen gestelt als ik iets niet wist en dit hielp heel veel met het maken van mijn CSS gedeelte. Hierdoor heb ik contrast levels en Grid geleerd. Maar ook over hoe ik mijn andere leerdoelen kan aanpakken.
 
 ## Week 1 - Start of project
 
