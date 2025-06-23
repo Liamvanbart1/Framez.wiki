@@ -9,18 +9,20 @@
 
 
 * Ideeen Verworden
-> Waarom: Ik heb moeite met gedachte uitleggen aan andere mensen. Waardoor mijn ideeen moeilijk te begrijpen zijn ik meer nerveus wordt.
+> Waarom: Ik heb moeite met gedachten uitleggen aan andere mensen. Waardoor mijn ideeën moeilijk te begrijpen zijn en ik nerveuzer word.
 
 > Hoe: Ik ga schrijven wat ik wil zeggen voor een belangrijk gesprek. En notities schrijven over wat ik beter kon uitleggen.
 
-> Gedaan: Na mijn eerste gesprek met Sanne heb ik een idee gekregen. Schrijf wat je wilt typen voor belangrijke gespreken. Dus ik heb dat gedaan voor een gesprekken en ik was duidelijk begrijpen. Ik wou ook een paar keer zonder probern maar langzaam praten na dat ik nagedacht over mijn worden. Dat ging ook goed en ik veel geleerd over comuniceren
+> Gedaan: Na mijn eerste gesprek met Sanne heb ik een idee gekregen. Type van tevoren wat ik wil zeggen tijdens belangrijke gespreken. Dus ik heb dat gedaan voor een gesprek en ik was duidelijk te begrijpen. Ik wou ook een paar keer zonder dat proberen, maar langzaam praten nadat ik nagedacht heb over mijn woorden. Dat ging ook goed en ik heb veel geleerd over communiceren.
+
+> Ik persoonlijk vond langzaam praten het beste voor mij.
 
 * CSS art
-> Waarom: Ik vind dat ok ben met CSS maar ik wil graag een design namaken zo close mogelijk,
+> Waarom: Ik vind dat ik oké ben met CSS, maar ik wil graag een dichtbij namaken, zo close mogelijk.
 
-> Hoe: Ik ga eerst de design bekijken gemaakt door mij of andere. Vragen voor feedback en hoe ik dit zou doen. En dan het proberen te maken met een foto ernaast.
+> Hoe: Ik ga eerst het design bekijken dat iemand anders heeft gemaakt. Vragen voor advies en hoe ik dit zou doen. En dan het proberen te maken met een foto ernaast.
 
-> Gedaan: Ik heb mijn best gedaan met het nadoen van de design dat ik heb gekregen. Er was een irritant stuck waar ik moeite heb gehad waardoor ik het uiteindelijk niet heb gedaan. Heb ook constant gevraagd voor hulp en heb van Iris grid geleerd en ik hou van grid.
+> Gedaan: Ik heb mijn best gedaan om het design dat ik had gekregen zo goed mogelijk na te maken. Er was één irritant onderdeel waar ik veel moeite mee had, dus dat heb ik uiteindelijk niet gedaan. Ik heb ook constant om hulp gevraagd, en van Iris heb ik geleerd hoe grid werkt — en ik hou van grid!
 
 * Hulp vragen
 > Waarom: Vragen stelen is iets dat ik altijd moeite heb gehad als ik problemen heb. Ik voel dat ik het niet goed kan uitleggen en dat ik het zelf moet oplossen.
