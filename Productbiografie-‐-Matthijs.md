@@ -35,31 +35,31 @@
 
 Ik heb gewerkt aan twee verschillende WCAG-problemen en geprobeerd voorbeelden te maken van hoe je de fouten uit de oude versie van hun website kunt verbeteren.
 
-<img width="200px" src="https://media.discordapp.net/attachments/753143179875844101/1380282995000348713/image.png?ex=685127f6&is=684fd676&hm=7207220df4febeb2408418a1b27ae454b5d1f727d8fc17b1da8fe4075ae89e99&=&format=webp&quality=lossless&width=101&height=110" />
+<img width="200px" src="https://media.discordapp.net/attachments/753143179875844101/1380282995000348713/image.png?ex=685a6276&is=685910f6&hm=4bc020345d7180a3e4a2b49ab54366a48a56414d50d79f899eeca14f5d9457c3&=&format=webp&quality=lossless&width=101&height=110" />
 
 > Een van de problemen was het standaardicoon dat werd gebruikt om de locatie van een parkeerplaats aan te geven. Ik heb hiervoor een blauw pijltje met een grote “P” gemaakt, in plaats van een rode cirkel die te veel opgaat in de achtergrond.
 
-<img width="400px" src="https://cdn.discordapp.com/attachments/753143179875844101/1380282648810754120/image.png?ex=685127a3&is=684fd623&hm=5581e6660723a4c20e9a92af53018653702aacf75b10157119ddb38aa9579628" />
+<img width="400px" src="https://cdn.discordapp.com/attachments/753143179875844101/1380282648810754120/image.png?ex=685a6223&is=685910a3&hm=891ea5331e6c9619ca6a83b3c829d7dee72d45750e84848036144df46dd9fde4&" />
 
 > Ook hadden ze een contrastprobleem (dat ze eigenlijk nog steeds hebben) met hun paarse kleur op een zwarte achtergrond. Ik heb geprobeerd dit op te lossen door een iets lichtere paarse kleur te gebruiken. Alleen het veranderen van het zwart verbeterde het contrast namelijk niet.
 
 ## Week 2 – Een pagina maken???
 
-<img width="400px" src="https://cdn.discordapp.com/attachments/753143179875844101/1382639655438127166/image.png?ex=684be306&is=684a9186&hm=f2ba76c838949866a54361df7c41592d546e778a35605582518b03964c0e28c9" />
+<img width="400px" src="https://cdn.discordapp.com/attachments/753143179875844101/1382639655438127166/image.png?ex=685a6386&is=68591206&hm=21543420decff0ff15099f9859a0e1dc35628f6e2eb9ec2691ea3b88f9cbd7ec&" />
 
 > Na onze meeting met de klant ben ik begonnen met het ontwerpen van statische pagina’s, zoals de contactpagina. Maar daarna kreeg ik een andere opdracht.
 
-<img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1382641699162951700/image.png?ex=684be4ed&is=684a936d&hm=58bb8e550cc16113bdf804ea618eedf9d9a9780e83b7916d70e9350b56b466b9&=&format=webp&quality=lossless&width=1134&height=900" />
+<img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1382641699162951700/image.png?ex=685a656d&is=685913ed&hm=4708e186e1cea612fe67b3be8ba4d3057b413652a9ea70da259c619948438021&=&format=webp&quality=lossless&width=1134&height=900" />
 
 > Die andere opdracht was het maken van de detailpagina. Ik probeerde een vereenvoudigde versie van het originele ontwerp te maken, maar die was niet zo goed gelukt. Na feedback van Victor (de technische ondersteuning die week) kreeg ik de opdracht om eerst de technische kant van de relaties via de API te laten zien. Ik maakte een dummyversie op zijn advies en liet die de volgende dag zien.
 
 > Daarna besloot Quy mij te helpen met uitleg over hoe componenten werken. Vervolgens kreeg ik de opdracht om te werken aan de linkerkant van de detailpagina, met de inhoud.
 
-<img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1382644263816265788/image.png?ex=684be750&is=684a95d0&hm=48dbd7b6fb4e44d89cb39132d83fb1cc441b449ee50be780af95a7ab00e865ec&=&format=webp&quality=lossless&width=928&height=930" />
+<img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1382644263816265788/image.png?ex=685a67d0&is=68591650&hm=6a2162dacbaa85dc4f68dcab353f739ac87584aa9da51837a223ae3eb92e4d7e&=&format=webp&quality=lossless&width=928&height=930" />
 
 > In het begin vond ik dit lastig, omdat ik niet goed wist hoe ik de HTML moest opbouwen. Gelukkig kwam Elton langs en bood zijn hulp aan. Hij is de hele tijd bij me gebleven en gaf me een goede aanpak om het aan te pakken.
 
-<img width="400px" alt="Scherm­afbeelding 2025-05-27 om 13 41 15" src="https://media.discordapp.net/attachments/753143179875844101/1382646706461478942/IMG_20250612_110122.jpg?ex=684be997&is=684a9817&hm=49c19f4c85920edb280af66fdd22a888cb8588de3c0a5032c3239ad88291b394&=&format=webp&width=700&height=930" />
+<img width="400px" alt="Scherm­afbeelding 2025-05-27 om 13 41 15" src="https://cdn.discordapp.com/attachments/753143179875844101/1382646706461478942/IMG_20250612_110122.jpg?ex=685a6a17&is=68591897&hm=d4e92329707cc8eeb4ecd17ff65d0ae86a8df14de3317f3211aa06cf52b9d6ac&" />
 
 > Aan het einde van de week kreeg ik te horen dat mijn code goed was, maar dat het misschien beter zou zijn om Grid te gebruiken. Daarom besloot ik om Grid te gaan leren aan het begin van de volgende week.
 
@@ -67,7 +67,7 @@ Ik heb gewerkt aan twee verschillende WCAG-problemen en geprobeerd voorbeelden t
 
 > Ik vroeg aan Iris hoe Grid werkt en besloot om het eerst te testen via CodePen. Ik maakte een eenvoudige oefening met blokken van verschillende groottes. Dit gaf me een goed idee van hoe Grid werkt en hoe ik mijn originele code kon verbeteren.
 
-<img width="400px" alt="Scherm­afbeelding 2025-05-27 om 13 41 15" src="https://cdn.discordapp.com/attachments/753143179875844101/1382649193537208390/image.png?ex=684bebe8&is=684a9a68&hm=c51563f451775947487849663a5405df88bb444bbfef7361610289ba5566c394" />
+<img width="400px" alt="Scherm­afbeelding 2025-05-27 om 13 41 15" src="https://media.discordapp.net/attachments/753143179875844101/1382649193537208390/image.png?ex=685a6c68&is=68591ae8&hm=b1827e1205530130ff2f509a34c4cc2f90d1495b1fc0b60767cecf6df88f461e&=&format=webp&quality=lossless&width=594&height=573" />
 
 > Ik ben vervolgens begonnen met het omzetten van mijn Flexbox-code naar Grid, en heb geprobeerd het ontwerp zo veel mogelijk hetzelfde te houden als voorheen.
 
@@ -88,12 +88,12 @@ Ik heb gewerkt aan twee verschillende WCAG-problemen en geprobeerd voorbeelden t
 }
 ```
 
-<img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1382661091108196373/image.png?ex=684bf6fc&is=684aa57c&hm=29a52e95fdb9f47231c6757c9b0a40a4ff3d50443f96b8eb5990d649bc91258b&=&format=webp&quality=lossless&width=1065&height=703" />
+<img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1382661091108196373/image.png?ex=685a777c&is=685925fc&hm=1c96786f1c1a11dafa512b1b1a08261ecb48eced20471a8df20461b84a18e977&=&format=webp&quality=lossless&width=1065&height=703" />
 
 Na het aanpassen van de objectcomponent naar Grid kreeg ik de taak om de relationele tags te maken.
 
 
-<img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1382665290999136417/image.png?ex=684bfae6&is=684aa966&hm=f10f7a48289438907fa959236df78ae8c63dca281aca198267973320f4fb7db1&=&format=webp&quality=lossless&width=523&height=69" />
+<img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1382665290999136417/image.png?ex=685a7b66&is=685929e6&hm=936570fdd8190762582e11580792e4708d48772c8fa3d9a1db8991adeb523c5b&=&format=webp&quality=lossless&width=523&height=69" />
 
 ``` liquid
 {% for rel in relations %}
@@ -108,7 +108,7 @@ Na het aanpassen van de objectcomponent naar Grid kreeg ik de taak om de relatio
 
 Daarna heb ik geprobeerd de namen van de relaties aan te passen afhankelijk van bepaalde factoren, omdat ze anders allemaal “Exhibition” heten. Ook wilde ik de achtergrondkleur van de relatietags aanpassen.
 
-<img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1382667592627392583/image.png?ex=684bfd0a&is=684aab8a&hm=708372435640cf4f728487489759295a00f137b3685c7f5cb51e7297af4f4cc7&=&format=webp&quality=lossless&width=529&height=73" />
+<img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1382667592627392583/image.png?ex=685a7d8a&is=68592c0a&hm=6485cdf4a39f7cb025c31a0053dcc820ec49fa39a552ed9f2e962250c90a25c6&=&format=webp&quality=lossless&width=529&height=73" />
 
 ``` liquid
 {% for rel in relations %}
@@ -177,10 +177,10 @@ Na ons gesprek met Cas waren er een paar simpele aanpassingen die ik kon doen om
 
 Ik heb de titel naar links geplaatst, de datum rechtsonder, en ervoor gezorgd dat relaties die eerst niet zichtbaar waren, nu wel getoond worden. (Dat was een vreemde bug zonder duidelijke reden.)
 
-<img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1384194585374490624/image.png?ex=68518b2a&is=685039aa&hm=1ca7944c7430c52be5de1e1fc7955b05b5a649a470e2c6b89527d006f477ce32&=&format=webp&quality=lossless&width=1251&height=800" />
+<img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1384194585374490624/image.png?ex=685a1cea&is=6858cb6a&hm=867800e14fb9308c308874dda1269105db2d57cca24c07c293d0ebc3f7473814&=&format=webp&quality=lossless&width=1251&height=800" />
 
 Ook heb ik ervoor gezorgd dat het tijd-element alleen wordt weergegeven als die er daadwerkelijk is, bijvoorbeeld niet bij artiesten.
 
-<img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1384195131367882792/image.png?ex=68518bac&is=68503a2c&hm=b686d5d204159cb02ccfaf43d79ef2ac09616ee30cc09980ae543fcb99eaa41b&=&format=webp&quality=lossless&width=841&height=351" />
+<img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1384195131367882792/image.png?ex=685a1d6c&is=6858cbec&hm=d8e5db773ae664ae602c024c76720f67e7020f74a5d71ff8306ed9f8c5ce24b8&=&format=webp&quality=lossless&width=841&height=351" />
 
 Verder heb ik een bug die ik per ongeluk had veroorzaakt, opgelost na een halfuur zoeken. Daarna dacht ik nog na over wat we met de content kunnen doen, zoals bijvoorbeeld alle HTML eruit strippen, maar uiteindelijk heb ik alleen de line-height aangepast voor betere leesbaarheid.
