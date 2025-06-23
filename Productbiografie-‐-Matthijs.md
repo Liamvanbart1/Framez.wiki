@@ -31,43 +31,45 @@
 
 > Gedaan: Ik heb elke keer vragen gestelt als ik iets niet wist en dit hielp heel veel met het maken van mijn CSS gedeelte. Hierdoor heb ik contrast levels en Grid geleerd. Maar ook over hoe ik mijn andere leerdoelen kan aanpakken.
 
-## Week 1 - Start of project
+## Week 1 – Start van het project
 
-I workt on two different WCAG problems and trying to make examples of how to improve on the mistakes they had in the older version of their website.
+Ik heb gewerkt aan twee verschillende WCAG-problemen en geprobeerd voorbeelden te maken van hoe je de fouten uit de oude versie van hun website kunt verbeteren.
 
 <img width="200px" src="https://media.discordapp.net/attachments/753143179875844101/1380282995000348713/image.png?ex=685127f6&is=684fd676&hm=7207220df4febeb2408418a1b27ae454b5d1f727d8fc17b1da8fe4075ae89e99&=&format=webp&quality=lossless&width=101&height=110" />
 
-> So they had an issue with the standard icon to tell their parking place location. So made a blue arrow with a giant P on it instead of a Red circle that blends with the background more.
+> Een van de problemen was het standaardicoon dat werd gebruikt om de locatie van een parkeerplaats aan te geven. Ik heb hiervoor een blauw pijltje met een grote “P” gemaakt, in plaats van een rode cirkel die te veel opgaat in de achtergrond.
 
 <img width="400px" src="https://cdn.discordapp.com/attachments/753143179875844101/1380282648810754120/image.png?ex=685127a3&is=684fd623&hm=5581e6660723a4c20e9a92af53018653702aacf75b10157119ddb38aa9579628" />
 
-> They had a contrast issue (And still honestly) with their most used purple on black background. This issue I tried resolving with changing color with a little lighter purple. Changing the black with not change the contrast level at all.
+> Ook hadden ze een contrastprobleem (dat ze eigenlijk nog steeds hebben) met hun paarse kleur op een zwarte achtergrond. Ik heb geprobeerd dit op te lossen door een iets lichtere paarse kleur te gebruiken. Alleen het veranderen van het zwart verbeterde het contrast namelijk niet.
 
-## Week 2 - Making a page???
+## Week 2 – Een pagina maken???
 
 <img width="400px" src="https://cdn.discordapp.com/attachments/753143179875844101/1382639655438127166/image.png?ex=684be306&is=684a9186&hm=f2ba76c838949866a54361df7c41592d546e778a35605582518b03964c0e28c9" />
 
-> After our meeting with the client I started working on a design for static pages used for contact information and exacta. But After that I was asked to do something else.
+> Na onze meeting met de klant ben ik begonnen met het ontwerpen van statische pagina’s, zoals de contactpagina. Maar daarna kreeg ik een andere opdracht.
 
 <img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1382641699162951700/image.png?ex=684be4ed&is=684a936d&hm=58bb8e550cc16113bdf804ea618eedf9d9a9780e83b7916d70e9350b56b466b9&=&format=webp&quality=lossless&width=1134&height=900" />
 
-> The something else making the detail page. I tried to start making a simplified version of the original design but it was not that good. So after showing it to Victor de tech support of the week. I was asked if could maybe first do the technical part of showing the relations of the API. So tried with Dummy version that Victor recommended and showed this the next day. After showing this Quy decided that he needs to help me to show how components work. After showing that I was asked to work on the left side of the detail page with the content.
+> Die andere opdracht was het maken van de detailpagina. Ik probeerde een vereenvoudigde versie van het originele ontwerp te maken, maar die was niet zo goed gelukt. Na feedback van Victor (de technische ondersteuning die week) kreeg ik de opdracht om eerst de technische kant van de relaties via de API te laten zien. Ik maakte een dummyversie op zijn advies en liet die de volgende dag zien.
+
+> Daarna besloot Quy mij te helpen met uitleg over hoe componenten werken. Vervolgens kreeg ik de opdracht om te werken aan de linkerkant van de detailpagina, met de inhoud.
 
 <img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1382644263816265788/image.png?ex=684be750&is=684a95d0&hm=48dbd7b6fb4e44d89cb39132d83fb1cc441b449ee50be780af95a7ab00e865ec&=&format=webp&quality=lossless&width=928&height=930" />
 
-> I had trouble at the start of this because I didn't know how I should organize the html. But after Elton showed up told that he could help me I accepted the help. He sat with me the entire time and gave me a great way to do this.
+> In het begin vond ik dit lastig, omdat ik niet goed wist hoe ik de HTML moest opbouwen. Gelukkig kwam Elton langs en bood zijn hulp aan. Hij is de hele tijd bij me gebleven en gaf me een goede aanpak om het aan te pakken.
 
 <img width="400px" alt="Scherm­afbeelding 2025-05-27 om 13 41 15" src="https://media.discordapp.net/attachments/753143179875844101/1382646706461478942/IMG_20250612_110122.jpg?ex=684be997&is=684a9817&hm=49c19f4c85920edb280af66fdd22a888cb8588de3c0a5032c3239ad88291b394&=&format=webp&width=700&height=930" />
 
-> After the week was done I was told that the code was good but Maybe grid would be better. So decided to learn Grid at the start of next Week.
+> Aan het einde van de week kreeg ik te horen dat mijn code goed was, maar dat het misschien beter zou zijn om Grid te gebruiken. Daarom besloot ik om Grid te gaan leren aan het begin van de volgende week.
 
-## Week 3 - Learning the grid
+## Week 3 – Grid leren
 
-> After asking Iris how to grid works I decided to first test with the use of Codepen. I made simple exercise for grid to make boxes and give them different sizes. It gave me idea how to work with them how to improve mij original code.
+> Ik vroeg aan Iris hoe Grid werkt en besloot om het eerst te testen via CodePen. Ik maakte een eenvoudige oefening met blokken van verschillende groottes. Dit gaf me een goed idee van hoe Grid werkt en hoe ik mijn originele code kon verbeteren.
 
 <img width="400px" alt="Scherm­afbeelding 2025-05-27 om 13 41 15" src="https://cdn.discordapp.com/attachments/753143179875844101/1382649193537208390/image.png?ex=684bebe8&is=684a9a68&hm=c51563f451775947487849663a5405df88bb444bbfef7361610289ba5566c394" />
 
-> So trying to change the code from flexbox to grid. Also doing my best to keep design similar to how it was before.
+> Ik ben vervolgens begonnen met het omzetten van mijn Flexbox-code naar Grid, en heb geprobeerd het ontwerp zo veel mogelijk hetzelfde te houden als voorheen.
 
 ```css
 .object-container {
@@ -88,7 +90,9 @@ I workt on two different WCAG problems and trying to make examples of how to imp
 
 <img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1382661091108196373/image.png?ex=684bf6fc&is=684aa57c&hm=29a52e95fdb9f47231c6757c9b0a40a4ff3d50443f96b8eb5990d649bc91258b&=&format=webp&quality=lossless&width=1065&height=703" />
 
-After changing the object component to grid. I was tasked making the relations tag components.
+Na het aanpassen van de objectcomponent naar Grid kreeg ik de taak om de relationele tags te maken.
+
+
 <img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1382665290999136417/image.png?ex=684bfae6&is=684aa966&hm=f10f7a48289438907fa959236df78ae8c63dca281aca198267973320f4fb7db1&=&format=webp&quality=lossless&width=523&height=69" />
 
 ``` liquid
@@ -102,7 +106,7 @@ After changing the object component to grid. I was tasked making the relations t
 {% endfor %}
 ```
 
-After that I tried to change the names of relations depending on some factor because or else they just get the name Exhibition and also to change the color of the background relations tag.
+Daarna heb ik geprobeerd de namen van de relaties aan te passen afhankelijk van bepaalde factoren, omdat ze anders allemaal “Exhibition” heten. Ook wilde ik de achtergrondkleur van de relatietags aanpassen.
 
 <img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1382667592627392583/image.png?ex=684bfd0a&is=684aab8a&hm=708372435640cf4f728487489759295a00f137b3685c7f5cb51e7297af4f4cc7&=&format=webp&quality=lossless&width=529&height=73" />
 
@@ -122,11 +126,13 @@ After that I tried to change the names of relations depending on some factor bec
 ```
 
 ## Week 4
-Deze week heb ik de logo toegevoegd van de Framer Framed in een SVG. Dit van kleur kan veranderen met Fill. Maar onze eerste gesprek met Cas deze week heb ik dat verwijdert want Cas wilt links boven hebben. Dus ik hier in deze gewerkt aan een paar problemen dat ik had dat ik wou afronden. 
+Deze week heb ik het logo van Framer Framed toegevoegd in SVG-formaat. De kleur daarvan kon worden aangepast met fill. Maar na ons eerste gesprek met Cas deze week heb ik het weer verwijderd, omdat Cas het logo linksboven op een andere manier wilde.
 
-Eerste was de slugify voor de rel zodat je die connecties konden maken maar dat was uiteindelijk besloten om niet meer te doen en ik heb ook ontdekt wat leuk is met Liquid.
+Verder heb ik gewerkt aan een paar losse problemen die ik graag wilde afronden.
 
-Dit is hoe je sluggify doet met javascript. En ik wou inspiratie nemen maar aanpassen. Maar na 1.5 dagen er nakijken naast mijn andere werk heb ik dit ondekt met liquid.
+Ten eerste wilde ik een slugify-functie maken voor de relaties, zodat er connecties gemaakt konden worden. Maar uiteindelijk besloten we om dat toch niet te doen. Tijdens dit proces ontdekte ik iets leuks in Liquid.
+
+Ik had eerst gekeken hoe je een slugify maakt in JavaScript, maar na 1,5 dag zoeken en proberen naast mijn andere werk, kwam ik erachter dat je in Liquid gewoon {{ string | slugify }} kunt gebruiken. Superhandig!
 
 ``` Javascript
 function slugify(str) {
@@ -143,13 +149,11 @@ const slug = slugify(title);
 console.log(slug); // "the-quick-brown-fox-jumps-over-the-lazy-dog"
 ```
 
-Met liquid kan je ook slugify met alleen dit
-
 ``` liquid
 {{ String | slugify }}
 ```
 
-Daarna heb ik gewerkt om de text in de midde te krijgen als er geen img er is voor de detail page.
+Daarna heb ik gewerkt aan het centreren van de tekst als er geen afbeelding aanwezig is op de detailpagina. In de CSS paste ik vervolgens het grid aan zodat de tekst beter uitkomt.
 
 ``` liquid
 {% if assets.size > 0 %}
@@ -169,15 +173,14 @@ Dan in de CSS word de grid aangepast om daar reking mee te houden om text beter 
 
 ## Week 5
 
-Na onze gesprek met Cas waren er een paar dingen dat ik kon doen om de website te verbeteren. Maar het was ook heel simpel.
+Na ons gesprek met Cas waren er een paar simpele aanpassingen die ik kon doen om de website te verbeteren.
 
-Titel naar links, de tijd rechts onder en de relaties die niet gezien worden laten zien (het was een vreemde bug dat dat was zonder een goede reden).
+Ik heb de titel naar links geplaatst, de datum rechtsonder, en ervoor gezorgd dat relaties die eerst niet zichtbaar waren, nu wel getoond worden. (Dat was een vreemde bug zonder duidelijke reden.)
 
 <img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1384194585374490624/image.png?ex=68518b2a&is=685039aa&hm=1ca7944c7430c52be5de1e1fc7955b05b5a649a470e2c6b89527d006f477ce32&=&format=webp&quality=lossless&width=1251&height=800" />
 
-
-Verwijder tijd element als er geen is. bij voorbeeld artist.
+Ook heb ik ervoor gezorgd dat het tijd-element alleen wordt weergegeven als die er daadwerkelijk is, bijvoorbeeld niet bij artiesten.
 
 <img width="400px" src="https://media.discordapp.net/attachments/753143179875844101/1384195131367882792/image.png?ex=68518bac&is=68503a2c&hm=b686d5d204159cb02ccfaf43d79ef2ac09616ee30cc09980ae543fcb99eaa41b&=&format=webp&quality=lossless&width=841&height=351" />
 
-Daarnaast heb ik een bug die ik perongelijk heb gemaakt fixed na een half uur. En na een half uur denk over wat we kunnen doen met de content als een voorbeeld alle html strippen. Heb ik alleen de line height aangepast
+Verder heb ik een bug die ik per ongeluk had veroorzaakt, opgelost na een halfuur zoeken. Daarna dacht ik nog na over wat we met de content kunnen doen, zoals bijvoorbeeld alle HTML eruit strippen, maar uiteindelijk heb ik alleen de line-height aangepast voor betere leesbaarheid.
