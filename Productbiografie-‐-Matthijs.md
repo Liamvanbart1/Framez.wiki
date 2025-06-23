@@ -169,7 +169,7 @@ Daarna heb ik gewerkt aan het centreren van de tekst als er geen afbeelding aanw
 </div>
 ```
 
-Dan in de CSS word de grid aangepast om daar reking mee te houden om text beter te maken.
+Dan in de CSS word de grid aangepast om daar reking mee te houden om text beter te maken. Ik heb hetzelfde principe gebruikt om een detailpagina anders te laden als er geen relaties aan de rechterkant zijn.
 
 ## Week 5
 
